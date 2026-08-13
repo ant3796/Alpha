@@ -1,0 +1,54 @@
+﻿# ============================================
+# Alpha - Git ignore
+# ============================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# IDEs
+.vs/
+.idea/
+*.user
+*.suo
+
+# Visual Studio Code local settings
+.vscode/
+
+# Operating system
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary Microsoft Office files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Logs / temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Jupyter
+.ipynb_checkpoints/

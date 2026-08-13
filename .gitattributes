@@ -1,0 +1,16 @@
+﻿# Normalize text files
+* text=auto
+
+*.py  text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.md  text eol=lf
+*.tex text eol=lf
+*.html text eol=lf
+
+# Binary research/document files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.docx binary
