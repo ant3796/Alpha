@@ -1,0 +1,32 @@
+check,status
+Alpha_C2: critical residual,PASS
+Alpha_C2: horizonless side,PASS
+Alpha_C2: 13 valid horizon pairs,PASS
+Alpha_C2: energy fractions and finite curvature,PASS
+Alpha_C2: exponent width,PASS
+Alpha_C2: exponent kappa_minus,PASS
+Alpha_C2: exponent f_min,PASS
+Hayward: critical residual,PASS
+Hayward: horizonless side,PASS
+Hayward: 13 valid horizon pairs,PASS
+Hayward: energy fractions and finite curvature,PASS
+Hayward: exponent width,PASS
+Hayward: exponent kappa_minus,PASS
+Hayward: exponent f_min,PASS
+Bardeen: critical residual,PASS
+Bardeen: horizonless side,PASS
+Bardeen: 13 valid horizon pairs,PASS
+Bardeen: energy fractions and finite curvature,PASS
+Bardeen: exponent width,PASS
+Bardeen: exponent kappa_minus,PASS
+Bardeen: exponent f_min,PASS
+Step 12 regression: param,PASS
+Step 12 regression: ycrit,PASS
+Step 12 regression: y_minus,PASS
+Step 12 regression: y_plus,PASS
+Step 12 regression: width,PASS
+Step 12 regression: kappa_minus,PASS
+Step 12 regression: kappa_plus,PASS
+Step 12 regression: K_max_sampled,PASS
+Step 12 regression: exterior_deviation,PASS
+"Alpha: exact exterior sampled, all eps",PASS
