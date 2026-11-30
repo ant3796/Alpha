@@ -1,0 +1,132 @@
+check,status
+C2/D=1: exact endpoint smoothness,PASS
+C2/D=1: symbolic derivative agreement,PASS
+C2/D=1: interior compactness maximum,PASS
+C2/D=1: curvature maximum above core/exterior,PASS
+C2/D=1: energy partition,PASS
+C2/D=1: horizon pairs and slopes,PASS
+C2/D=1: equal minimum depth,PASS
+C2/D=1: maximum vs dense grid,PASS
+C2/D=1: sampled exact exterior,PASS
+C2/D=1: finite curvature and scaling,PASS
+Step 14 all 13: k,PASS
+Step 14 all 13: L_over_rs,PASS
+Step 14 all 13: y_minus,PASS
+Step 14 all 13: y_plus,PASS
+Step 14 all 13: kappa_minus,PASS
+Step 14 all 13: kappa_plus,PASS
+Step 14 all 13: K_max,PASS
+Step 14 all 13: y_K_max,PASS
+Step 14 all 13: WEC_trimmed_sampled,PASS
+C2/D=2: exact endpoint smoothness,PASS
+C2/D=2: symbolic derivative agreement,PASS
+C2/D=2: interior compactness maximum,PASS
+C2/D=2: curvature maximum above core/exterior,PASS
+C2/D=2: energy partition,PASS
+C2/D=2: horizon pairs and slopes,PASS
+C2/D=2: equal minimum depth,PASS
+C2/D=2: maximum vs dense grid,PASS
+C2/D=2: sampled exact exterior,PASS
+C2/D=2: finite curvature and scaling,PASS
+C2/D=4: exact endpoint smoothness,PASS
+C2/D=4: symbolic derivative agreement,PASS
+C2/D=4: interior compactness maximum,PASS
+C2/D=4: curvature maximum above core/exterior,PASS
+C2/D=4: energy partition,PASS
+C2/D=4: horizon pairs and slopes,PASS
+C2/D=4: equal minimum depth,PASS
+C2/D=4: maximum vs dense grid,PASS
+C2/D=4: sampled exact exterior,PASS
+C2/D=4: finite curvature and scaling,PASS
+C2/D=8: exact endpoint smoothness,PASS
+C2/D=8: symbolic derivative agreement,PASS
+C2/D=8: interior compactness maximum,PASS
+C2/D=8: curvature maximum above core/exterior,PASS
+C2/D=8: energy partition,PASS
+C2/D=8: horizon pairs and slopes,PASS
+C2/D=8: equal minimum depth,PASS
+C2/D=8: maximum vs dense grid,PASS
+C2/D=8: sampled exact exterior,PASS
+C2/D=8: finite curvature and scaling,PASS
+C3/D=1: exact endpoint smoothness,PASS
+C3/D=1: symbolic derivative agreement,PASS
+C3/D=1: interior compactness maximum,PASS
+C3/D=1: curvature maximum above core/exterior,PASS
+C3/D=1: energy partition,PASS
+C3/D=1: horizon pairs and slopes,PASS
+C3/D=1: equal minimum depth,PASS
+C3/D=1: maximum vs dense grid,PASS
+C3/D=1: sampled exact exterior,PASS
+C3/D=1: finite curvature and scaling,PASS
+C3/D=2: exact endpoint smoothness,PASS
+C3/D=2: symbolic derivative agreement,PASS
+C3/D=2: interior compactness maximum,PASS
+C3/D=2: curvature maximum above core/exterior,PASS
+C3/D=2: energy partition,PASS
+C3/D=2: horizon pairs and slopes,PASS
+C3/D=2: equal minimum depth,PASS
+C3/D=2: maximum vs dense grid,PASS
+C3/D=2: sampled exact exterior,PASS
+C3/D=2: finite curvature and scaling,PASS
+C3/D=4: exact endpoint smoothness,PASS
+C3/D=4: symbolic derivative agreement,PASS
+C3/D=4: interior compactness maximum,PASS
+C3/D=4: curvature maximum above core/exterior,PASS
+C3/D=4: energy partition,PASS
+C3/D=4: horizon pairs and slopes,PASS
+C3/D=4: equal minimum depth,PASS
+C3/D=4: maximum vs dense grid,PASS
+C3/D=4: sampled exact exterior,PASS
+C3/D=4: finite curvature and scaling,PASS
+C3/D=8: exact endpoint smoothness,PASS
+C3/D=8: symbolic derivative agreement,PASS
+C3/D=8: interior compactness maximum,PASS
+C3/D=8: curvature maximum above core/exterior,PASS
+C3/D=8: energy partition,PASS
+C3/D=8: horizon pairs and slopes,PASS
+C3/D=8: equal minimum depth,PASS
+C3/D=8: maximum vs dense grid,PASS
+C3/D=8: sampled exact exterior,PASS
+C3/D=8: finite curvature and scaling,PASS
+C4/D=1: exact endpoint smoothness,PASS
+C4/D=1: symbolic derivative agreement,PASS
+C4/D=1: interior compactness maximum,PASS
+C4/D=1: curvature maximum above core/exterior,PASS
+C4/D=1: energy partition,PASS
+C4/D=1: horizon pairs and slopes,PASS
+C4/D=1: equal minimum depth,PASS
+C4/D=1: maximum vs dense grid,PASS
+C4/D=1: sampled exact exterior,PASS
+C4/D=1: finite curvature and scaling,PASS
+C4/D=2: exact endpoint smoothness,PASS
+C4/D=2: symbolic derivative agreement,PASS
+C4/D=2: interior compactness maximum,PASS
+C4/D=2: curvature maximum above core/exterior,PASS
+C4/D=2: energy partition,PASS
+C4/D=2: horizon pairs and slopes,PASS
+C4/D=2: equal minimum depth,PASS
+C4/D=2: maximum vs dense grid,PASS
+C4/D=2: sampled exact exterior,PASS
+C4/D=2: finite curvature and scaling,PASS
+C4/D=4: exact endpoint smoothness,PASS
+C4/D=4: symbolic derivative agreement,PASS
+C4/D=4: interior compactness maximum,PASS
+C4/D=4: curvature maximum above core/exterior,PASS
+C4/D=4: energy partition,PASS
+C4/D=4: horizon pairs and slopes,PASS
+C4/D=4: equal minimum depth,PASS
+C4/D=4: maximum vs dense grid,PASS
+C4/D=4: sampled exact exterior,PASS
+C4/D=4: finite curvature and scaling,PASS
+C4/D=8: exact endpoint smoothness,PASS
+C4/D=8: symbolic derivative agreement,PASS
+C4/D=8: interior compactness maximum,PASS
+C4/D=8: curvature maximum above core/exterior,PASS
+C4/D=8: energy partition,PASS
+C4/D=8: horizon pairs and slopes,PASS
+C4/D=8: equal minimum depth,PASS
+C4/D=8: maximum vs dense grid,PASS
+C4/D=8: sampled exact exterior,PASS
+C4/D=8: finite curvature and scaling,PASS
+complete grid,PASS
+nonempty Pareto front at each epsilon,PASS
