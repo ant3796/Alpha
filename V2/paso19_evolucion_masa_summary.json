@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "checks": 15340,
+  "failed": 0,
+  "rows": 2330,
+  "critical_rows": 5,
+  "fits": 15,
+  "K0_m4": 9.459355499449133e-18,
+  "K0_choice": "illustrative: Alpha_C2_D4 Mcrit=10 solar masses; not physical calibration",
+  "script_sha256": "69d6272dfd546157f7649ce03ad39e132f8f97d3493564693a0140a9bd7e64b4",
+  "step18_sha256": {
+    "resultados": "37980f04b77877ddf36b9226eae985ba9942c016aaf1a8eedfcaa8cbf5780ecd",
+    "benchmark": "7378d7862dc440757f934b203f3d6b005784606f36c67f9eecaaa97dd256a064",
+    "checks": "c14dab6ac303554ea92ade5337484330026ab09a31d7a424a5ffbc572207d326",
+    "variacion_escala": "659fc616d4de9df6c35f723513ac94a890148701eda26e9d673357ace388ded2",
+    "integrabilidad": "9468466eaadcc76bd63f55135966056f8841dd6aa8a378005f461840350824d1",
+    "summary": "9e49efc4e96f08acbaf78e1ddb0c462d15de5ee7ac5d6298b5f30a65288b9b0f",
+    "script": "935dd559b4dc4e73464c545a6b40d34ce6a31f66a97561e9419dcf1508f4df78"
+  },
+  "previous_sha256": {
+    "16": {
+      "resultados": "d1d934ee4b86d6987da91788361ac0aabf8e5fca78759d114ca1493d901fa69e",
+      "checks": "5f616c44e2f7e4dd8a13445ead9b0311cd4bcac49e645fcf8e9f76b692e554de",
+      "ajustes": "3010d772e2fb8163db8ae5cb5dce1d0a171f5017f296eafdc28f8edf58f78c6a",
+      "summary": "ea22bcfdedcd4802f79c312b92f7f833ce5c3fec24359b6c91fe8cdb2ddb6b6e",
+      "script": "f35d59f82e7097beb8dbc64ef11ed9bf2fcaf542811c7b0e52dd4491d3691778"
+    },
+    "17": {
+      "resultados": "b0dfef047ea08ba8d3682d18b6211b1071dd24ce5c703724f1be679dd33e175f",
+      "checks": "0e21f22fefee4781c6afb5a31aaf5eb95e1fa511591f1fa47abc35fc13d01857",
+      "ajustes": "4f0c39675d7125298e4fbe10e4b59a7ffcf9d429495f5b9efc22c5f4cdfa32d5",
+      "benchmark": "961be7bb937afd3c2b22443222f1f439eddfff2102295b6faa1ada6646f98b7e",
+      "summary": "a6f13513bbf5df580cbc6075e40281d566762cb167f1c593a5d7bea6bd655ebb",
+      "script": "4517daa826959c6d651790c8551e15648b8d8b2da2ec7f3d69f8e077d0a4c19e"
+    }
+  },
+  "versions": {
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0",
+    "matplotlib": "3.10.9"
+  },
+  "assumptions": [
+    "Static families only; no time evolution, flux, backreaction, stability or remnant formation claim.",
+    "Area entropy conditional. Heat capacity is d(Mc^2)/dT along chosen path, not proof of stability.",
+    "K_alpha is trigger, not hard curvature bound.",
+    "Mcrit is a reference mass only on autosimilar path.",
+    "Extremal T=0 denotes limit; no horizon temperature assigned to horizonless states."
+  ]
+}

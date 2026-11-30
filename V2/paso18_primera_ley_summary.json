@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "checks": 21553,
+  "failed": 0,
+  "rows": 1980,
+  "benchmark_rows": 39,
+  "scale_variation_rows": 182,
+  "integrability_loops": 14,
+  "script_sha256": "935dd559b4dc4e73464c545a6b40d34ce6a31f66a97561e9419dcf1508f4df78",
+  "step17_sha256": {
+    "resultados": "b0dfef047ea08ba8d3682d18b6211b1071dd24ce5c703724f1be679dd33e175f",
+    "checks": "0e21f22fefee4781c6afb5a31aaf5eb95e1fa511591f1fa47abc35fc13d01857",
+    "ajustes": "4f0c39675d7125298e4fbe10e4b59a7ffcf9d429495f5b9efc22c5f4cdfa32d5",
+    "benchmark": "961be7bb937afd3c2b22443222f1f439eddfff2102295b6faa1ada6646f98b7e",
+    "summary": "a6f13513bbf5df580cbc6075e40281d566762cb167f1c593a5d7bea6bd655ebb",
+    "script": "4517daa826959c6d651790c8551e15648b8d8b2da2ec7f3d69f8e077d0a4c19e"
+  },
+  "step16_sha256": {
+    "resultados": "d1d934ee4b86d6987da91788361ac0aabf8e5fca78759d114ca1493d901fa69e",
+    "checks": "5f616c44e2f7e4dd8a13445ead9b0311cd4bcac49e645fcf8e9f76b692e554de",
+    "ajustes": "3010d772e2fb8163db8ae5cb5dce1d0a171f5017f296eafdc28f8edf58f78c6a",
+    "summary": "ea22bcfdedcd4802f79c312b92f7f833ce5c3fec24359b6c91fe8cdb2ddb6b6e",
+    "script": "f35d59f82e7097beb8dbc64ef11ed9bf2fcaf542811c7b0e52dd4491d3691778"
+  },
+  "versions": {
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.9"
+  },
+  "assumptions": [
+    "Effective Einstein stress tensor, area entropy conditional, static solutions only",
+    "E_ext is Misner-Sharp mass difference, not integral of local proper energy",
+    "Balances are identities of the effective geometry, not an action-derived thermodynamic first law",
+    "Fixed K_alpha path only for Alpha; no evaporation law",
+    "Nonzero loop excludes work-free ADM dE/T as an exact entropy differential on the tested two-parameter family"
+  ]
+}
