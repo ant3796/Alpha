@@ -96,6 +96,23 @@ The repository preserves both scripts and generated numerical result tables when
 
 The project is being reorganized progressively so that later calculations can be reproduced from a clean scientific workflow.
 
+### Environment and regression tests
+
+`requirements.txt` pins the library versions used to produce the committed V2 reports (Python 3.11 or newer):
+
+```bash
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements-dev.txt
+```
+
+The test suite in `tests/` runs the V2 step scripts in a temporary directory (the committed reports are never overwritten) and checks that they finish, that their own PASS/FAIL checks pass, and that the regenerated CSV tables agree with the committed ones:
+
+```bash
+pytest              # fast steps, about 35 seconds
+pytest --runslow    # also steps 3, 4 and 6, about 5 minutes more
+```
+
 ## Author
 
 Antonio Rodríguez Membrive
