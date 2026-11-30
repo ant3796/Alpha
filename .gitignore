@@ -52,3 +52,9 @@ Desktop.ini
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Secrets / local environment files (never commit credentials)
+.env
+.env.*
+*.env
+!.env.example
