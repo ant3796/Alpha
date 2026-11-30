@@ -1,0 +1,113 @@
+check,status
+symbolic derivative polynomial degree,PASS
+five interior stationary roots isolated,PASS
+chain rule vs exact rational derivatives,PASS
+global candidate interior and above core/exterior,PASS
+C2 inner join,PASS
+C2 outer join,PASS
+1e-06: core exact and regular,PASS
+1e-06: exterior Schwarzschild and vacuum,PASS
+1e-06: original metric equivalence,PASS
+1e-06: stencil derivative agreement,PASS
+1e-06: Step 13 curvature regression,PASS
+1e-06: Step 13 peak location,PASS
+1e-06: Step 13 horizons and kappa,PASS
+1e-06: analytic peak matches isolated candidate,PASS
+2e-06: core exact and regular,PASS
+2e-06: exterior Schwarzschild and vacuum,PASS
+2e-06: original metric equivalence,PASS
+2e-06: stencil derivative agreement,PASS
+2e-06: Step 13 curvature regression,PASS
+2e-06: Step 13 peak location,PASS
+2e-06: Step 13 horizons and kappa,PASS
+2e-06: analytic peak matches isolated candidate,PASS
+5e-06: core exact and regular,PASS
+5e-06: exterior Schwarzschild and vacuum,PASS
+5e-06: original metric equivalence,PASS
+5e-06: stencil derivative agreement,PASS
+5e-06: Step 13 curvature regression,PASS
+5e-06: Step 13 peak location,PASS
+5e-06: Step 13 horizons and kappa,PASS
+5e-06: analytic peak matches isolated candidate,PASS
+1e-05: core exact and regular,PASS
+1e-05: exterior Schwarzschild and vacuum,PASS
+1e-05: original metric equivalence,PASS
+1e-05: stencil derivative agreement,PASS
+1e-05: Step 13 curvature regression,PASS
+1e-05: Step 13 peak location,PASS
+1e-05: Step 13 horizons and kappa,PASS
+1e-05: analytic peak matches isolated candidate,PASS
+2e-05: core exact and regular,PASS
+2e-05: exterior Schwarzschild and vacuum,PASS
+2e-05: original metric equivalence,PASS
+2e-05: stencil derivative agreement,PASS
+2e-05: Step 13 curvature regression,PASS
+2e-05: Step 13 peak location,PASS
+2e-05: Step 13 horizons and kappa,PASS
+2e-05: analytic peak matches isolated candidate,PASS
+5e-05: core exact and regular,PASS
+5e-05: exterior Schwarzschild and vacuum,PASS
+5e-05: original metric equivalence,PASS
+5e-05: stencil derivative agreement,PASS
+5e-05: Step 13 curvature regression,PASS
+5e-05: Step 13 peak location,PASS
+5e-05: Step 13 horizons and kappa,PASS
+5e-05: analytic peak matches isolated candidate,PASS
+0.0001: core exact and regular,PASS
+0.0001: exterior Schwarzschild and vacuum,PASS
+0.0001: original metric equivalence,PASS
+0.0001: stencil derivative agreement,PASS
+0.0001: Step 13 curvature regression,PASS
+0.0001: Step 13 peak location,PASS
+0.0001: Step 13 horizons and kappa,PASS
+0.0001: analytic peak matches isolated candidate,PASS
+0.0002: core exact and regular,PASS
+0.0002: exterior Schwarzschild and vacuum,PASS
+0.0002: original metric equivalence,PASS
+0.0002: stencil derivative agreement,PASS
+0.0002: Step 13 curvature regression,PASS
+0.0002: Step 13 peak location,PASS
+0.0002: Step 13 horizons and kappa,PASS
+0.0002: analytic peak matches isolated candidate,PASS
+0.0005: core exact and regular,PASS
+0.0005: exterior Schwarzschild and vacuum,PASS
+0.0005: original metric equivalence,PASS
+0.0005: stencil derivative agreement,PASS
+0.0005: Step 13 curvature regression,PASS
+0.0005: Step 13 peak location,PASS
+0.0005: Step 13 horizons and kappa,PASS
+0.0005: analytic peak matches isolated candidate,PASS
+0.001: core exact and regular,PASS
+0.001: exterior Schwarzschild and vacuum,PASS
+0.001: original metric equivalence,PASS
+0.001: stencil derivative agreement,PASS
+0.001: Step 13 curvature regression,PASS
+0.001: Step 13 peak location,PASS
+0.001: Step 13 horizons and kappa,PASS
+0.001: analytic peak matches isolated candidate,PASS
+0.002: core exact and regular,PASS
+0.002: exterior Schwarzschild and vacuum,PASS
+0.002: original metric equivalence,PASS
+0.002: stencil derivative agreement,PASS
+0.002: Step 13 curvature regression,PASS
+0.002: Step 13 peak location,PASS
+0.002: Step 13 horizons and kappa,PASS
+0.002: analytic peak matches isolated candidate,PASS
+0.005: core exact and regular,PASS
+0.005: exterior Schwarzschild and vacuum,PASS
+0.005: original metric equivalence,PASS
+0.005: stencil derivative agreement,PASS
+0.005: Step 13 curvature regression,PASS
+0.005: Step 13 peak location,PASS
+0.005: Step 13 horizons and kappa,PASS
+0.005: analytic peak matches isolated candidate,PASS
+0.01: core exact and regular,PASS
+0.01: exterior Schwarzschild and vacuum,PASS
+0.01: original metric equivalence,PASS
+0.01: stencil derivative agreement,PASS
+0.01: Step 13 curvature regression,PASS
+0.01: Step 13 peak location,PASS
+0.01: Step 13 horizons and kappa,PASS
+0.01: analytic peak matches isolated candidate,PASS
+stencil convergence before roundoff,PASS
+benchmark stencil K relative max error,PASS
