@@ -68,9 +68,46 @@ The currently tracked sequence includes:
 8. critical scaling law;
 9. scaling-law robustness;
 10. comparison with regular black-hole models;
-11. trapped-surface / compactness activation analysis.
+11. trapped-surface / compactness activation analysis;
+12. structural benchmark of the reference Alpha C2 configuration;
+13. structural comparison with Hayward and Bardeen;
+14. analytic curvature audit.
 
-Later validated stages will be incorporated progressively.
+Each validated stage from Step 12 onward ships with a validation report (`*_validacion.md`) next to its script and result tables. Later validated stages will be incorporated progressively.
+
+#### Step 12: structural benchmark
+
+`paso12_benchmark_estructural.py` fixes a reproducible baseline for the reference Alpha C2 configuration (Delta = xi = 1, epsilon = 1e-4), reusing the validated Step 10 functions. It records the near-extremal causal geometry (inner and outer horizons, trapped width of about 1.8e-3 r_s, both surface gravities suppressed to about 7% of Schwarzschild), the transition curvature maximum (K r_s^4 of about 32332, against 20.5 in the de Sitter core), sampled energy-condition fractions and the exact Schwarzschild exterior.
+
+Status: PASS, 9/9 reference checks. The script is a reconstruction of the historical Step 12, not a byte-identical recovery. The historical curvature estimate of about 64595 is kept only for traceability.
+
+#### Step 13: structural comparison
+
+`paso13_comparacion_estructural.py` compares Alpha C2 with the Hayward and Bardeen regular geometries over 13 values of epsilon from 1e-6 to 1e-2, using the same comparison window, sampling and stencil for all three. All models show the generic near-critical exponents of a splitting double root (width and inner surface gravity close to epsilon^(1/2), |f_min| close to epsilon), so these exponents are not a unique prediction of Alpha.
+
+The comparison exposes a trade-off: Alpha has a much narrower trapped region (about 6 to 7 times smaller at epsilon = 1e-4) and an exactly Schwarzschild exterior, at the cost of higher transition curvature, higher inner surface gravity and local WEC violations.
+
+Status: PASS, 31/31 numerical checks.
+
+#### Step 14: analytic curvature audit
+
+`paso14_auditoria_curvatura.py` replaces finite differences with analytic derivatives of the compact quintic profile, including the center and both C2 joins, and checks the curvature reported in Steps 12 and 13. The global maximum of the dimensionless invariant Q = K r_s^4 ell^6 lies inside the transition, at z of about 0.9006, with Q_max of about 37850.54; a supplementary rational interval audit certifies this maximum for the static family. Because Q does not depend on k, the maximum scales exactly as K r_s^4 proportional to k^2 and persists at extremality. The maximum is about 3154 times the activation threshold, so that threshold is an activation scale, not a curvature bound.
+
+The audit also shows fourth-order convergence of the five-point stencil (best tested step h = 1e-4) and identifies the historical gradient peaks of order 1e16 as near-duplicate grid points, not a physical singularity.
+
+Status: PASS, 112/112 numerical checks across 13 configurations.
+
+#### Reproducing Steps 12 to 14
+
+From the repository root:
+
+    python V2/paso12_benchmark_estructural.py
+    python V2/paso13_comparacion_estructural.py --plots
+    python V2/paso14_auditoria_curvatura.py --plots
+
+All three scripts require NumPy, SciPy and Matplotlib (imported by the shared Step 10 module); Step 14 also requires SymPy. The reports were produced with Python 3.14.5, NumPy 2.4.6, SciPy 1.17.1, SymPy 1.14.0 and Matplotlib 3.10.9.
+
+These PASS results are numerical regression and internal-consistency checks, not independent physical validation. Stability, mass-inflation suppression, dynamical formation and a fundamental action remain open. The next planned stage (Step 15) is an optimization of the compact transition that reports the trade-offs rather than a single score.
 
 ## Current status
 
