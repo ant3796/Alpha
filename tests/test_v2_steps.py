@@ -1,5 +1,7 @@
 """Regression tests for the Alpha V2 validation sequence (steps 1-15).
 
+Steps 16-19 are covered in ``test_v2_steps_16_19.py``.
+
 The tests do not re-implement any physics. They run each step script as
 written and check that (a) it finishes without error, (b) its own PASS/FAIL
 checks pass, and (c) the CSV reports it regenerates agree with the reports
@@ -102,12 +104,8 @@ def test_paso11_numerical_reports(workdir):
     assert out.strip()
 
 
-@pytest.mark.xfail(
-    reason=r"plot labels use '\mathcal C' without braces, which Matplotlib "
-    r"mathtext rejects; needs '\mathcal{C}'",
-    strict=False,
-)
 def test_paso11_full_script_with_plots(run_step):
+    """Full step 11 run, including its five figures (mathtext labels)."""
     run_step("paso11_activador_superficie_atrapada")
 
 

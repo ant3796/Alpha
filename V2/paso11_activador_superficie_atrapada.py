@@ -622,12 +622,12 @@ def plot_static_compactness():
     C_a = compactness_alpha(y_grid, k_alpha, Delta, xi)
 
     plt.figure(figsize=(10, 6))
-    plt.plot(y_grid, C_sch, label=r"$\mathcal C_{\rm Sch}=1/y$")
-    plt.plot(y_grid, C_a, label=r"$\mathcal C_\alpha=\mu_\alpha/y$")
-    plt.axhline(1.0, linestyle="--", label=r"$\mathcal C=1$")
-    plt.axhline(C0, linestyle=":", label=rf"$\mathcal C_0={C0}$")
+    plt.plot(y_grid, C_sch, label=r"$\mathcal{C}_{\rm Sch}=1/y$")
+    plt.plot(y_grid, C_a, label=r"$\mathcal{C}_\alpha=\mu_\alpha/y$")
+    plt.axhline(1.0, linestyle="--", label=r"$\mathcal{C}=1$")
+    plt.axhline(C0, linestyle=":", label=rf"$\mathcal{{C}}_0={C0}$")
     plt.xlabel(r"$y=r/r_s$")
-    plt.ylabel(r"compactidad $\mathcal C$")
+    plt.ylabel(r"compactidad $\mathcal{C}$")
     plt.title("Compactidad: Schwarzschild vs modelo α")
     plt.grid(True, alpha=0.3)
     plt.legend()
@@ -647,7 +647,7 @@ def plot_static_f_and_trapped_region():
     trapped_mask = C_a > 1.0
 
     plt.figure(figsize=(10, 6))
-    plt.plot(y_grid, f_a, label=r"$f_\alpha=1-\mathcal C_\alpha$")
+    plt.plot(y_grid, f_a, label=r"$f_\alpha=1-\mathcal{C}_\alpha$")
     plt.axhline(0.0, linestyle="--", label=r"$f=0$")
     plt.fill_between(
         y_grid,
@@ -680,7 +680,7 @@ def plot_activators_comparison():
 
     plt.figure(figsize=(10, 6))
     plt.plot(y_grid, A_K, label=r"activador antiguo $A_K=\chi(K/K_\alpha)$")
-    plt.plot(y_grid, A_C, label=r"activador atrapamiento $A_{\rm trap}=\chi(\mathcal C)$")
+    plt.plot(y_grid, A_C, label=r"activador atrapamiento $A_{\rm trap}=\chi(\mathcal{C})$")
     plt.axvline(1.0, linestyle="--", label=r"$r_s$")
     plt.xlabel(r"$y=r/r_s$")
     plt.ylabel("activación")
@@ -710,10 +710,10 @@ def plot_toy_collapse():
 
     plt.figure(figsize=(10, 6))
     plt.plot(tau, R, label=r"$R(\tau)/r_s$")
-    plt.plot(tau, C, label=r"$\mathcal C(\tau)$")
+    plt.plot(tau, C, label=r"$\mathcal{C}(\tau)$")
     plt.plot(tau, A, label=r"$A_{\rm trap}(\tau)$")
-    plt.axhline(1.0, linestyle="--", label=r"$\mathcal C=1$")
-    plt.axhline(C0, linestyle=":", label=rf"$\mathcal C_0={C0}$")
+    plt.axhline(1.0, linestyle="--", label=r"$\mathcal{C}=1$")
+    plt.axhline(C0, linestyle=":", label=rf"$\mathcal{{C}}_0={C0}$")
     plt.xlabel(r"tiempo adimensional $\tau$")
     plt.ylabel("valor")
     plt.title("Toy model: activación alpha durante colapso")
@@ -745,7 +745,7 @@ def plot_theta_cartoon():
     plt.plot(y, theta_plus, label=r"cartoon $\theta_+$ saliente")
     plt.plot(y, theta_minus, label=r"cartoon $\theta_-$ entrante")
     plt.axhline(0.0, linestyle="--")
-    plt.axvline(1.0, linestyle=":", label=r"$\mathcal C=1$")
+    plt.axvline(1.0, linestyle=":", label=r"$\mathcal{C}=1$")
     plt.fill_between(
         y,
         -1.5,
