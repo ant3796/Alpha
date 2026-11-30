@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checks": 1393,
+  "failed": 0,
+  "rows": 182,
+  "unique_geometries": 117,
+  "reference_csv": "V2\\paso15_optimizacion_transicion_resultados.csv",
+  "epsilon_grid": [
+    1e-06,
+    2e-06,
+    5e-06,
+    1e-05,
+    2e-05,
+    5e-05,
+    0.0001,
+    0.0002,
+    0.0005,
+    0.001,
+    0.002,
+    0.005,
+    0.01
+  ],
+  "note": "Alpha geometries repeated in both protocols; finite-grid regression and static diagnostics only.",
+  "versions": {
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0"
+  }
+}

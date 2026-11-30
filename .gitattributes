@@ -14,3 +14,10 @@
 *.jpeg binary
 *.pdf binary
 *.docx binary
+
+# Preserve frozen Alpha V2 scientific artifacts and their SHA-256 chain
+V2/paso16_comparador_definitivo* -text
+V2/paso17_termodinamica_estatica* -text
+V2/paso18_primera_ley* -text
+V2/paso19_evolucion_masa* -text
+V2/pasos16_19_manifest.json -text
