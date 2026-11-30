@@ -1,0 +1,273 @@
+{
+  "artifacts": {
+    "V2/ALPHA_V2_STEPS_16_19.md": {
+      "bytes": 5405,
+      "provenance": "new validation documentation",
+      "sha256": "81cdb771f43a23cb002263fe50ac5bf23ba6609e68150e511c28cf4505417d79"
+    },
+    "V2/paso16_comparador_definitivo.py": {
+      "bytes": 19641,
+      "provenance": "validated uploaded bytes",
+      "sha256": "f35d59f82e7097beb8dbc64ef11ed9bf2fcaf542811c7b0e52dd4491d3691778"
+    },
+    "V2/paso16_comparador_definitivo_ajustes.csv": {
+      "bytes": 5012,
+      "provenance": "validated uploaded bytes",
+      "sha256": "3010d772e2fb8163db8ae5cb5dce1d0a171f5017f296eafdc28f8edf58f78c6a"
+    },
+    "V2/paso16_comparador_definitivo_benchmark.csv": {
+      "bytes": 13418,
+      "provenance": "validated uploaded bytes",
+      "sha256": "1dcf561f4760654c742593aba5aedea4efe362ae585a655a8d8331d6b6723ad8"
+    },
+    "V2/paso16_comparador_definitivo_checks.csv": {
+      "bytes": 97189,
+      "provenance": "validated uploaded bytes",
+      "sha256": "5f616c44e2f7e4dd8a13445ead9b0311cd4bcac49e645fcf8e9f76b692e554de"
+    },
+    "V2/paso16_comparador_definitivo_equal_depth_K_max.png": {
+      "bytes": 53849,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "3cd9a707c6b5d4e51ac4f03102707eade4ad51b643ec83afd549f989c7f7f806"
+    },
+    "V2/paso16_comparador_definitivo_equal_depth_kappa_minus.png": {
+      "bytes": 146018,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "0e0a88c2aead8ae644fcd388d781d6d5d05c484c12e90aad9525ef28d1329e26"
+    },
+    "V2/paso16_comparador_definitivo_equal_depth_width.png": {
+      "bytes": 145602,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "7f8b3f778d2ef3f381ff6bc93dd55705d3f70be2701f310cee4698f4be510072"
+    },
+    "V2/paso16_comparador_definitivo_equal_parameter_K_max.png": {
+      "bytes": 55447,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "3185c4914744ea8cebf7e67db22ac060c8f7c3b6c12f6afe7dc45f6e9811ef72"
+    },
+    "V2/paso16_comparador_definitivo_equal_parameter_kappa_minus.png": {
+      "bytes": 161571,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "b6af043c23c292347576de39d4122d00f88a04538cdfb83535928c3d6bd5d5f4"
+    },
+    "V2/paso16_comparador_definitivo_equal_parameter_width.png": {
+      "bytes": 154150,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "55db95bc33c1a700672a27034b409e68d90790674f217a0bd890da50e8a426a8"
+    },
+    "V2/paso16_comparador_definitivo_ratios.csv": {
+      "bytes": 44330,
+      "provenance": "validated uploaded bytes",
+      "sha256": "f6dd573398fb799d9220d7742ab6675772df448172dc5adfcda018348291dcc9"
+    },
+    "V2/paso16_comparador_definitivo_resultados.csv": {
+      "bytes": 159900,
+      "provenance": "validated uploaded bytes",
+      "sha256": "d1d934ee4b86d6987da91788361ac0aabf8e5fca78759d114ca1493d901fa69e"
+    },
+    "V2/paso16_comparador_definitivo_summary.json": {
+      "bytes": 590,
+      "provenance": "validated uploaded bytes",
+      "sha256": "ea22bcfdedcd4802f79c312b92f7f833ce5c3fec24359b6c91fe8cdb2ddb6b6e"
+    },
+    "V2/paso16_comparador_definitivo_validacion.md": {
+      "bytes": 4695,
+      "provenance": "new validation documentation",
+      "sha256": "5f5ba968e5b70995f9325f7af8974cd768b3451cca4b545d98726094fabe109a"
+    },
+    "V2/paso16_comparador_definitivo_ventanas.csv": {
+      "bytes": 109352,
+      "provenance": "validated uploaded bytes",
+      "sha256": "0c344c7a7c33fd04027c6806ba47761ee0e566c1e079b453d3aa79098bb9c2ba"
+    },
+    "V2/paso17_termodinamica_estatica.py": {
+      "bytes": 12921,
+      "provenance": "validated uploaded bytes",
+      "sha256": "4517daa826959c6d651790c8551e15648b8d8b2da2ec7f3d69f8e077d0a4c19e"
+    },
+    "V2/paso17_termodinamica_estatica_ajustes.csv": {
+      "bytes": 6441,
+      "provenance": "validated uploaded bytes",
+      "sha256": "4f0c39675d7125298e4fbe10e4b59a7ffcf9d429495f5b9efc22c5f4cdfa32d5"
+    },
+    "V2/paso17_termodinamica_estatica_benchmark.csv": {
+      "bytes": 7995,
+      "provenance": "validated uploaded bytes",
+      "sha256": "961be7bb937afd3c2b22443222f1f439eddfff2102295b6faa1ada6646f98b7e"
+    },
+    "V2/paso17_termodinamica_estatica_checks.csv": {
+      "bytes": 651422,
+      "provenance": "validated uploaded bytes",
+      "sha256": "0e21f22fefee4781c6afb5a31aaf5eb95e1fa511591f1fa47abc35fc13d01857"
+    },
+    "V2/paso17_termodinamica_estatica_equal_depth_C_fixed_dimensionless_ratio_to_Schw.png": {
+      "bytes": 180546,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "9719a147cd46779ceb945ba8909f4166c8984afcd8c7db08712d932012a77c19"
+    },
+    "V2/paso17_termodinamica_estatica_equal_depth_S_BH_ratio.png": {
+      "bytes": 75770,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "bc5bee9c12020210998215c8c7eb1797376148577c93eb21fd79e23602f12219"
+    },
+    "V2/paso17_termodinamica_estatica_equal_depth_T_ratio.png": {
+      "bytes": 143008,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "4c3a67fc3027881e0191c66c5bd7b527a5f6f9f4c6de072da76b385a2601ad0e"
+    },
+    "V2/paso17_termodinamica_estatica_equal_parameter_C_fixed_dimensionless_ratio_to_Schw.png": {
+      "bytes": 198151,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "fcd7005cdc380a5805857697008c1b58f413df01b3635433b672465cded83002"
+    },
+    "V2/paso17_termodinamica_estatica_equal_parameter_S_BH_ratio.png": {
+      "bytes": 78507,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "68acd909afa53ace93f2555731c0be804f6728eaad9960158aa0a29b1454c2b5"
+    },
+    "V2/paso17_termodinamica_estatica_equal_parameter_T_ratio.png": {
+      "bytes": 164890,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "6e61dad5a6bc5f3a799df03832a75fe700c55d1fdd6ef8d57426d5cf1c4877b7"
+    },
+    "V2/paso17_termodinamica_estatica_resultados.csv": {
+      "bytes": 384774,
+      "provenance": "validated uploaded bytes",
+      "sha256": "b0dfef047ea08ba8d3682d18b6211b1071dd24ce5c703724f1be679dd33e175f"
+    },
+    "V2/paso17_termodinamica_estatica_summary.json": {
+      "bytes": 1627,
+      "provenance": "validated uploaded bytes",
+      "sha256": "a6f13513bbf5df580cbc6075e40281d566762cb167f1c593a5d7bea6bd655ebb"
+    },
+    "V2/paso17_termodinamica_estatica_validacion.md": {
+      "bytes": 3672,
+      "provenance": "new validation documentation",
+      "sha256": "789934da5b5273f551518483062b7c0824bbd7cb952f94ddd92c89fe3d4518fd"
+    },
+    "V2/paso18_primera_ley.py": {
+      "bytes": 14540,
+      "provenance": "validated uploaded bytes",
+      "sha256": "935dd559b4dc4e73464c545a6b40d34ce6a31f66a97561e9419dcf1508f4df78"
+    },
+    "V2/paso18_primera_ley_balance.png": {
+      "bytes": 44314,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "419e676c430b1d19f99bbf7c9a1912c21413cb8188533f682790ae129f60349a"
+    },
+    "V2/paso18_primera_ley_benchmark.csv": {
+      "bytes": 17290,
+      "provenance": "validated uploaded bytes",
+      "sha256": "7378d7862dc440757f934b203f3d6b005784606f36c67f9eecaaa97dd256a064"
+    },
+    "V2/paso18_primera_ley_checks.csv": {
+      "bytes": 2253899,
+      "provenance": "validated uploaded bytes",
+      "sha256": "c14dab6ac303554ea92ade5337484330026ab09a31d7a424a5ffbc572207d326"
+    },
+    "V2/paso18_primera_ley_fixed_K_alpha.png": {
+      "bytes": 97034,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "0fadeccbcc7abab92a98d3a9d6a7761424ac4f39706c3f3f7158e5b66acada35"
+    },
+    "V2/paso18_primera_ley_fixed_dimensionless.png": {
+      "bytes": 98111,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "a57979a6b120baab51bcb49c66dcbf391a59f85badde9895388af6338ddc419e"
+    },
+    "V2/paso18_primera_ley_fixed_physical_scale.png": {
+      "bytes": 67661,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "095ce292cc555e6044dc90b76dd3a78b232213b7ba341311ce538300589e293a"
+    },
+    "V2/paso18_primera_ley_integrabilidad.csv": {
+      "bytes": 1184,
+      "provenance": "validated uploaded bytes",
+      "sha256": "9468466eaadcc76bd63f55135966056f8841dd6aa8a378005f461840350824d1"
+    },
+    "V2/paso18_primera_ley_resultados.csv": {
+      "bytes": 895937,
+      "provenance": "validated uploaded bytes",
+      "sha256": "37980f04b77877ddf36b9226eae985ba9942c016aaf1a8eedfcaa8cbf5780ecd"
+    },
+    "V2/paso18_primera_ley_summary.json": {
+      "bytes": 1839,
+      "provenance": "validated uploaded bytes",
+      "sha256": "9e49efc4e96f08acbaf78e1ddb0c462d15de5ee7ac5d6298b5f30a65288b9b0f"
+    },
+    "V2/paso18_primera_ley_validacion.md": {
+      "bytes": 3927,
+      "provenance": "new validation documentation",
+      "sha256": "33fef1a7ad5335e15307667d73e525d7bd4494bccc223ced1b4f7ce27d79a4a4"
+    },
+    "V2/paso18_primera_ley_variacion_escala.csv": {
+      "bytes": 34456,
+      "provenance": "validated uploaded bytes",
+      "sha256": "659fc616d4de9df6c35f723513ac94a890148701eda26e9d673357ace388ded2"
+    },
+    "V2/paso19_evolucion_masa.py": {
+      "bytes": 15244,
+      "provenance": "validated uploaded bytes",
+      "sha256": "69d6272dfd546157f7649ce03ad39e132f8f97d3493564693a0140a9bd7e64b4"
+    },
+    "V2/paso19_evolucion_masa_ajustes.csv": {
+      "bytes": 1099,
+      "provenance": "validated uploaded bytes",
+      "sha256": "109981d11a30fad4caeb6337c9c9adaa79dfdabf1b764d1946138c7b4318590c"
+    },
+    "V2/paso19_evolucion_masa_checks.csv": {
+      "bytes": 1343814,
+      "provenance": "validated uploaded bytes",
+      "sha256": "155ebf5ddfc6e589bfdaf3e943cf9f2b17639773948493b0259da642986a0089"
+    },
+    "V2/paso19_evolucion_masa_criticos.csv": {
+      "bytes": 1453,
+      "provenance": "validated uploaded bytes",
+      "sha256": "77fba021469776f83a0c7daf241fbb362c4ee06e65cdf190c9051c081bf77d8a"
+    },
+    "V2/paso19_evolucion_masa_curvature.png": {
+      "bytes": 111173,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "1270382c62183f804afcc502abe97b79284400788edb574efbd5e4f2fd363d97"
+    },
+    "V2/paso19_evolucion_masa_heat_capacity.png": {
+      "bytes": 83766,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "9ede59b6a80991fe652db84b551c57d7c4e737a71af5b5479708d4d889aa087f"
+    },
+    "V2/paso19_evolucion_masa_horizons.png": {
+      "bytes": 94594,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "ce964cd5977c7263aa1c728e8054631589743e67dcd9e4c749bd0af976404252"
+    },
+    "V2/paso19_evolucion_masa_resultados.csv": {
+      "bytes": 1090391,
+      "provenance": "validated uploaded bytes",
+      "sha256": "ed4b69e73f5ab9be7967010187bac60ab90805cb981359e00a58ace30f1ad508"
+    },
+    "V2/paso19_evolucion_masa_summary.json": {
+      "bytes": 2573,
+      "provenance": "validated uploaded bytes",
+      "sha256": "6ac3126eab6e9fa190096b2c233df10edaeec202ba8da36d6c103c38f4f08e7a"
+    },
+    "V2/paso19_evolucion_masa_temperature.png": {
+      "bytes": 122729,
+      "provenance": "original local PNG; hash recorded at publication",
+      "sha256": "95b11c40ed2ac322c33499567a6f9f7d75fe57b59dbabae7f8fef343199a0f66"
+    },
+    "V2/paso19_evolucion_masa_validacion.md": {
+      "bytes": 4511,
+      "provenance": "new validation documentation",
+      "sha256": "09937cb7eec291174c840b3aaf287d5b6728bcf3d29b0810a1d5ba366d6dc555"
+    }
+  },
+  "notes": [
+    "27 original file hashes checked against uploaded validated artifacts.",
+    "20 original local PNGs hashed at publication; uploaded web previews were not used as replacements.",
+    "CSV byte sequences preserved; checks are numerical diagnostics, not physical observations."
+  ],
+  "original_artifact_count": 47,
+  "schema": 1,
+  "source_base": "9fb2226067b957f36590190bee6adbdda17273bf",
+  "validation_docs": 5
+}

@@ -1,0 +1,1394 @@
+check,status,detail
+Alpha_C2_D1/global_C_grid,PASS,
+Alpha_C2_D1/global_Q_grid,PASS,
+Alpha_C2_D1/stencil_Cp/0.91272,PASS,4.92812805914145 vs 4.92812805877568
+Alpha_C2_D1/stencil_Q/0.91272,PASS,6463.46257219526 vs 6463.46257302943
+Alpha_C2_D1/stencil_Cp/0.94545,PASS,2.3533113651899 vs 2.35331136525851
+Alpha_C2_D1/stencil_Q/0.94545,PASS,21352.748744264 vs 21352.7487409555
+Alpha_C2_D1/stencil_Cp/0.97818,PASS,-0.774035433684703 vs -0.774035433665129
+Alpha_C2_D1/stencil_Q/0.97818,PASS,1211.88761188267 vs 1211.8876088981
+Alpha_C2_D2/global_C_grid,PASS,
+Alpha_C2_D2/global_Q_grid,PASS,
+Alpha_C2_D2/stencil_Cp/0.86615,PASS,5.81200210128341 vs 5.8120021012098
+Alpha_C2_D2/stencil_Q/0.86615,PASS,768.601784671841 vs 768.601788205048
+Alpha_C2_D2/stencil_Cp/0.91634,PASS,1.62365870523741 vs 1.62365870525501
+Alpha_C2_D2/stencil_Q/0.91634,PASS,9501.45764342542 vs 9501.45763782941
+Alpha_C2_D2/stencil_Cp/0.96654,PASS,-0.918128029511107 vs -0.918128029512485
+Alpha_C2_D2/stencil_Q/0.96654,PASS,160.621845465814 vs 160.621845425328
+Alpha_C2_D4/global_C_grid,PASS,
+Alpha_C2_D4/global_Q_grid,PASS,
+Alpha_C2_D4/stencil_Cp/0.81178,PASS,6.86576878449943 vs 6.86576878449927
+Alpha_C2_D4/stencil_Q/0.81178,PASS,1457.40702775809 vs 1457.40702110233
+Alpha_C2_D4/stencil_Cp/0.88236,PASS,0.690609084525945 vs 0.690609084529152
+Alpha_C2_D4/stencil_Q/0.88236,PASS,3710.23047162509 vs 3710.23047335719
+Alpha_C2_D4/stencil_Cp/0.95294,PASS,-1.03307544730465 vs -1.03307544730591
+Alpha_C2_D4/stencil_Q/0.95294,PASS,17.3678200544181 vs 17.3678201803197
+Alpha_C3_D4/global_C_grid,PASS,
+Alpha_C3_D4/global_Q_grid,PASS,
+Alpha_C3_D4/stencil_Cp/0.81178,PASS,7.54931019511957 vs 7.54931019504755
+Alpha_C3_D4/stencil_Q/0.81178,PASS,413.574624225339 vs 413.574625604635
+Alpha_C3_D4/stencil_Cp/0.88236,PASS,0.487760130520358 vs 0.487760130526982
+Alpha_C3_D4/stencil_Q/0.88236,PASS,4704.06341351015 vs 4704.06340771333
+Alpha_C3_D4/stencil_Cp/0.95294,PASS,-1.0781336309134 vs -1.07813363091458
+Alpha_C3_D4/stencil_Q/0.95294,PASS,10.4662746269987 vs 10.4662746242329
+Alpha_C2_D8/global_C_grid,PASS,
+Alpha_C2_D8/global_Q_grid,PASS,
+Alpha_C2_D8/stencil_Cp/0.75469,PASS,7.64839221126 vs 7.64839221128623
+Alpha_C2_D8/stencil_Q/0.75469,PASS,9853.86895076875 vs 9853.86896070064
+Alpha_C2_D8/stencil_Cp/0.84668,PASS,-0.230943218349042 vs -0.230943218348933
+Alpha_C2_D8/stencil_Q/0.84668,PASS,1084.38384662133 vs 1084.38384729209
+Alpha_C2_D8/stencil_Cp/0.93867,PASS,-1.11052353944406 vs -1.11052353944504
+Alpha_C2_D8/stencil_Q/0.93867,PASS,12.2972348166335 vs 12.2972348578136
+Hayward/global_C_grid,PASS,
+Hayward/global_Q_grid,PASS,
+Hayward/stencil_Cp/0.20000,PASS,0.392101284958428 vs 0.392101284958322
+Hayward/stencil_Q/0.20000,PASS,22.7096986787702 vs 22.7096986675099
+Hayward/stencil_Cp/0.80000,PASS,0.520702108003695 vs 0.520702108003275
+Hayward/stencil_Q/0.80000,PASS,5.24899930185298 vs 5.24899934698335
+Hayward/stencil_Cp/2.00000,PASS,-0.148148148148148 vs -0.148148148148332
+Hayward/stencil_Q/2.00000,PASS,0.0719402530102119 vs 0.0719402531111539
+Bardeen/global_C_grid,PASS,
+Bardeen/global_Q_grid,PASS,
+Bardeen/stencil_Cp/0.20000,PASS,0.355387966781473 vs 0.355387966781394
+Bardeen/stencil_Q/0.20000,PASS,18.0429769192045 vs 18.0429769239207
+Bardeen/stencil_Cp/0.80000,PASS,0.315877924105449 vs 0.315877924105164
+Bardeen/stencil_Q/0.80000,PASS,2.08877251776546 vs 2.08877253252123
+Bardeen/stencil_Cp/2.00000,PASS,-0.0715541752799933 vs -0.0715541752797921
+Bardeen/stencil_Q/2.00000,PASS,0.0384 vs 0.0383999999764478
+Hayward critical scale,PASS,0.5291336839894 vs 0.5291336839894
+Bardeen critical scale,PASS,0.384900179459751 vs 0.384900179459751
+equal_parameter/1e-06/Alpha_C2_D1/horizons,PASS,
+equal_parameter/1e-06/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/1e-06/Alpha_C2_D1/minimum_depth,PASS,-3.33333222135579e-07 vs -3.33333222222284e-07
+equal_parameter/1e-06/Alpha_C2_D1/exterior,PASS,
+equal_parameter/1e-06/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/1e-06/Alpha_C2_D2/horizons,PASS,
+equal_parameter/1e-06/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/1e-06/Alpha_C2_D2/minimum_depth,PASS,-3.33333222135579e-07 vs -3.33333222222284e-07
+equal_parameter/1e-06/Alpha_C2_D2/exterior,PASS,
+equal_parameter/1e-06/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/1e-06/Alpha_C2_D4/horizons,PASS,
+equal_parameter/1e-06/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/1e-06/Alpha_C2_D4/minimum_depth,PASS,-3.33333222357624e-07 vs -3.33333222222284e-07
+equal_parameter/1e-06/Alpha_C2_D4/exterior,PASS,
+equal_parameter/1e-06/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/1e-06/Alpha_C3_D4/horizons,PASS,
+equal_parameter/1e-06/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/1e-06/Alpha_C3_D4/minimum_depth,PASS,-3.33333222357624e-07 vs -3.33333222222284e-07
+equal_parameter/1e-06/Alpha_C3_D4/exterior,PASS,
+equal_parameter/1e-06/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/1e-06/Alpha_C2_D8/horizons,PASS,
+equal_parameter/1e-06/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/1e-06/Alpha_C2_D8/minimum_depth,PASS,-3.33333222135579e-07 vs -3.33333222222284e-07
+equal_parameter/1e-06/Alpha_C2_D8/exterior,PASS,
+equal_parameter/1e-06/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/1e-06/Hayward/horizons,PASS,
+equal_parameter/1e-06/Hayward/finite_curvature,PASS,
+equal_parameter/1e-06/Hayward/minimum_depth,PASS,-6.66667222093409e-07 vs -6.66667222222716e-07
+equal_parameter/1e-06/Hayward/NEC_WEC,PASS,
+equal_parameter/1e-06/Bardeen/horizons,PASS,
+equal_parameter/1e-06/Bardeen/finite_curvature,PASS,
+equal_parameter/1e-06/Bardeen/minimum_depth,PASS,-1.00000100000663e-06 vs -1.000001000001e-06
+equal_parameter/1e-06/Bardeen/NEC_WEC,PASS,
+equal_parameter/2e-06/Alpha_C2_D1/horizons,PASS,
+equal_parameter/2e-06/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/2e-06/Alpha_C2_D1/minimum_depth,PASS,-6.66666222226553e-07 vs -6.66666222222716e-07
+equal_parameter/2e-06/Alpha_C2_D1/exterior,PASS,
+equal_parameter/2e-06/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/2e-06/Alpha_C2_D2/horizons,PASS,
+equal_parameter/2e-06/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/2e-06/Alpha_C2_D2/minimum_depth,PASS,-6.66666222226553e-07 vs -6.66666222222716e-07
+equal_parameter/2e-06/Alpha_C2_D2/exterior,PASS,
+equal_parameter/2e-06/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/2e-06/Alpha_C2_D4/horizons,PASS,
+equal_parameter/2e-06/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/2e-06/Alpha_C2_D4/minimum_depth,PASS,-6.66666222226553e-07 vs -6.66666222222716e-07
+equal_parameter/2e-06/Alpha_C2_D4/exterior,PASS,
+equal_parameter/2e-06/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/2e-06/Alpha_C3_D4/horizons,PASS,
+equal_parameter/2e-06/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/2e-06/Alpha_C3_D4/minimum_depth,PASS,-6.66666222226553e-07 vs -6.66666222222716e-07
+equal_parameter/2e-06/Alpha_C3_D4/exterior,PASS,
+equal_parameter/2e-06/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/2e-06/Alpha_C2_D8/horizons,PASS,
+equal_parameter/2e-06/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/2e-06/Alpha_C2_D8/minimum_depth,PASS,-6.66666222226553e-07 vs -6.66666222222716e-07
+equal_parameter/2e-06/Alpha_C2_D8/exterior,PASS,
+equal_parameter/2e-06/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/2e-06/Hayward/horizons,PASS,
+equal_parameter/2e-06/Hayward/finite_curvature,PASS,
+equal_parameter/2e-06/Hayward/minimum_depth,PASS,-1.33333555552007e-06 vs -1.33333555555951e-06
+equal_parameter/2e-06/Hayward/NEC_WEC,PASS,
+equal_parameter/2e-06/Bardeen/horizons,PASS,
+equal_parameter/2e-06/Bardeen/finite_curvature,PASS,
+equal_parameter/2e-06/Bardeen/minimum_depth,PASS,-2.00000399996902e-06 vs -2.000004000008e-06
+equal_parameter/2e-06/Bardeen/NEC_WEC,PASS,
+equal_parameter/5e-06/Alpha_C2_D1/horizons,PASS,
+equal_parameter/5e-06/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/5e-06/Alpha_C2_D1/minimum_depth,PASS,-1.66666388889958e-06 vs -1.66666388889661e-06
+equal_parameter/5e-06/Alpha_C2_D1/exterior,PASS,
+equal_parameter/5e-06/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/5e-06/Alpha_C2_D2/horizons,PASS,
+equal_parameter/5e-06/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/5e-06/Alpha_C2_D2/minimum_depth,PASS,-1.66666388889958e-06 vs -1.66666388889661e-06
+equal_parameter/5e-06/Alpha_C2_D2/exterior,PASS,
+equal_parameter/5e-06/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/5e-06/Alpha_C2_D4/horizons,PASS,
+equal_parameter/5e-06/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/5e-06/Alpha_C2_D4/minimum_depth,PASS,-1.66666388889958e-06 vs -1.66666388889661e-06
+equal_parameter/5e-06/Alpha_C2_D4/exterior,PASS,
+equal_parameter/5e-06/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/5e-06/Alpha_C3_D4/horizons,PASS,
+equal_parameter/5e-06/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/5e-06/Alpha_C3_D4/minimum_depth,PASS,-1.66666388889958e-06 vs -1.66666388889661e-06
+equal_parameter/5e-06/Alpha_C3_D4/exterior,PASS,
+equal_parameter/5e-06/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/5e-06/Alpha_C2_D8/horizons,PASS,
+equal_parameter/5e-06/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/5e-06/Alpha_C2_D8/minimum_depth,PASS,-1.66666388889958e-06 vs -1.66666388889661e-06
+equal_parameter/5e-06/Alpha_C2_D8/exterior,PASS,
+equal_parameter/5e-06/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/5e-06/Hayward/horizons,PASS,
+equal_parameter/5e-06/Hayward/finite_curvature,PASS,
+equal_parameter/5e-06/Hayward/minimum_depth,PASS,-3.33334722246725e-06 vs -3.33334722228395e-06
+equal_parameter/5e-06/Hayward/NEC_WEC,PASS,
+equal_parameter/5e-06/Bardeen/horizons,PASS,
+equal_parameter/5e-06/Bardeen/finite_curvature,PASS,
+equal_parameter/5e-06/Bardeen/minimum_depth,PASS,-5.00002500025687e-06 vs -5.000025000125e-06
+equal_parameter/5e-06/Bardeen/NEC_WEC,PASS,
+equal_parameter/1e-05/Alpha_C2_D1/horizons,PASS,
+equal_parameter/1e-05/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/1e-05/Alpha_C2_D1/minimum_depth,PASS,-3.33332222246518e-06 vs -3.33332222228395e-06
+equal_parameter/1e-05/Alpha_C2_D1/exterior,PASS,
+equal_parameter/1e-05/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/1e-05/Alpha_C2_D2/horizons,PASS,
+equal_parameter/1e-05/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/1e-05/Alpha_C2_D2/minimum_depth,PASS,-3.33332222224314e-06 vs -3.33332222228395e-06
+equal_parameter/1e-05/Alpha_C2_D2/exterior,PASS,
+equal_parameter/1e-05/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/1e-05/Alpha_C2_D4/horizons,PASS,
+equal_parameter/1e-05/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/1e-05/Alpha_C2_D4/minimum_depth,PASS,-3.33332222246518e-06 vs -3.33332222228395e-06
+equal_parameter/1e-05/Alpha_C2_D4/exterior,PASS,
+equal_parameter/1e-05/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/1e-05/Alpha_C3_D4/horizons,PASS,
+equal_parameter/1e-05/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/1e-05/Alpha_C3_D4/minimum_depth,PASS,-3.33332222224314e-06 vs -3.33332222228395e-06
+equal_parameter/1e-05/Alpha_C3_D4/exterior,PASS,
+equal_parameter/1e-05/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/1e-05/Alpha_C2_D8/horizons,PASS,
+equal_parameter/1e-05/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/1e-05/Alpha_C2_D8/minimum_depth,PASS,-3.33332222246518e-06 vs -3.33332222228395e-06
+equal_parameter/1e-05/Alpha_C2_D8/exterior,PASS,
+equal_parameter/1e-05/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/1e-05/Hayward/horizons,PASS,
+equal_parameter/1e-05/Hayward/finite_curvature,PASS,
+equal_parameter/1e-05/Hayward/minimum_depth,PASS,-6.66672222271458e-06 vs -6.66672222271605e-06
+equal_parameter/1e-05/Hayward/NEC_WEC,PASS,
+equal_parameter/1e-05/Bardeen/horizons,PASS,
+equal_parameter/1e-05/Bardeen/finite_curvature,PASS,
+equal_parameter/1e-05/Bardeen/minimum_depth,PASS,-1.0000100000962e-05 vs -1.0000100001e-05
+equal_parameter/1e-05/Bardeen/NEC_WEC,PASS,
+equal_parameter/2e-05/Alpha_C2_D1/horizons,PASS,
+equal_parameter/2e-05/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/2e-05/Alpha_C2_D1/minimum_depth,PASS,-6.66662222270631e-06 vs -6.66662222271604e-06
+equal_parameter/2e-05/Alpha_C2_D1/exterior,PASS,
+equal_parameter/2e-05/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/2e-05/Alpha_C2_D2/horizons,PASS,
+equal_parameter/2e-05/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/2e-05/Alpha_C2_D2/minimum_depth,PASS,-6.66662222270631e-06 vs -6.66662222271604e-06
+equal_parameter/2e-05/Alpha_C2_D2/exterior,PASS,
+equal_parameter/2e-05/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/2e-05/Alpha_C2_D4/horizons,PASS,
+equal_parameter/2e-05/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/2e-05/Alpha_C2_D4/minimum_depth,PASS,-6.66662222270631e-06 vs -6.66662222271604e-06
+equal_parameter/2e-05/Alpha_C2_D4/exterior,PASS,
+equal_parameter/2e-05/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/2e-05/Alpha_C3_D4/horizons,PASS,
+equal_parameter/2e-05/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/2e-05/Alpha_C3_D4/minimum_depth,PASS,-6.66662222270631e-06 vs -6.66662222271604e-06
+equal_parameter/2e-05/Alpha_C3_D4/exterior,PASS,
+equal_parameter/2e-05/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/2e-05/Alpha_C2_D8/horizons,PASS,
+equal_parameter/2e-05/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/2e-05/Alpha_C2_D8/minimum_depth,PASS,-6.66662222270631e-06 vs -6.66662222271604e-06
+equal_parameter/2e-05/Alpha_C2_D8/exterior,PASS,
+equal_parameter/2e-05/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/2e-05/Hayward/horizons,PASS,
+equal_parameter/2e-05/Hayward/finite_curvature,PASS,
+equal_parameter/2e-05/Hayward/minimum_depth,PASS,-1.3333555559436e-05 vs -1.33335555595062e-05
+equal_parameter/2e-05/Hayward/NEC_WEC,PASS,
+equal_parameter/2e-05/Bardeen/horizons,PASS,
+equal_parameter/2e-05/Bardeen/finite_curvature,PASS,
+equal_parameter/2e-05/Bardeen/minimum_depth,PASS,-2.00004000079357e-05 vs -2.00004000080002e-05
+equal_parameter/2e-05/Bardeen/NEC_WEC,PASS,
+equal_parameter/5e-05/Alpha_C2_D1/horizons,PASS,
+equal_parameter/5e-05/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/5e-05/Alpha_C2_D1/minimum_depth,PASS,-1.66663888965246e-05 vs -1.66663888966047e-05
+equal_parameter/5e-05/Alpha_C2_D1/exterior,PASS,
+equal_parameter/5e-05/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/5e-05/Alpha_C2_D2/horizons,PASS,
+equal_parameter/5e-05/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/5e-05/Alpha_C2_D2/minimum_depth,PASS,-1.66663888965246e-05 vs -1.66663888966047e-05
+equal_parameter/5e-05/Alpha_C2_D2/exterior,PASS,
+equal_parameter/5e-05/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/5e-05/Alpha_C2_D4/horizons,PASS,
+equal_parameter/5e-05/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/5e-05/Alpha_C2_D4/minimum_depth,PASS,-1.66663888967467e-05 vs -1.66663888966047e-05
+equal_parameter/5e-05/Alpha_C2_D4/exterior,PASS,
+equal_parameter/5e-05/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/5e-05/Alpha_C3_D4/horizons,PASS,
+equal_parameter/5e-05/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/5e-05/Alpha_C3_D4/minimum_depth,PASS,-1.66663888965246e-05 vs -1.66663888966047e-05
+equal_parameter/5e-05/Alpha_C3_D4/exterior,PASS,
+equal_parameter/5e-05/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/5e-05/Alpha_C2_D8/horizons,PASS,
+equal_parameter/5e-05/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/5e-05/Alpha_C2_D8/minimum_depth,PASS,-1.66663888965246e-05 vs -1.66663888966047e-05
+equal_parameter/5e-05/Alpha_C2_D8/exterior,PASS,
+equal_parameter/5e-05/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/5e-05/Hayward/horizons,PASS,
+equal_parameter/5e-05/Hayward/finite_curvature,PASS,
+equal_parameter/5e-05/Hayward/minimum_depth,PASS,-3.33347222838398e-05 vs -3.33347222839534e-05
+equal_parameter/5e-05/Hayward/NEC_WEC,PASS,
+equal_parameter/5e-05/Bardeen/horizons,PASS,
+equal_parameter/5e-05/Bardeen/finite_curvature,PASS,
+equal_parameter/5e-05/Bardeen/minimum_depth,PASS,-5.00025001251014e-05 vs -5.00025001250062e-05
+equal_parameter/5e-05/Bardeen/NEC_WEC,PASS,
+equal_parameter/0.0001/Alpha_C2_D1/horizons,PASS,
+equal_parameter/0.0001/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/0.0001/Alpha_C2_D1/minimum_depth,PASS,-3.33322222840771e-05 vs -3.33322222839465e-05
+equal_parameter/0.0001/Alpha_C2_D1/exterior,PASS,
+equal_parameter/0.0001/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/0.0001/Alpha_C2_D2/horizons,PASS,
+equal_parameter/0.0001/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/0.0001/Alpha_C2_D2/minimum_depth,PASS,-3.3332222283855e-05 vs -3.33322222839465e-05
+equal_parameter/0.0001/Alpha_C2_D2/exterior,PASS,
+equal_parameter/0.0001/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/0.0001/Alpha_C2_D4/horizons,PASS,
+equal_parameter/0.0001/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/0.0001/Alpha_C2_D4/minimum_depth,PASS,-3.33322222840771e-05 vs -3.33322222839465e-05
+equal_parameter/0.0001/Alpha_C2_D4/exterior,PASS,
+equal_parameter/0.0001/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/0.0001/Alpha_C3_D4/horizons,PASS,
+equal_parameter/0.0001/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/0.0001/Alpha_C3_D4/minimum_depth,PASS,-3.3332222283855e-05 vs -3.33322222839465e-05
+equal_parameter/0.0001/Alpha_C3_D4/exterior,PASS,
+equal_parameter/0.0001/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/0.0001/Alpha_C2_D8/horizons,PASS,
+equal_parameter/0.0001/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/0.0001/Alpha_C2_D8/minimum_depth,PASS,-3.33322222840771e-05 vs -3.33322222839465e-05
+equal_parameter/0.0001/Alpha_C2_D8/exterior,PASS,
+equal_parameter/0.0001/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/0.0001/Hayward/horizons,PASS,
+equal_parameter/0.0001/Hayward/finite_curvature,PASS,
+equal_parameter/0.0001/Hayward/minimum_depth,PASS,-6.66722227160577e-05 vs -6.66722227160947e-05
+equal_parameter/0.0001/Hayward/NEC_WEC,PASS,
+equal_parameter/0.0001/Bardeen/horizons,PASS,
+equal_parameter/0.0001/Bardeen/finite_curvature,PASS,
+equal_parameter/0.0001/Bardeen/minimum_depth,PASS,-0.000100010001000017 vs -0.0001000100010001
+equal_parameter/0.0001/Bardeen/NEC_WEC,PASS,
+equal_parameter/0.0002/Alpha_C2_D1/horizons,PASS,
+equal_parameter/0.0002/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/0.0002/Alpha_C2_D1/minimum_depth,PASS,-6.66622227161184e-05 vs -6.66622227159836e-05
+equal_parameter/0.0002/Alpha_C2_D1/exterior,PASS,
+equal_parameter/0.0002/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/0.0002/Alpha_C2_D2/horizons,PASS,
+equal_parameter/0.0002/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/0.0002/Alpha_C2_D2/minimum_depth,PASS,-6.66622227161184e-05 vs -6.66622227159836e-05
+equal_parameter/0.0002/Alpha_C2_D2/exterior,PASS,
+equal_parameter/0.0002/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/0.0002/Alpha_C2_D4/horizons,PASS,
+equal_parameter/0.0002/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/0.0002/Alpha_C2_D4/minimum_depth,PASS,-6.66622227158964e-05 vs -6.66622227159836e-05
+equal_parameter/0.0002/Alpha_C2_D4/exterior,PASS,
+equal_parameter/0.0002/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/0.0002/Alpha_C3_D4/horizons,PASS,
+equal_parameter/0.0002/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/0.0002/Alpha_C3_D4/minimum_depth,PASS,-6.66622227158964e-05 vs -6.66622227159836e-05
+equal_parameter/0.0002/Alpha_C3_D4/exterior,PASS,
+equal_parameter/0.0002/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/0.0002/Alpha_C2_D8/horizons,PASS,
+equal_parameter/0.0002/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/0.0002/Alpha_C2_D8/minimum_depth,PASS,-6.66622227158964e-05 vs -6.66622227159836e-05
+equal_parameter/0.0002/Alpha_C2_D8/exterior,PASS,
+equal_parameter/0.0002/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/0.0002/Hayward/horizons,PASS,
+equal_parameter/0.0002/Hayward/finite_curvature,PASS,
+equal_parameter/0.0002/Hayward/minimum_depth,PASS,-0.000133355559506887 vs -0.000133355559506897
+equal_parameter/0.0002/Hayward/NEC_WEC,PASS,
+equal_parameter/0.0002/Bardeen/horizons,PASS,
+equal_parameter/0.0002/Bardeen/finite_curvature,PASS,
+equal_parameter/0.0002/Bardeen/minimum_depth,PASS,-0.000200040008001556 vs -0.0002000400080016
+equal_parameter/0.0002/Bardeen/NEC_WEC,PASS,
+equal_parameter/0.0005/Alpha_C2_D1/horizons,PASS,
+equal_parameter/0.0005/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/0.0005/Alpha_C2_D1/minimum_depth,PASS,-0.0001666388966024 vs -0.000166638896602367
+equal_parameter/0.0005/Alpha_C2_D1/exterior,PASS,
+equal_parameter/0.0005/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/0.0005/Alpha_C2_D2/horizons,PASS,
+equal_parameter/0.0005/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/0.0005/Alpha_C2_D2/minimum_depth,PASS,-0.0001666388966024 vs -0.000166638896602367
+equal_parameter/0.0005/Alpha_C2_D2/exterior,PASS,
+equal_parameter/0.0005/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/0.0005/Alpha_C2_D4/horizons,PASS,
+equal_parameter/0.0005/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/0.0005/Alpha_C2_D4/minimum_depth,PASS,-0.000166638896602178 vs -0.000166638896602367
+equal_parameter/0.0005/Alpha_C2_D4/exterior,PASS,
+equal_parameter/0.0005/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/0.0005/Alpha_C3_D4/horizons,PASS,
+equal_parameter/0.0005/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/0.0005/Alpha_C3_D4/minimum_depth,PASS,-0.000166638896602178 vs -0.000166638896602367
+equal_parameter/0.0005/Alpha_C3_D4/exterior,PASS,
+equal_parameter/0.0005/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/0.0005/Alpha_C2_D8/horizons,PASS,
+equal_parameter/0.0005/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/0.0005/Alpha_C2_D8/minimum_depth,PASS,-0.0001666388966024 vs -0.000166638896602367
+equal_parameter/0.0005/Alpha_C2_D8/exterior,PASS,
+equal_parameter/0.0005/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/0.0005/Hayward/horizons,PASS,
+equal_parameter/0.0005/Hayward/finite_curvature,PASS,
+equal_parameter/0.0005/Hayward/minimum_depth,PASS,-0.000333472283978953 vs -0.000333472283978923
+equal_parameter/0.0005/Hayward/NEC_WEC,PASS,
+equal_parameter/0.0005/Bardeen/horizons,PASS,
+equal_parameter/0.0005/Bardeen/finite_curvature,PASS,
+equal_parameter/0.0005/Bardeen/minimum_depth,PASS,-0.000500250125062385 vs -0.000500250125062531
+equal_parameter/0.0005/Bardeen/NEC_WEC,PASS,
+equal_parameter/0.001/Alpha_C2_D1/horizons,PASS,
+equal_parameter/0.001/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/0.001/Alpha_C2_D1/minimum_depth,PASS,-0.000333222283909418 vs -0.000333222283909495
+equal_parameter/0.001/Alpha_C2_D1/exterior,PASS,
+equal_parameter/0.001/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/0.001/Alpha_C2_D2/horizons,PASS,
+equal_parameter/0.001/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/0.001/Alpha_C2_D2/minimum_depth,PASS,-0.000333222283909418 vs -0.000333222283909495
+equal_parameter/0.001/Alpha_C2_D2/exterior,PASS,
+equal_parameter/0.001/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/0.001/Alpha_C2_D4/horizons,PASS,
+equal_parameter/0.001/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/0.001/Alpha_C2_D4/minimum_depth,PASS,-0.000333222283909418 vs -0.000333222283909495
+equal_parameter/0.001/Alpha_C2_D4/exterior,PASS,
+equal_parameter/0.001/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/0.001/Alpha_C3_D4/horizons,PASS,
+equal_parameter/0.001/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/0.001/Alpha_C3_D4/minimum_depth,PASS,-0.000333222283909418 vs -0.000333222283909495
+equal_parameter/0.001/Alpha_C3_D4/exterior,PASS,
+equal_parameter/0.001/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/0.001/Alpha_C2_D8/horizons,PASS,
+equal_parameter/0.001/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/0.001/Alpha_C2_D8/minimum_depth,PASS,-0.000333222283909418 vs -0.000333222283909495
+equal_parameter/0.001/Alpha_C2_D8/exterior,PASS,
+equal_parameter/0.001/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/0.001/Hayward/horizons,PASS,
+equal_parameter/0.001/Hayward/finite_curvature,PASS,
+equal_parameter/0.001/Hayward/minimum_depth,PASS,-0.000667222716502325 vs -0.00066722271650248
+equal_parameter/0.001/Hayward/NEC_WEC,PASS,
+equal_parameter/0.001/Bardeen/horizons,PASS,
+equal_parameter/0.001/Bardeen/finite_curvature,PASS,
+equal_parameter/0.001/Bardeen/minimum_depth,PASS,-0.00100100100100109 vs -0.001001001001001
+equal_parameter/0.001/Bardeen/NEC_WEC,PASS,
+equal_parameter/0.002/Alpha_C2_D1/horizons,PASS,
+equal_parameter/0.002/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/0.002/Alpha_C2_D1/minimum_depth,PASS,-0.000666222715391962 vs -0.000666222715391911
+equal_parameter/0.002/Alpha_C2_D1/exterior,PASS,
+equal_parameter/0.002/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/0.002/Alpha_C2_D2/horizons,PASS,
+equal_parameter/0.002/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/0.002/Alpha_C2_D2/minimum_depth,PASS,-0.000666222715391962 vs -0.000666222715391911
+equal_parameter/0.002/Alpha_C2_D2/exterior,PASS,
+equal_parameter/0.002/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/0.002/Alpha_C2_D4/horizons,PASS,
+equal_parameter/0.002/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/0.002/Alpha_C2_D4/minimum_depth,PASS,-0.000666222715391962 vs -0.000666222715391911
+equal_parameter/0.002/Alpha_C2_D4/exterior,PASS,
+equal_parameter/0.002/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/0.002/Alpha_C3_D4/horizons,PASS,
+equal_parameter/0.002/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/0.002/Alpha_C3_D4/minimum_depth,PASS,-0.000666222715391962 vs -0.000666222715391911
+equal_parameter/0.002/Alpha_C3_D4/exterior,PASS,
+equal_parameter/0.002/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/0.002/Alpha_C2_D8/horizons,PASS,
+equal_parameter/0.002/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/0.002/Alpha_C2_D8/minimum_depth,PASS,-0.000666222715391962 vs -0.000666222715391911
+equal_parameter/0.002/Alpha_C2_D8/exterior,PASS,
+equal_parameter/0.002/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/0.002/Hayward/horizons,PASS,
+equal_parameter/0.002/Hayward/finite_curvature,PASS,
+equal_parameter/0.002/Hayward/minimum_depth,PASS,-0.00133555951342923 vs -0.00133555951342918
+equal_parameter/0.002/Hayward/NEC_WEC,PASS,
+equal_parameter/0.002/Bardeen/horizons,PASS,
+equal_parameter/0.002/Bardeen/finite_curvature,PASS,
+equal_parameter/0.002/Bardeen/minimum_depth,PASS,-0.00200400801603196 vs -0.00200400801603206
+equal_parameter/0.002/Bardeen/NEC_WEC,PASS,
+equal_parameter/0.005/Alpha_C2_D1/horizons,PASS,
+equal_parameter/0.005/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/0.005/Alpha_C2_D1/minimum_depth,PASS,-0.0016638965793121 vs -0.00166389657931205
+equal_parameter/0.005/Alpha_C2_D1/exterior,PASS,
+equal_parameter/0.005/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/0.005/Alpha_C2_D2/horizons,PASS,
+equal_parameter/0.005/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/0.005/Alpha_C2_D2/minimum_depth,PASS,-0.0016638965793121 vs -0.00166389657931205
+equal_parameter/0.005/Alpha_C2_D2/exterior,PASS,
+equal_parameter/0.005/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/0.005/Alpha_C2_D4/horizons,PASS,
+equal_parameter/0.005/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/0.005/Alpha_C2_D4/minimum_depth,PASS,-0.00166389657931187 vs -0.00166389657931205
+equal_parameter/0.005/Alpha_C2_D4/exterior,PASS,
+equal_parameter/0.005/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/0.005/Alpha_C3_D4/horizons,PASS,
+equal_parameter/0.005/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/0.005/Alpha_C3_D4/minimum_depth,PASS,-0.0016638965793121 vs -0.00166389657931205
+equal_parameter/0.005/Alpha_C3_D4/exterior,PASS,
+equal_parameter/0.005/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/0.005/Alpha_C2_D8/horizons,PASS,
+equal_parameter/0.005/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/0.005/Alpha_C2_D8/minimum_depth,PASS,-0.00166389657931187 vs -0.00166389657931205
+equal_parameter/0.005/Alpha_C2_D8/exterior,PASS,
+equal_parameter/0.005/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/0.005/Hayward/horizons,PASS,
+equal_parameter/0.005/Hayward/finite_curvature,PASS,
+equal_parameter/0.005/Hayward/minimum_depth,PASS,-0.00334728423486563 vs -0.00334728423486566
+equal_parameter/0.005/Hayward/NEC_WEC,PASS,
+equal_parameter/0.005/Bardeen/horizons,PASS,
+equal_parameter/0.005/Bardeen/finite_curvature,PASS,
+equal_parameter/0.005/Bardeen/minimum_depth,PASS,-0.00502512562814061 vs -0.0050251256281407
+equal_parameter/0.005/Bardeen/NEC_WEC,PASS,
+equal_parameter/0.01/Alpha_C2_D1/horizons,PASS,
+equal_parameter/0.01/Alpha_C2_D1/finite_curvature,PASS,
+equal_parameter/0.01/Alpha_C2_D1/minimum_depth,PASS,-0.00332228354208941 vs -0.0033222835420892
+equal_parameter/0.01/Alpha_C2_D1/exterior,PASS,
+equal_parameter/0.01/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_parameter/0.01/Alpha_C2_D2/horizons,PASS,
+equal_parameter/0.01/Alpha_C2_D2/finite_curvature,PASS,
+equal_parameter/0.01/Alpha_C2_D2/minimum_depth,PASS,-0.00332228354208941 vs -0.0033222835420892
+equal_parameter/0.01/Alpha_C2_D2/exterior,PASS,
+equal_parameter/0.01/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_parameter/0.01/Alpha_C2_D4/horizons,PASS,
+equal_parameter/0.01/Alpha_C2_D4/finite_curvature,PASS,
+equal_parameter/0.01/Alpha_C2_D4/minimum_depth,PASS,-0.00332228354208941 vs -0.0033222835420892
+equal_parameter/0.01/Alpha_C2_D4/exterior,PASS,
+equal_parameter/0.01/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_parameter/0.01/Alpha_C3_D4/horizons,PASS,
+equal_parameter/0.01/Alpha_C3_D4/finite_curvature,PASS,
+equal_parameter/0.01/Alpha_C3_D4/minimum_depth,PASS,-0.00332228354208919 vs -0.0033222835420892
+equal_parameter/0.01/Alpha_C3_D4/exterior,PASS,
+equal_parameter/0.01/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_parameter/0.01/Alpha_C2_D8/horizons,PASS,
+equal_parameter/0.01/Alpha_C2_D8/finite_curvature,PASS,
+equal_parameter/0.01/Alpha_C2_D8/minimum_depth,PASS,-0.00332228354208919 vs -0.0033222835420892
+equal_parameter/0.01/Alpha_C2_D8/exterior,PASS,
+equal_parameter/0.01/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_parameter/0.01/Hayward/horizons,PASS,
+equal_parameter/0.01/Hayward/finite_curvature,PASS,
+equal_parameter/0.01/Hayward/minimum_depth,PASS,-0.00672272061878409 vs -0.00672272061878421
+equal_parameter/0.01/Hayward/NEC_WEC,PASS,
+equal_parameter/0.01/Bardeen/horizons,PASS,
+equal_parameter/0.01/Bardeen/finite_curvature,PASS,
+equal_parameter/0.01/Bardeen/minimum_depth,PASS,-0.0101010101010102 vs -0.0101010101010101
+equal_parameter/0.01/Bardeen/NEC_WEC,PASS,
+equal_depth/1e-06/Alpha_C2_D1/horizons,PASS,
+equal_depth/1e-06/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/1e-06/Alpha_C2_D1/minimum_depth,PASS,-3.33333222135579e-07 vs -3.33333222222284e-07
+equal_depth/1e-06/Alpha_C2_D1/exterior,PASS,
+equal_depth/1e-06/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/1e-06/Alpha_C2_D2/horizons,PASS,
+equal_depth/1e-06/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/1e-06/Alpha_C2_D2/minimum_depth,PASS,-3.33333222135579e-07 vs -3.33333222222284e-07
+equal_depth/1e-06/Alpha_C2_D2/exterior,PASS,
+equal_depth/1e-06/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/1e-06/Alpha_C2_D4/horizons,PASS,
+equal_depth/1e-06/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/1e-06/Alpha_C2_D4/minimum_depth,PASS,-3.33333222357624e-07 vs -3.33333222222284e-07
+equal_depth/1e-06/Alpha_C2_D4/exterior,PASS,
+equal_depth/1e-06/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/1e-06/Alpha_C3_D4/horizons,PASS,
+equal_depth/1e-06/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/1e-06/Alpha_C3_D4/minimum_depth,PASS,-3.33333222357624e-07 vs -3.33333222222284e-07
+equal_depth/1e-06/Alpha_C3_D4/exterior,PASS,
+equal_depth/1e-06/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/1e-06/Alpha_C2_D8/horizons,PASS,
+equal_depth/1e-06/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/1e-06/Alpha_C2_D8/minimum_depth,PASS,-3.33333222135579e-07 vs -3.33333222222284e-07
+equal_depth/1e-06/Alpha_C2_D8/exterior,PASS,
+equal_depth/1e-06/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/1e-06/Hayward/horizons,PASS,
+equal_depth/1e-06/Hayward/finite_curvature,PASS,
+equal_depth/1e-06/Hayward/minimum_depth,PASS,-3.33333222135579e-07 vs -3.33333222222284e-07
+equal_depth/1e-06/Hayward/NEC_WEC,PASS,
+equal_depth/1e-06/Bardeen/horizons,PASS,
+equal_depth/1e-06/Bardeen/finite_curvature,PASS,
+equal_depth/1e-06/Bardeen/minimum_depth,PASS,-3.33333222357624e-07 vs -3.33333222222284e-07
+equal_depth/1e-06/Bardeen/NEC_WEC,PASS,
+equal_depth/2e-06/Alpha_C2_D1/horizons,PASS,
+equal_depth/2e-06/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/2e-06/Alpha_C2_D1/minimum_depth,PASS,-6.66666222226553e-07 vs -6.66666222222716e-07
+equal_depth/2e-06/Alpha_C2_D1/exterior,PASS,
+equal_depth/2e-06/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/2e-06/Alpha_C2_D2/horizons,PASS,
+equal_depth/2e-06/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/2e-06/Alpha_C2_D2/minimum_depth,PASS,-6.66666222226553e-07 vs -6.66666222222716e-07
+equal_depth/2e-06/Alpha_C2_D2/exterior,PASS,
+equal_depth/2e-06/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/2e-06/Alpha_C2_D4/horizons,PASS,
+equal_depth/2e-06/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/2e-06/Alpha_C2_D4/minimum_depth,PASS,-6.66666222226553e-07 vs -6.66666222222716e-07
+equal_depth/2e-06/Alpha_C2_D4/exterior,PASS,
+equal_depth/2e-06/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/2e-06/Alpha_C3_D4/horizons,PASS,
+equal_depth/2e-06/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/2e-06/Alpha_C3_D4/minimum_depth,PASS,-6.66666222226553e-07 vs -6.66666222222716e-07
+equal_depth/2e-06/Alpha_C3_D4/exterior,PASS,
+equal_depth/2e-06/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/2e-06/Alpha_C2_D8/horizons,PASS,
+equal_depth/2e-06/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/2e-06/Alpha_C2_D8/minimum_depth,PASS,-6.66666222226553e-07 vs -6.66666222222716e-07
+equal_depth/2e-06/Alpha_C2_D8/exterior,PASS,
+equal_depth/2e-06/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/2e-06/Hayward/horizons,PASS,
+equal_depth/2e-06/Hayward/finite_curvature,PASS,
+equal_depth/2e-06/Hayward/minimum_depth,PASS,-6.66666222226553e-07 vs -6.66666222222716e-07
+equal_depth/2e-06/Hayward/NEC_WEC,PASS,
+equal_depth/2e-06/Bardeen/horizons,PASS,
+equal_depth/2e-06/Bardeen/finite_curvature,PASS,
+equal_depth/2e-06/Bardeen/minimum_depth,PASS,-6.66666222226553e-07 vs -6.66666222222716e-07
+equal_depth/2e-06/Bardeen/NEC_WEC,PASS,
+equal_depth/5e-06/Alpha_C2_D1/horizons,PASS,
+equal_depth/5e-06/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/5e-06/Alpha_C2_D1/minimum_depth,PASS,-1.66666388889958e-06 vs -1.66666388889661e-06
+equal_depth/5e-06/Alpha_C2_D1/exterior,PASS,
+equal_depth/5e-06/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/5e-06/Alpha_C2_D2/horizons,PASS,
+equal_depth/5e-06/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/5e-06/Alpha_C2_D2/minimum_depth,PASS,-1.66666388889958e-06 vs -1.66666388889661e-06
+equal_depth/5e-06/Alpha_C2_D2/exterior,PASS,
+equal_depth/5e-06/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/5e-06/Alpha_C2_D4/horizons,PASS,
+equal_depth/5e-06/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/5e-06/Alpha_C2_D4/minimum_depth,PASS,-1.66666388889958e-06 vs -1.66666388889661e-06
+equal_depth/5e-06/Alpha_C2_D4/exterior,PASS,
+equal_depth/5e-06/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/5e-06/Alpha_C3_D4/horizons,PASS,
+equal_depth/5e-06/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/5e-06/Alpha_C3_D4/minimum_depth,PASS,-1.66666388889958e-06 vs -1.66666388889661e-06
+equal_depth/5e-06/Alpha_C3_D4/exterior,PASS,
+equal_depth/5e-06/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/5e-06/Alpha_C2_D8/horizons,PASS,
+equal_depth/5e-06/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/5e-06/Alpha_C2_D8/minimum_depth,PASS,-1.66666388889958e-06 vs -1.66666388889661e-06
+equal_depth/5e-06/Alpha_C2_D8/exterior,PASS,
+equal_depth/5e-06/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/5e-06/Hayward/horizons,PASS,
+equal_depth/5e-06/Hayward/finite_curvature,PASS,
+equal_depth/5e-06/Hayward/minimum_depth,PASS,-1.66666388889958e-06 vs -1.66666388889661e-06
+equal_depth/5e-06/Hayward/NEC_WEC,PASS,
+equal_depth/5e-06/Bardeen/horizons,PASS,
+equal_depth/5e-06/Bardeen/finite_curvature,PASS,
+equal_depth/5e-06/Bardeen/minimum_depth,PASS,-1.66666388889958e-06 vs -1.66666388889661e-06
+equal_depth/5e-06/Bardeen/NEC_WEC,PASS,
+equal_depth/1e-05/Alpha_C2_D1/horizons,PASS,
+equal_depth/1e-05/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/1e-05/Alpha_C2_D1/minimum_depth,PASS,-3.33332222246518e-06 vs -3.33332222228395e-06
+equal_depth/1e-05/Alpha_C2_D1/exterior,PASS,
+equal_depth/1e-05/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/1e-05/Alpha_C2_D2/horizons,PASS,
+equal_depth/1e-05/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/1e-05/Alpha_C2_D2/minimum_depth,PASS,-3.33332222224314e-06 vs -3.33332222228395e-06
+equal_depth/1e-05/Alpha_C2_D2/exterior,PASS,
+equal_depth/1e-05/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/1e-05/Alpha_C2_D4/horizons,PASS,
+equal_depth/1e-05/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/1e-05/Alpha_C2_D4/minimum_depth,PASS,-3.33332222246518e-06 vs -3.33332222228395e-06
+equal_depth/1e-05/Alpha_C2_D4/exterior,PASS,
+equal_depth/1e-05/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/1e-05/Alpha_C3_D4/horizons,PASS,
+equal_depth/1e-05/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/1e-05/Alpha_C3_D4/minimum_depth,PASS,-3.33332222224314e-06 vs -3.33332222228395e-06
+equal_depth/1e-05/Alpha_C3_D4/exterior,PASS,
+equal_depth/1e-05/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/1e-05/Alpha_C2_D8/horizons,PASS,
+equal_depth/1e-05/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/1e-05/Alpha_C2_D8/minimum_depth,PASS,-3.33332222246518e-06 vs -3.33332222228395e-06
+equal_depth/1e-05/Alpha_C2_D8/exterior,PASS,
+equal_depth/1e-05/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/1e-05/Hayward/horizons,PASS,
+equal_depth/1e-05/Hayward/finite_curvature,PASS,
+equal_depth/1e-05/Hayward/minimum_depth,PASS,-3.33332222224314e-06 vs -3.33332222228395e-06
+equal_depth/1e-05/Hayward/NEC_WEC,PASS,
+equal_depth/1e-05/Bardeen/horizons,PASS,
+equal_depth/1e-05/Bardeen/finite_curvature,PASS,
+equal_depth/1e-05/Bardeen/minimum_depth,PASS,-3.33332222224314e-06 vs -3.33332222228395e-06
+equal_depth/1e-05/Bardeen/NEC_WEC,PASS,
+equal_depth/2e-05/Alpha_C2_D1/horizons,PASS,
+equal_depth/2e-05/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/2e-05/Alpha_C2_D1/minimum_depth,PASS,-6.66662222270631e-06 vs -6.66662222271604e-06
+equal_depth/2e-05/Alpha_C2_D1/exterior,PASS,
+equal_depth/2e-05/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/2e-05/Alpha_C2_D2/horizons,PASS,
+equal_depth/2e-05/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/2e-05/Alpha_C2_D2/minimum_depth,PASS,-6.66662222270631e-06 vs -6.66662222271604e-06
+equal_depth/2e-05/Alpha_C2_D2/exterior,PASS,
+equal_depth/2e-05/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/2e-05/Alpha_C2_D4/horizons,PASS,
+equal_depth/2e-05/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/2e-05/Alpha_C2_D4/minimum_depth,PASS,-6.66662222270631e-06 vs -6.66662222271604e-06
+equal_depth/2e-05/Alpha_C2_D4/exterior,PASS,
+equal_depth/2e-05/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/2e-05/Alpha_C3_D4/horizons,PASS,
+equal_depth/2e-05/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/2e-05/Alpha_C3_D4/minimum_depth,PASS,-6.66662222270631e-06 vs -6.66662222271604e-06
+equal_depth/2e-05/Alpha_C3_D4/exterior,PASS,
+equal_depth/2e-05/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/2e-05/Alpha_C2_D8/horizons,PASS,
+equal_depth/2e-05/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/2e-05/Alpha_C2_D8/minimum_depth,PASS,-6.66662222270631e-06 vs -6.66662222271604e-06
+equal_depth/2e-05/Alpha_C2_D8/exterior,PASS,
+equal_depth/2e-05/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/2e-05/Hayward/horizons,PASS,
+equal_depth/2e-05/Hayward/finite_curvature,PASS,
+equal_depth/2e-05/Hayward/minimum_depth,PASS,-6.66662222270631e-06 vs -6.66662222271604e-06
+equal_depth/2e-05/Hayward/NEC_WEC,PASS,
+equal_depth/2e-05/Bardeen/horizons,PASS,
+equal_depth/2e-05/Bardeen/finite_curvature,PASS,
+equal_depth/2e-05/Bardeen/minimum_depth,PASS,-6.66662222270631e-06 vs -6.66662222271604e-06
+equal_depth/2e-05/Bardeen/NEC_WEC,PASS,
+equal_depth/5e-05/Alpha_C2_D1/horizons,PASS,
+equal_depth/5e-05/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/5e-05/Alpha_C2_D1/minimum_depth,PASS,-1.66663888965246e-05 vs -1.66663888966047e-05
+equal_depth/5e-05/Alpha_C2_D1/exterior,PASS,
+equal_depth/5e-05/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/5e-05/Alpha_C2_D2/horizons,PASS,
+equal_depth/5e-05/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/5e-05/Alpha_C2_D2/minimum_depth,PASS,-1.66663888965246e-05 vs -1.66663888966047e-05
+equal_depth/5e-05/Alpha_C2_D2/exterior,PASS,
+equal_depth/5e-05/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/5e-05/Alpha_C2_D4/horizons,PASS,
+equal_depth/5e-05/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/5e-05/Alpha_C2_D4/minimum_depth,PASS,-1.66663888967467e-05 vs -1.66663888966047e-05
+equal_depth/5e-05/Alpha_C2_D4/exterior,PASS,
+equal_depth/5e-05/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/5e-05/Alpha_C3_D4/horizons,PASS,
+equal_depth/5e-05/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/5e-05/Alpha_C3_D4/minimum_depth,PASS,-1.66663888965246e-05 vs -1.66663888966047e-05
+equal_depth/5e-05/Alpha_C3_D4/exterior,PASS,
+equal_depth/5e-05/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/5e-05/Alpha_C2_D8/horizons,PASS,
+equal_depth/5e-05/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/5e-05/Alpha_C2_D8/minimum_depth,PASS,-1.66663888965246e-05 vs -1.66663888966047e-05
+equal_depth/5e-05/Alpha_C2_D8/exterior,PASS,
+equal_depth/5e-05/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/5e-05/Hayward/horizons,PASS,
+equal_depth/5e-05/Hayward/finite_curvature,PASS,
+equal_depth/5e-05/Hayward/minimum_depth,PASS,-1.66663888965246e-05 vs -1.66663888966047e-05
+equal_depth/5e-05/Hayward/NEC_WEC,PASS,
+equal_depth/5e-05/Bardeen/horizons,PASS,
+equal_depth/5e-05/Bardeen/finite_curvature,PASS,
+equal_depth/5e-05/Bardeen/minimum_depth,PASS,-1.66663888965246e-05 vs -1.66663888966047e-05
+equal_depth/5e-05/Bardeen/NEC_WEC,PASS,
+equal_depth/0.0001/Alpha_C2_D1/horizons,PASS,
+equal_depth/0.0001/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/0.0001/Alpha_C2_D1/minimum_depth,PASS,-3.33322222840771e-05 vs -3.33322222839465e-05
+equal_depth/0.0001/Alpha_C2_D1/exterior,PASS,
+equal_depth/0.0001/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/0.0001/Alpha_C2_D2/horizons,PASS,
+equal_depth/0.0001/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/0.0001/Alpha_C2_D2/minimum_depth,PASS,-3.3332222283855e-05 vs -3.33322222839465e-05
+equal_depth/0.0001/Alpha_C2_D2/exterior,PASS,
+equal_depth/0.0001/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/0.0001/Alpha_C2_D4/horizons,PASS,
+equal_depth/0.0001/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/0.0001/Alpha_C2_D4/minimum_depth,PASS,-3.33322222840771e-05 vs -3.33322222839465e-05
+equal_depth/0.0001/Alpha_C2_D4/exterior,PASS,
+equal_depth/0.0001/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/0.0001/Alpha_C3_D4/horizons,PASS,
+equal_depth/0.0001/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/0.0001/Alpha_C3_D4/minimum_depth,PASS,-3.3332222283855e-05 vs -3.33322222839465e-05
+equal_depth/0.0001/Alpha_C3_D4/exterior,PASS,
+equal_depth/0.0001/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/0.0001/Alpha_C2_D8/horizons,PASS,
+equal_depth/0.0001/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/0.0001/Alpha_C2_D8/minimum_depth,PASS,-3.33322222840771e-05 vs -3.33322222839465e-05
+equal_depth/0.0001/Alpha_C2_D8/exterior,PASS,
+equal_depth/0.0001/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/0.0001/Hayward/horizons,PASS,
+equal_depth/0.0001/Hayward/finite_curvature,PASS,
+equal_depth/0.0001/Hayward/minimum_depth,PASS,-3.3332222283855e-05 vs -3.33322222839465e-05
+equal_depth/0.0001/Hayward/NEC_WEC,PASS,
+equal_depth/0.0001/Bardeen/horizons,PASS,
+equal_depth/0.0001/Bardeen/finite_curvature,PASS,
+equal_depth/0.0001/Bardeen/minimum_depth,PASS,-3.3332222283855e-05 vs -3.33322222839465e-05
+equal_depth/0.0001/Bardeen/NEC_WEC,PASS,
+equal_depth/0.0002/Alpha_C2_D1/horizons,PASS,
+equal_depth/0.0002/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/0.0002/Alpha_C2_D1/minimum_depth,PASS,-6.66622227161184e-05 vs -6.66622227159836e-05
+equal_depth/0.0002/Alpha_C2_D1/exterior,PASS,
+equal_depth/0.0002/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/0.0002/Alpha_C2_D2/horizons,PASS,
+equal_depth/0.0002/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/0.0002/Alpha_C2_D2/minimum_depth,PASS,-6.66622227161184e-05 vs -6.66622227159836e-05
+equal_depth/0.0002/Alpha_C2_D2/exterior,PASS,
+equal_depth/0.0002/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/0.0002/Alpha_C2_D4/horizons,PASS,
+equal_depth/0.0002/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/0.0002/Alpha_C2_D4/minimum_depth,PASS,-6.66622227158964e-05 vs -6.66622227159836e-05
+equal_depth/0.0002/Alpha_C2_D4/exterior,PASS,
+equal_depth/0.0002/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/0.0002/Alpha_C3_D4/horizons,PASS,
+equal_depth/0.0002/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/0.0002/Alpha_C3_D4/minimum_depth,PASS,-6.66622227158964e-05 vs -6.66622227159836e-05
+equal_depth/0.0002/Alpha_C3_D4/exterior,PASS,
+equal_depth/0.0002/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/0.0002/Alpha_C2_D8/horizons,PASS,
+equal_depth/0.0002/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/0.0002/Alpha_C2_D8/minimum_depth,PASS,-6.66622227158964e-05 vs -6.66622227159836e-05
+equal_depth/0.0002/Alpha_C2_D8/exterior,PASS,
+equal_depth/0.0002/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/0.0002/Hayward/horizons,PASS,
+equal_depth/0.0002/Hayward/finite_curvature,PASS,
+equal_depth/0.0002/Hayward/minimum_depth,PASS,-6.66622227161184e-05 vs -6.66622227159836e-05
+equal_depth/0.0002/Hayward/NEC_WEC,PASS,
+equal_depth/0.0002/Bardeen/horizons,PASS,
+equal_depth/0.0002/Bardeen/finite_curvature,PASS,
+equal_depth/0.0002/Bardeen/minimum_depth,PASS,-6.66622227158964e-05 vs -6.66622227159836e-05
+equal_depth/0.0002/Bardeen/NEC_WEC,PASS,
+equal_depth/0.0005/Alpha_C2_D1/horizons,PASS,
+equal_depth/0.0005/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/0.0005/Alpha_C2_D1/minimum_depth,PASS,-0.0001666388966024 vs -0.000166638896602367
+equal_depth/0.0005/Alpha_C2_D1/exterior,PASS,
+equal_depth/0.0005/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/0.0005/Alpha_C2_D2/horizons,PASS,
+equal_depth/0.0005/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/0.0005/Alpha_C2_D2/minimum_depth,PASS,-0.0001666388966024 vs -0.000166638896602367
+equal_depth/0.0005/Alpha_C2_D2/exterior,PASS,
+equal_depth/0.0005/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/0.0005/Alpha_C2_D4/horizons,PASS,
+equal_depth/0.0005/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/0.0005/Alpha_C2_D4/minimum_depth,PASS,-0.000166638896602178 vs -0.000166638896602367
+equal_depth/0.0005/Alpha_C2_D4/exterior,PASS,
+equal_depth/0.0005/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/0.0005/Alpha_C3_D4/horizons,PASS,
+equal_depth/0.0005/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/0.0005/Alpha_C3_D4/minimum_depth,PASS,-0.000166638896602178 vs -0.000166638896602367
+equal_depth/0.0005/Alpha_C3_D4/exterior,PASS,
+equal_depth/0.0005/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/0.0005/Alpha_C2_D8/horizons,PASS,
+equal_depth/0.0005/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/0.0005/Alpha_C2_D8/minimum_depth,PASS,-0.0001666388966024 vs -0.000166638896602367
+equal_depth/0.0005/Alpha_C2_D8/exterior,PASS,
+equal_depth/0.0005/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/0.0005/Hayward/horizons,PASS,
+equal_depth/0.0005/Hayward/finite_curvature,PASS,
+equal_depth/0.0005/Hayward/minimum_depth,PASS,-0.000166638896602622 vs -0.000166638896602367
+equal_depth/0.0005/Hayward/NEC_WEC,PASS,
+equal_depth/0.0005/Bardeen/horizons,PASS,
+equal_depth/0.0005/Bardeen/finite_curvature,PASS,
+equal_depth/0.0005/Bardeen/minimum_depth,PASS,-0.0001666388966024 vs -0.000166638896602367
+equal_depth/0.0005/Bardeen/NEC_WEC,PASS,
+equal_depth/0.001/Alpha_C2_D1/horizons,PASS,
+equal_depth/0.001/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/0.001/Alpha_C2_D1/minimum_depth,PASS,-0.000333222283909418 vs -0.000333222283909495
+equal_depth/0.001/Alpha_C2_D1/exterior,PASS,
+equal_depth/0.001/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/0.001/Alpha_C2_D2/horizons,PASS,
+equal_depth/0.001/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/0.001/Alpha_C2_D2/minimum_depth,PASS,-0.000333222283909418 vs -0.000333222283909495
+equal_depth/0.001/Alpha_C2_D2/exterior,PASS,
+equal_depth/0.001/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/0.001/Alpha_C2_D4/horizons,PASS,
+equal_depth/0.001/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/0.001/Alpha_C2_D4/minimum_depth,PASS,-0.000333222283909418 vs -0.000333222283909495
+equal_depth/0.001/Alpha_C2_D4/exterior,PASS,
+equal_depth/0.001/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/0.001/Alpha_C3_D4/horizons,PASS,
+equal_depth/0.001/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/0.001/Alpha_C3_D4/minimum_depth,PASS,-0.000333222283909418 vs -0.000333222283909495
+equal_depth/0.001/Alpha_C3_D4/exterior,PASS,
+equal_depth/0.001/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/0.001/Alpha_C2_D8/horizons,PASS,
+equal_depth/0.001/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/0.001/Alpha_C2_D8/minimum_depth,PASS,-0.000333222283909418 vs -0.000333222283909495
+equal_depth/0.001/Alpha_C2_D8/exterior,PASS,
+equal_depth/0.001/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/0.001/Hayward/horizons,PASS,
+equal_depth/0.001/Hayward/finite_curvature,PASS,
+equal_depth/0.001/Hayward/minimum_depth,PASS,-0.00033322228390964 vs -0.000333222283909495
+equal_depth/0.001/Hayward/NEC_WEC,PASS,
+equal_depth/0.001/Bardeen/horizons,PASS,
+equal_depth/0.001/Bardeen/finite_curvature,PASS,
+equal_depth/0.001/Bardeen/minimum_depth,PASS,-0.00033322228390964 vs -0.000333222283909495
+equal_depth/0.001/Bardeen/NEC_WEC,PASS,
+equal_depth/0.002/Alpha_C2_D1/horizons,PASS,
+equal_depth/0.002/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/0.002/Alpha_C2_D1/minimum_depth,PASS,-0.000666222715391962 vs -0.000666222715391911
+equal_depth/0.002/Alpha_C2_D1/exterior,PASS,
+equal_depth/0.002/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/0.002/Alpha_C2_D2/horizons,PASS,
+equal_depth/0.002/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/0.002/Alpha_C2_D2/minimum_depth,PASS,-0.000666222715391962 vs -0.000666222715391911
+equal_depth/0.002/Alpha_C2_D2/exterior,PASS,
+equal_depth/0.002/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/0.002/Alpha_C2_D4/horizons,PASS,
+equal_depth/0.002/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/0.002/Alpha_C2_D4/minimum_depth,PASS,-0.000666222715391962 vs -0.000666222715391911
+equal_depth/0.002/Alpha_C2_D4/exterior,PASS,
+equal_depth/0.002/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/0.002/Alpha_C3_D4/horizons,PASS,
+equal_depth/0.002/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/0.002/Alpha_C3_D4/minimum_depth,PASS,-0.000666222715391962 vs -0.000666222715391911
+equal_depth/0.002/Alpha_C3_D4/exterior,PASS,
+equal_depth/0.002/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/0.002/Alpha_C2_D8/horizons,PASS,
+equal_depth/0.002/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/0.002/Alpha_C2_D8/minimum_depth,PASS,-0.000666222715391962 vs -0.000666222715391911
+equal_depth/0.002/Alpha_C2_D8/exterior,PASS,
+equal_depth/0.002/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/0.002/Hayward/horizons,PASS,
+equal_depth/0.002/Hayward/finite_curvature,PASS,
+equal_depth/0.002/Hayward/minimum_depth,PASS,-0.00066622271539174 vs -0.000666222715391911
+equal_depth/0.002/Hayward/NEC_WEC,PASS,
+equal_depth/0.002/Bardeen/horizons,PASS,
+equal_depth/0.002/Bardeen/finite_curvature,PASS,
+equal_depth/0.002/Bardeen/minimum_depth,PASS,-0.000666222715391962 vs -0.000666222715391911
+equal_depth/0.002/Bardeen/NEC_WEC,PASS,
+equal_depth/0.005/Alpha_C2_D1/horizons,PASS,
+equal_depth/0.005/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/0.005/Alpha_C2_D1/minimum_depth,PASS,-0.0016638965793121 vs -0.00166389657931205
+equal_depth/0.005/Alpha_C2_D1/exterior,PASS,
+equal_depth/0.005/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/0.005/Alpha_C2_D2/horizons,PASS,
+equal_depth/0.005/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/0.005/Alpha_C2_D2/minimum_depth,PASS,-0.0016638965793121 vs -0.00166389657931205
+equal_depth/0.005/Alpha_C2_D2/exterior,PASS,
+equal_depth/0.005/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/0.005/Alpha_C2_D4/horizons,PASS,
+equal_depth/0.005/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/0.005/Alpha_C2_D4/minimum_depth,PASS,-0.00166389657931187 vs -0.00166389657931205
+equal_depth/0.005/Alpha_C2_D4/exterior,PASS,
+equal_depth/0.005/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/0.005/Alpha_C3_D4/horizons,PASS,
+equal_depth/0.005/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/0.005/Alpha_C3_D4/minimum_depth,PASS,-0.0016638965793121 vs -0.00166389657931205
+equal_depth/0.005/Alpha_C3_D4/exterior,PASS,
+equal_depth/0.005/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/0.005/Alpha_C2_D8/horizons,PASS,
+equal_depth/0.005/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/0.005/Alpha_C2_D8/minimum_depth,PASS,-0.00166389657931187 vs -0.00166389657931205
+equal_depth/0.005/Alpha_C2_D8/exterior,PASS,
+equal_depth/0.005/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/0.005/Hayward/horizons,PASS,
+equal_depth/0.005/Hayward/finite_curvature,PASS,
+equal_depth/0.005/Hayward/minimum_depth,PASS,-0.0016638965793121 vs -0.00166389657931205
+equal_depth/0.005/Hayward/NEC_WEC,PASS,
+equal_depth/0.005/Bardeen/horizons,PASS,
+equal_depth/0.005/Bardeen/finite_curvature,PASS,
+equal_depth/0.005/Bardeen/minimum_depth,PASS,-0.0016638965793121 vs -0.00166389657931205
+equal_depth/0.005/Bardeen/NEC_WEC,PASS,
+equal_depth/0.01/Alpha_C2_D1/horizons,PASS,
+equal_depth/0.01/Alpha_C2_D1/finite_curvature,PASS,
+equal_depth/0.01/Alpha_C2_D1/minimum_depth,PASS,-0.00332228354208941 vs -0.0033222835420892
+equal_depth/0.01/Alpha_C2_D1/exterior,PASS,
+equal_depth/0.01/Alpha_C2_D1/NEC_obstruction,PASS,
+equal_depth/0.01/Alpha_C2_D2/horizons,PASS,
+equal_depth/0.01/Alpha_C2_D2/finite_curvature,PASS,
+equal_depth/0.01/Alpha_C2_D2/minimum_depth,PASS,-0.00332228354208941 vs -0.0033222835420892
+equal_depth/0.01/Alpha_C2_D2/exterior,PASS,
+equal_depth/0.01/Alpha_C2_D2/NEC_obstruction,PASS,
+equal_depth/0.01/Alpha_C2_D4/horizons,PASS,
+equal_depth/0.01/Alpha_C2_D4/finite_curvature,PASS,
+equal_depth/0.01/Alpha_C2_D4/minimum_depth,PASS,-0.00332228354208941 vs -0.0033222835420892
+equal_depth/0.01/Alpha_C2_D4/exterior,PASS,
+equal_depth/0.01/Alpha_C2_D4/NEC_obstruction,PASS,
+equal_depth/0.01/Alpha_C3_D4/horizons,PASS,
+equal_depth/0.01/Alpha_C3_D4/finite_curvature,PASS,
+equal_depth/0.01/Alpha_C3_D4/minimum_depth,PASS,-0.00332228354208919 vs -0.0033222835420892
+equal_depth/0.01/Alpha_C3_D4/exterior,PASS,
+equal_depth/0.01/Alpha_C3_D4/NEC_obstruction,PASS,
+equal_depth/0.01/Alpha_C2_D8/horizons,PASS,
+equal_depth/0.01/Alpha_C2_D8/finite_curvature,PASS,
+equal_depth/0.01/Alpha_C2_D8/minimum_depth,PASS,-0.00332228354208919 vs -0.0033222835420892
+equal_depth/0.01/Alpha_C2_D8/exterior,PASS,
+equal_depth/0.01/Alpha_C2_D8/NEC_obstruction,PASS,
+equal_depth/0.01/Hayward/horizons,PASS,
+equal_depth/0.01/Hayward/finite_curvature,PASS,
+equal_depth/0.01/Hayward/minimum_depth,PASS,-0.00332228354208919 vs -0.0033222835420892
+equal_depth/0.01/Hayward/NEC_WEC,PASS,
+equal_depth/0.01/Bardeen/horizons,PASS,
+equal_depth/0.01/Bardeen/finite_curvature,PASS,
+equal_depth/0.01/Bardeen/minimum_depth,PASS,-0.00332228354208919 vs -0.0033222835420892
+equal_depth/0.01/Bardeen/NEC_WEC,PASS,
+Step15 published/Alpha_C2_D1/width,PASS,0.00184502544824548 vs 0.0018450254
+Step15 published/Alpha_C2_D1/kappa_minus,PASS,0.0733083726029593 vs 0.0733083726
+Step15 published/Alpha_C2_D1/K_max,PASS,32331.7227876229 vs 32331.722788
+Step15 published/Alpha_C2_D1/transition_WEC_fraction,PASS,0.746867960723539 vs 0.74686796
+Step15 published/Alpha_C2_D1/scale,PASS,1.02661403504648 vs 1.026614035
+Step15 published/Alpha_C2_D1/WEC_violating_length_global,PASS,0.0283520305681749 vs 0.028352031
+Step15 published/Alpha_C2_D2/width,PASS,0.00235296524591545 vs 0.0023529652
+Step15 published/Alpha_C2_D2/kappa_minus,PASS,0.0574036544245368 vs 0.0574036544
+Step15 published/Alpha_C2_D2/K_max,PASS,26256.4827344407 vs 26256.482734
+Step15 published/Alpha_C2_D2/transition_WEC_fraction,PASS,0.784649403341375 vs 0.7846494
+Step15 published/Alpha_C2_D2/scale,PASS,1.04978165736373 vs 1.049781657
+Step15 published/Alpha_C2_D2/WEC_violating_length_global,PASS,0.0378254991257414 vs 0.037825499
+Step15 published/Alpha_C2_D4/width,PASS,0.00283601823960105 vs 0.0028360182
+Step15 published/Alpha_C2_D4/kappa_minus,PASS,0.0476010298065812 vs 0.0476010298
+Step15 published/Alpha_C2_D4/K_max,PASS,27699.0623349599 vs 27699.062335
+Step15 published/Alpha_C2_D4/transition_WEC_fraction,PASS,0.823556281071635 vs 0.82355628
+Step15 published/Alpha_C2_D4/scale,PASS,1.08892149212772 vs 1.088921492
+Step15 published/Alpha_C2_D4/WEC_violating_length_global,PASS,0.0452042734631372 vs 0.045204273
+Step15 published/Alpha_C3_D4/width,PASS,0.00259709972571588 vs 0.0025970997
+Step15 published/Alpha_C3_D4/kappa_minus,PASS,0.0520497640263804 vs 0.052049764
+Step15 published/Alpha_C3_D4/K_max,PASS,26482.9717523868 vs 26482.971752
+Step15 published/Alpha_C3_D4/transition_WEC_fraction,PASS,0.797551787469748 vs 0.79755179
+Step15 published/Alpha_C3_D4/scale,PASS,1.09923448135107 vs 1.099234481
+Step15 published/Alpha_C3_D4/WEC_violating_length_global,PASS,0.0523577543001893 vs 0.052357754
+Step15 published/Alpha_C2_D8/width,PASS,0.00322067580310273 vs 0.0032206758
+Step15 published/Alpha_C2_D8/kappa_minus,PASS,0.0419117494843169 vs 0.0419117495
+Step15 published/Alpha_C2_D8/K_max,PASS,33548.1868484892 vs 33548.186848
+Step15 published/Alpha_C2_D8/transition_WEC_fraction,PASS,0.858373079111722 vs 0.85837308
+Step15 published/Alpha_C2_D8/scale,PASS,1.14954831048492 vs 1.14954831
+Step15 published/Alpha_C2_D8/WEC_violating_length_global,PASS,0.049922927212541 vs 0.049922927
+"Step15 CSV/('Alpha_C2_D1', -6.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -6.0)/width",PASS,0.000184490646016846 vs 0.000184490646026325
+"Step15 CSV/('Alpha_C2_D1', -6.0)/kappa_minus",PASS,0.00723758121517407 vs 0.00723758121589926
+"Step15 CSV/('Alpha_C2_D1', -6.0)/K_max",PASS,32325.3220634349 vs 32325.3220634349
+"Step15 CSV/('Alpha_C2_D1', -6.0)/transition_WEC_fraction",PASS,0.746867960723539 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -6.0)/scale",PASS,1.02664791215784 vs 1.02664791215784
+"Step15 CSV/('Alpha_C2_D2', -6.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -6.0)/width",PASS,0.000235291736531993 vs 0.000235291736511489
+"Step15 CSV/('Alpha_C2_D2', -6.0)/kappa_minus",PASS,0.00567411889535408 vs 0.0056741188946004
+"Step15 CSV/('Alpha_C2_D2', -6.0)/K_max",PASS,26251.284727974 vs 26251.284727974
+"Step15 CSV/('Alpha_C2_D2', -6.0)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -6.0)/scale",PASS,1.04981629898063 vs 1.04981629898063
+"Step15 CSV/('Alpha_C2_D4', -6.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -6.0)/width",PASS,0.000283601914323197 vs 0.000283601914355835
+"Step15 CSV/('Alpha_C2_D4', -6.0)/kappa_minus",PASS,0.00470729770839932 vs 0.0047072977086449
+"Step15 CSV/('Alpha_C2_D4', -6.0)/K_max",PASS,27693.5787404284 vs 27693.5787404284
+"Step15 CSV/('Alpha_C2_D4', -6.0)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -6.0)/scale",PASS,1.08895742531526 vs 1.08895742531526
+"Step15 CSV/('Alpha_C3_D4', -6.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -6.0)/width",PASS,0.000259706416154752 vs 0.000259706416140371
+"Step15 CSV/('Alpha_C3_D4', -6.0)/kappa_minus",PASS,0.00514110832244003 vs 0.00514110832232841
+"Step15 CSV/('Alpha_C3_D4', -6.0)/K_max",PASS,26477.728907798 vs 26477.728907798
+"Step15 CSV/('Alpha_C3_D4', -6.0)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -6.0)/scale",PASS,1.09927075485568 vs 1.09927075485568
+"Step15 CSV/('Alpha_C2_D8', -6.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -6.0)/width",PASS,0.000322070676449099 vs 0.000322070676441522
+"Step15 CSV/('Alpha_C2_D8', -6.0)/kappa_minus",PASS,0.00414500174730452 vs 0.00414500174668642
+"Step15 CSV/('Alpha_C2_D8', -6.0)/K_max",PASS,33541.5453004209 vs 33541.5453004209
+"Step15 CSV/('Alpha_C2_D8', -6.0)/transition_WEC_fraction",PASS,0.858373079111722 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -6.0)/scale",PASS,1.14958624428944 vs 1.14958624428944
+"Step15 CSV/('Alpha_C2_D1', -5.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -5.6989700043)/width",PASS,0.000260909343637127 vs 0.00026090934365941
+"Step15 CSV/('Alpha_C2_D1', -5.6989700043)/kappa_minus",PASS,0.0102416103054565 vs 0.0102416103066811
+"Step15 CSV/('Alpha_C2_D1', -5.6989700043)/K_max",PASS,32325.3867140467 vs 32325.3867140467
+"Step15 CSV/('Alpha_C2_D1', -5.6989700043)/transition_WEC_fraction",PASS,0.746867960723539 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -5.6989700043)/scale",PASS,1.02664756994243 vs 1.02664756994243
+"Step15 CSV/('Alpha_C2_D2', -5.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -5.6989700043)/width",PASS,0.000332752833292109 vs 0.000332752833290706
+"Step15 CSV/('Alpha_C2_D2', -5.6989700043)/kappa_minus",PASS,0.00802874431541935 vs 0.00802874431539095
+"Step15 CSV/('Alpha_C2_D2', -5.6989700043)/K_max",PASS,26251.3372305172 vs 26251.3372305172
+"Step15 CSV/('Alpha_C2_D2', -5.6989700043)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -5.6989700043)/scale",PASS,1.04981594904245 vs 1.04981594904245
+"Step15 CSV/('Alpha_C2_D4', -5.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -5.6989700043)/width",PASS,0.000401073672292441 vs 0.000401073672303021
+"Step15 CSV/('Alpha_C2_D4', -5.6989700043)/kappa_minus",PASS,0.00666056362439574 vs 0.0066605636251619
+"Step15 CSV/('Alpha_C2_D4', -5.6989700043)/K_max",PASS,27693.6341275582 vs 27693.6341275582
+"Step15 CSV/('Alpha_C2_D4', -5.6989700043)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -5.6989700043)/scale",PASS,1.08895706233005 vs 1.08895706233005
+"Step15 CSV/('Alpha_C3_D4', -5.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -5.6989700043)/width",PASS,0.000367280386708442 vs 0.000367280386719404
+"Step15 CSV/('Alpha_C3_D4', -5.6989700043)/kappa_minus",PASS,0.0072747866092161 vs 0.00727478660991642
+"Step15 CSV/('Alpha_C3_D4', -5.6989700043)/K_max",PASS,26477.7818632293 vs 26477.7818632294
+"Step15 CSV/('Alpha_C3_D4', -5.6989700043)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -5.6989700043)/scale",PASS,1.09927038843271 vs 1.09927038843271
+"Step15 CSV/('Alpha_C2_D8', -5.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -5.6989700043)/width",PASS,0.000455476674451746 vs 0.000455476674450894
+"Step15 CSV/('Alpha_C2_D8', -5.6989700043)/kappa_minus",PASS,0.00586491982983308 vs 0.00586491982970757
+"Step15 CSV/('Alpha_C2_D8', -5.6989700043)/K_max",PASS,33541.6123834779 vs 33541.612383478
+"Step15 CSV/('Alpha_C2_D8', -5.6989700043)/transition_WEC_fraction",PASS,0.858373079111722 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -5.6989700043)/scale",PASS,1.14958586109467 vs 1.14958586109467
+"Step15 CSV/('Alpha_C2_D1', -5.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -5.3010299957)/width",PASS,0.000412534700272663 vs 0.000412534700279354
+"Step15 CSV/('Alpha_C2_D1', -5.3010299957)/kappa_minus",PASS,0.0162125974849792 vs 0.0162125974853674
+"Step15 CSV/('Alpha_C2_D1', -5.3010299957)/K_max",PASS,32325.58066627 vs 32325.58066627
+"Step15 CSV/('Alpha_C2_D1', -5.3010299957)/transition_WEC_fraction",PASS,0.74686796072354 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -5.3010299957)/scale",PASS,1.02664654329897 vs 1.02664654329897
+"Step15 CSV/('Alpha_C2_D2', -5.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -5.3010299957)/width",PASS,0.000526128749873371 vs 0.00052612874986635
+"Step15 CSV/('Alpha_C2_D2', -5.3010299957)/kappa_minus",PASS,0.0127081309884754 vs 0.0127081309885836
+"Step15 CSV/('Alpha_C2_D2', -5.3010299957)/K_max",PASS,26251.4947384618 vs 26251.4947384618
+"Step15 CSV/('Alpha_C2_D2', -5.3010299957)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -5.3010299957)/scale",PASS,1.0498148992307 vs 1.0498148992307
+"Step15 CSV/('Alpha_C2_D4', -5.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -5.3010299957)/width",PASS,0.000634153150785408 vs 0.000634153150782524
+"Step15 CSV/('Alpha_C2_D4', -5.3010299957)/kappa_minus",PASS,0.0105420646516019 vs 0.0105420646515483
+"Step15 CSV/('Alpha_C2_D4', -5.3010299957)/K_max",PASS,27693.8002892799 vs 27693.8002892799
+"Step15 CSV/('Alpha_C2_D4', -5.3010299957)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -5.3010299957)/scale",PASS,1.08895597337735 vs 1.08895597337735
+"Step15 CSV/('Alpha_C3_D4', -5.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -5.3010299957)/width",PASS,0.000580721521880178 vs 0.000580721521882266
+"Step15 CSV/('Alpha_C3_D4', -5.3010299957)/kappa_minus",PASS,0.0115155010101144 vs 0.0115155010110104
+"Step15 CSV/('Alpha_C3_D4', -5.3010299957)/K_max",PASS,26477.9407298411 vs 26477.9407298411
+"Step15 CSV/('Alpha_C3_D4', -5.3010299957)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -5.3010299957)/scale",PASS,1.09926928916672 vs 1.09926928916672
+"Step15 CSV/('Alpha_C2_D8', -5.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -5.3010299957)/width",PASS,0.000720171646324402 vs 0.000720171646333756
+"Step15 CSV/('Alpha_C2_D8', -5.3010299957)/kappa_minus",PASS,0.00928267221892094 vs 0.00928267221895652
+"Step15 CSV/('Alpha_C2_D8', -5.3010299957)/K_max",PASS,33541.8136330516 vs 33541.8136330516
+"Step15 CSV/('Alpha_C2_D8', -5.3010299957)/transition_WEC_fraction",PASS,0.858373079111721 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -5.3010299957)/scale",PASS,1.1495847115134 vs 1.1495847115134
+"Step15 CSV/('Alpha_C2_D1', -5.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -5.0)/width",PASS,0.000583414067727094 vs 0.000583414067736987
+"Step15 CSV/('Alpha_C2_D1', -5.0)/kappa_minus",PASS,0.0229586035103734 vs 0.0229586035105926
+"Step15 CSV/('Alpha_C2_D1', -5.0)/K_max",PASS,32325.9039212685 vs 32325.9039212686
+"Step15 CSV/('Alpha_C2_D1', -5.0)/transition_WEC_fraction",PASS,0.74686796072354 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -5.0)/scale",PASS,1.02664483223566 vs 1.02664483223566
+"Step15 CSV/('Alpha_C2_D2', -5.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -5.0)/width",PASS,0.000744059178079865 vs 0.00074405917808984
+"Step15 CSV/('Alpha_C2_D2', -5.0)/kappa_minus",PASS,0.0179936245256866 vs 0.0179936245262102
+"Step15 CSV/('Alpha_C2_D2', -5.0)/K_max",PASS,26251.757252753 vs 26251.757252753
+"Step15 CSV/('Alpha_C2_D2', -5.0)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -5.0)/scale",PASS,1.04981314955378 vs 1.04981314955378
+"Step15 CSV/('Alpha_C2_D4', -5.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -5.0)/width",PASS,0.000896827971913831 vs 0.000896827971923697
+"Step15 CSV/('Alpha_C2_D4', -5.0)/kappa_minus",PASS,0.0149259235452338 vs 0.0149259235454944
+"Step15 CSV/('Alpha_C2_D4', -5.0)/K_max",PASS,27694.0772265904 vs 27694.0772265904
+"Step15 CSV/('Alpha_C2_D4', -5.0)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -5.0)/scale",PASS,1.08895415846585 vs 1.08895415846585
+"Step15 CSV/('Alpha_C3_D4', -5.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -5.0)/width",PASS,0.000821264820066785 vs 0.00082126482006939
+"Step15 CSV/('Alpha_C3_D4', -5.0)/kappa_minus",PASS,0.0163061775670694 vs 0.0163061775671474
+"Step15 CSV/('Alpha_C3_D4', -5.0)/K_max",PASS,26478.2055085864 vs 26478.2055085865
+"Step15 CSV/('Alpha_C3_D4', -5.0)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -5.0)/scale",PASS,1.0992674570665 vs 1.0992674570665
+"Step15 CSV/('Alpha_C2_D8', -5.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -5.0)/width",PASS,0.00101847601493805 vs 0.0010184760149482
+"Step15 CSV/('Alpha_C2_D8', -5.0)/kappa_minus",PASS,0.013142697233046 vs 0.0131426972332478
+"Step15 CSV/('Alpha_C2_D8', -5.0)/K_max",PASS,33542.1490503494 vs 33542.1490503494
+"Step15 CSV/('Alpha_C2_D8', -5.0)/transition_WEC_fraction",PASS,0.858373079111722 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -5.0)/scale",PASS,1.14958279555485 vs 1.14958279555485
+"Step15 CSV/('Alpha_C2_D1', -4.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -4.6989700043)/width",PASS,0.000825077460395753 vs 0.000825077460405721
+"Step15 CSV/('Alpha_C2_D1', -4.6989700043)/kappa_minus",PASS,0.0325292816771286 vs 0.0325292816776385
+"Step15 CSV/('Alpha_C2_D1', -4.6989700043)/K_max",PASS,32326.5504361143 vs 32326.5504361143
+"Step15 CSV/('Alpha_C2_D1', -4.6989700043)/transition_WEC_fraction",PASS,0.74686796072354 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -4.6989700043)/scale",PASS,1.02664141014325 vs 1.02664141014325
+"Step15 CSV/('Alpha_C2_D2', -4.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -4.6989700043)/width",PASS,0.00105226074310603 vs 0.00105226074310827
+"Step15 CSV/('Alpha_C2_D2', -4.6989700043)/kappa_minus",PASS,0.0254900113045821 vs 0.0254900113044555
+"Step15 CSV/('Alpha_C2_D2', -4.6989700043)/K_max",PASS,26252.2822852728 vs 26252.2822852728
+"Step15 CSV/('Alpha_C2_D2', -4.6989700043)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -4.6989700043)/scale",PASS,1.04980965023494 vs 1.04980965023494
+"Step15 CSV/('Alpha_C2_D4', -4.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -4.6989700043)/width",PASS,0.00126830623984409 vs 0.00126830623984786
+"Step15 CSV/('Alpha_C2_D4', -4.6989700043)/kappa_minus",PASS,0.0211428227858031 vs 0.0211428227857698
+"Step15 CSV/('Alpha_C2_D4', -4.6989700043)/K_max",PASS,27694.6311053655 vs 27694.6311053655
+"Step15 CSV/('Alpha_C2_D4', -4.6989700043)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -4.6989700043)/scale",PASS,1.08895052867915 vs 1.08895052867915
+"Step15 CSV/('Alpha_C3_D4', -4.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -4.6989700043)/width",PASS,0.00116144545310292 vs 0.00116144545310559
+"Step15 CSV/('Alpha_C3_D4', -4.6989700043)/kappa_minus",PASS,0.0231020056098995 vs 0.0231020056101982
+"Step15 CSV/('Alpha_C3_D4', -4.6989700043)/K_max",PASS,26478.7350700488 vs 26478.7350700488
+"Step15 CSV/('Alpha_C3_D4', -4.6989700043)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -4.6989700043)/scale",PASS,1.09926379290272 vs 1.09926379290272
+"Step15 CSV/('Alpha_C2_D8', -4.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -4.6989700043)/width",PASS,0.00144034119440893 vs 0.00144034119441583
+"Step15 CSV/('Alpha_C2_D8', -4.6989700043)/kappa_minus",PASS,0.0186166215020725 vs 0.0186166215020518
+"Step15 CSV/('Alpha_C2_D8', -4.6989700043)/K_max",PASS,33542.8198899762 vs 33542.8198899762
+"Step15 CSV/('Alpha_C2_D8', -4.6989700043)/transition_WEC_fraction",PASS,0.858373079111722 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -4.6989700043)/scale",PASS,1.14957896367606 vs 1.14957896367606
+"Step15 CSV/('Alpha_C2_D1', -4.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -4.3010299957)/width",PASS,0.00130458750310481 vs 0.0013045875030987
+"Step15 CSV/('Alpha_C2_D1', -4.3010299957)/kappa_minus",PASS,0.0516236214111804 vs 0.0516236214110137
+"Step15 CSV/('Alpha_C2_D1', -4.3010299957)/K_max",PASS,32328.4900194421 vs 32328.4900194422
+"Step15 CSV/('Alpha_C2_D1', -4.3010299957)/transition_WEC_fraction",PASS,0.74686796072354 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -4.3010299957)/scale",PASS,1.02663114413979 vs 1.02663114413979
+"Step15 CSV/('Alpha_C2_D2', -4.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -4.3010299957)/width",PASS,0.00166378057851652 vs 0.00166378057851313
+"Step15 CSV/('Alpha_C2_D2', -4.3010299957)/kappa_minus",PASS,0.0404384838896409 vs 0.0404384838896694
+"Step15 CSV/('Alpha_C2_D2', -4.3010299957)/K_max",PASS,26253.8574143339 vs 26253.8574143339
+"Step15 CSV/('Alpha_C2_D2', -4.3010299957)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -4.3010299957)/scale",PASS,1.04979915255834 vs 1.04979915255834
+"Step15 CSV/('Alpha_C2_D4', -4.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -4.3010299957)/width",PASS,0.00200536804994552 vs 0.00200536804994311
+"Step15 CSV/('Alpha_C2_D4', -4.3010299957)/kappa_minus",PASS,0.0335375576790527 vs 0.033537557678954
+"Step15 CSV/('Alpha_C2_D4', -4.3010299957)/K_max",PASS,27696.2927749232 vs 27696.2927749231
+"Step15 CSV/('Alpha_C2_D4', -4.3010299957)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -4.3010299957)/scale",PASS,1.08893963960943 vs 1.08893963960943
+"Step15 CSV/('Alpha_C3_D4', -4.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -4.3010299957)/width",PASS,0.00183641412490036 vs 0.00183641412490154
+"Step15 CSV/('Alpha_C3_D4', -4.3010299957)/kappa_minus",PASS,0.0366578833091931 vs 0.03665788330907
+"Step15 CSV/('Alpha_C3_D4', -4.3010299957)/K_max",PASS,26480.323786209 vs 26480.3237862091
+"Step15 CSV/('Alpha_C3_D4', -4.3010299957)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -4.3010299957)/scale",PASS,1.09925280070447 vs 1.09925280070447
+"Step15 CSV/('Alpha_C2_D8', -4.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -4.3010299957)/width",PASS,0.00227737275640151 vs 0.00227737275640782
+"Step15 CSV/('Alpha_C2_D8', -4.3010299957)/kappa_minus",PASS,0.0295297515845306 vs 0.0295297515843994
+"Step15 CSV/('Alpha_C2_D8', -4.3010299957)/K_max",PASS,33544.8324491063 vs 33544.8324491064
+"Step15 CSV/('Alpha_C2_D8', -4.3010299957)/transition_WEC_fraction",PASS,0.858373079111722 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -4.3010299957)/scale",PASS,1.14956746834624 vs 1.14956746834624
+"Step15 CSV/('Alpha_C2_D1', -4.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -4.0)/width",PASS,0.00184502544824548 vs 0.00184502544824394
+"Step15 CSV/('Alpha_C2_D1', -4.0)/kappa_minus",PASS,0.0733083726029593 vs 0.0733083726030989
+"Step15 CSV/('Alpha_C2_D1', -4.0)/K_max",PASS,32331.7227876229 vs 32331.7227876229
+"Step15 CSV/('Alpha_C2_D1', -4.0)/transition_WEC_fraction",PASS,0.746867960723539 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -4.0)/scale",PASS,1.02661403504648 vs 1.02661403504648
+"Step15 CSV/('Alpha_C2_D2', -4.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -4.0)/width",PASS,0.00235296524591545 vs 0.00235296524590833
+"Step15 CSV/('Alpha_C2_D2', -4.0)/kappa_minus",PASS,0.0574036544245368 vs 0.0574036544245319
+"Step15 CSV/('Alpha_C2_D2', -4.0)/K_max",PASS,26256.4827344407 vs 26256.4827344407
+"Step15 CSV/('Alpha_C2_D2', -4.0)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -4.0)/scale",PASS,1.04978165736373 vs 1.04978165736373
+"Step15 CSV/('Alpha_C2_D4', -4.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -4.0)/width",PASS,0.00283601823960105 vs 0.00283601823959745
+"Step15 CSV/('Alpha_C2_D4', -4.0)/kappa_minus",PASS,0.0476010298065812 vs 0.0476010298063811
+"Step15 CSV/('Alpha_C2_D4', -4.0)/K_max",PASS,27699.0623349599 vs 27699.0623349599
+"Step15 CSV/('Alpha_C2_D4', -4.0)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -4.0)/scale",PASS,1.08892149212772 vs 1.08892149212772
+"Step15 CSV/('Alpha_C3_D4', -4.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -4.0)/width",PASS,0.00259709972571588 vs 0.00259709972571631
+"Step15 CSV/('Alpha_C3_D4', -4.0)/kappa_minus",PASS,0.0520497640263804 vs 0.0520497640264965
+"Step15 CSV/('Alpha_C3_D4', -4.0)/K_max",PASS,26482.9717523868 vs 26482.9717523869
+"Step15 CSV/('Alpha_C3_D4', -4.0)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -4.0)/scale",PASS,1.09923448135107 vs 1.09923448135107
+"Step15 CSV/('Alpha_C2_D8', -4.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -4.0)/width",PASS,0.00322067580310273 vs 0.00322067580309437
+"Step15 CSV/('Alpha_C2_D8', -4.0)/kappa_minus",PASS,0.0419117494843169 vs 0.0419117494840514
+"Step15 CSV/('Alpha_C2_D8', -4.0)/K_max",PASS,33548.1868484892 vs 33548.1868484892
+"Step15 CSV/('Alpha_C2_D8', -4.0)/transition_WEC_fraction",PASS,0.858373079111722 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -4.0)/scale",PASS,1.14954831048492 vs 1.14954831048492
+"Step15 CSV/('Alpha_C2_D1', -3.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -3.6989700043)/width",PASS,0.00260943013638206 vs 0.00260943013638848
+"Step15 CSV/('Alpha_C2_D1', -3.6989700043)/kappa_minus",PASS,0.104272274912104 vs 0.104272274912123
+"Step15 CSV/('Alpha_C2_D1', -3.6989700043)/K_max",PASS,32338.1888088632 vs 32338.1888088632
+"Step15 CSV/('Alpha_C2_D1', -3.6989700043)/transition_WEC_fraction",PASS,0.74686796072354 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -3.6989700043)/scale",PASS,1.02657982028108 vs 1.02657982028108
+"Step15 CSV/('Alpha_C2_D2', -3.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -3.6989700043)/width",PASS,0.00332766381694569 vs 0.00332766381694272
+"Step15 CSV/('Alpha_C2_D2', -3.6989700043)/kappa_minus",PASS,0.0816096511217714 vs 0.0816096511216404
+"Step15 CSV/('Alpha_C2_D2', -3.6989700043)/K_max",PASS,26261.7337684228 vs 26261.7337684228
+"Step15 CSV/('Alpha_C2_D2', -3.6989700043)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -3.6989700043)/scale",PASS,1.04974667047294 vs 1.04974667047294
+"Step15 CSV/('Alpha_C2_D4', -3.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -3.6989700043)/width",PASS,0.00401073419343517 vs 0.00401073419343578
+"Step15 CSV/('Alpha_C2_D4', -3.6989700043)/kappa_minus",PASS,0.0676613308814026 vs 0.0676613308814362
+"Step15 CSV/('Alpha_C2_D4', -3.6989700043)/K_max",PASS,27704.6018704363 vs 27704.6018704363
+"Step15 CSV/('Alpha_C2_D4', -3.6989700043)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -3.6989700043)/scale",PASS,1.08888520079318 vs 1.08888520079318
+"Step15 CSV/('Alpha_C3_D4', -3.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -3.6989700043)/width",PASS,0.00367290448505734 vs 0.00367290448506219
+"Step15 CSV/('Alpha_C3_D4', -3.6989700043)/kappa_minus",PASS,0.0740244633753893 vs 0.0740244633756044
+"Step15 CSV/('Alpha_C3_D4', -3.6989700043)/K_max",PASS,26488.2680819076 vs 26488.2680819076
+"Step15 CSV/('Alpha_C3_D4', -3.6989700043)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -3.6989700043)/scale",PASS,1.09919784630751 vs 1.09919784630751
+"Step15 CSV/('Alpha_C2_D8', -3.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -3.6989700043)/width",PASS,0.00455467918973545 vs 0.00455467918973951
+"Step15 CSV/('Alpha_C2_D8', -3.6989700043)/kappa_minus",PASS,0.0595731594513914 vs 0.0595731594514629
+"Step15 CSV/('Alpha_C2_D8', -3.6989700043)/K_max",PASS,33554.896150377 vs 33554.896150377
+"Step15 CSV/('Alpha_C2_D8', -3.6989700043)/transition_WEC_fraction",PASS,0.858373079111721 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -3.6989700043)/scale",PASS,1.14950999859319 vs 1.14950999859319
+"Step15 CSV/('Alpha_C2_D1', -3.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -3.3010299957)/width",PASS,0.00412667971898843 vs 0.00412667971899427
+"Step15 CSV/('Alpha_C2_D1', -3.3010299957)/kappa_minus",PASS,0.166722117126294 vs 0.166722117126256
+"Step15 CSV/('Alpha_C2_D1', -3.3010299957)/K_max",PASS,32357.590751615 vs 32357.590751615
+"Step15 CSV/('Alpha_C2_D1', -3.3010299957)/transition_WEC_fraction",PASS,0.74686796072354 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -3.3010299957)/scale",PASS,1.02647720334514 vs 1.02647720334514
+"Step15 CSV/('Alpha_C2_D2', -3.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -3.3010299957)/width",PASS,0.00526182373004634 vs 0.00526182373004591
+"Step15 CSV/('Alpha_C2_D2', -3.3010299957)/kappa_minus",PASS,0.130373245810408 vs 0.13037324581042
+"Step15 CSV/('Alpha_C2_D2', -3.3010299957)/K_max",PASS,26277.4900205169 vs 26277.4900205169
+"Step15 CSV/('Alpha_C2_D2', -3.3010299957)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -3.3010299957)/scale",PASS,1.04964173777827 vs 1.04964173777827
+"Step15 CSV/('Alpha_C2_D4', -3.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -3.3010299957)/width",PASS,0.0063415218331833 vs 0.00634152183318448
+"Step15 CSV/('Alpha_C2_D4', -3.3010299957)/kappa_minus",PASS,0.108057750268286 vs 0.108057750268363
+"Step15 CSV/('Alpha_C2_D4', -3.3010299957)/K_max",PASS,27721.2238000882 vs 27721.2238000882
+"Step15 CSV/('Alpha_C2_D4', -3.3010299957)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -3.3010299957)/scale",PASS,1.08877635581037 vs 1.08877635581037
+"Step15 CSV/('Alpha_C3_D4', -3.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -3.3010299957)/width",PASS,0.00580761325918013 vs 0.005807613259181
+"Step15 CSV/('Alpha_C3_D4', -3.3010299957)/kappa_minus",PASS,0.118342546358738 vs 0.118342546358753
+"Step15 CSV/('Alpha_C3_D4', -3.3010299957)/K_max",PASS,26504.160247791 vs 26504.160247791
+"Step15 CSV/('Alpha_C3_D4', -3.3010299957)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -3.3010299957)/scale",PASS,1.09908797047248 vs 1.09908797047248
+"Step15 CSV/('Alpha_C2_D8', -3.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -3.3010299957)/width",PASS,0.00720137058050916 vs 0.00720137058050729
+"Step15 CSV/('Alpha_C2_D8', -3.3010299957)/kappa_minus",PASS,0.0951390059344936 vs 0.0951390059344798
+"Step15 CSV/('Alpha_C2_D8', -3.3010299957)/K_max",PASS,33575.0280810179 vs 33575.0280810179
+"Step15 CSV/('Alpha_C2_D8', -3.3010299957)/transition_WEC_fraction",PASS,0.858373079111722 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -3.3010299957)/scale",PASS,1.14939509355458 vs 1.14939509355458
+"Step15 CSV/('Alpha_C2_D1', -3.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -3.0)/width",PASS,0.00583791863158559 vs 0.00583791863158478
+"Step15 CSV/('Alpha_C2_D1', -3.0)/kappa_minus",PASS,0.238678825978536 vs 0.238678825978463
+"Step15 CSV/('Alpha_C2_D1', -3.0)/K_max",PASS,32389.9402529709 vs 32389.9402529709
+"Step15 CSV/('Alpha_C2_D1', -3.0)/transition_WEC_fraction",PASS,0.74686796072354 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -3.0)/scale",PASS,1.02630626625566 vs 1.02630626625566
+"Step15 CSV/('Alpha_C2_D2', -3.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -3.0)/width",PASS,0.00744211170033505 vs 0.00744211170033371
+"Step15 CSV/('Alpha_C2_D2', -3.0)/kappa_minus",PASS,0.186489259349606 vs 0.186489259349555
+"Step15 CSV/('Alpha_C2_D2', -3.0)/K_max",PASS,26303.7609411665 vs 26303.7609411665
+"Step15 CSV/('Alpha_C2_D2', -3.0)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -3.0)/scale",PASS,1.0494669431476 vs 1.0494669431476
+"Step15 CSV/('Alpha_C2_D4', -3.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -3.0)/width",PASS,0.00896825388037847 vs 0.00896825388037836
+"Step15 CSV/('Alpha_C2_D4', -3.0)/kappa_minus",PASS,0.154528335152347 vs 0.154528335152328
+"Step15 CSV/('Alpha_C2_D4', -3.0)/K_max",PASS,27748.938093584 vs 27748.938093584
+"Step15 CSV/('Alpha_C2_D4', -3.0)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -3.0)/scale",PASS,1.08859504417407 vs 1.08859504417407
+"Step15 CSV/('Alpha_C3_D4', -3.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -3.0)/width",PASS,0.00821377550225261 vs 0.00821377550225544
+"Step15 CSV/('Alpha_C3_D4', -3.0)/kappa_minus",PASS,0.169427410053379 vs 0.169427410053281
+"Step15 CSV/('Alpha_C3_D4', -3.0)/K_max",PASS,26530.6577820004 vs 26530.6577820004
+"Step15 CSV/('Alpha_C3_D4', -3.0)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -3.0)/scale",PASS,1.09890494166468 vs 1.09890494166468
+"Step15 CSV/('Alpha_C2_D8', -3.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -3.0)/width",PASS,0.01018378282314 vs 0.0101837828231401
+"Step15 CSV/('Alpha_C2_D8', -3.0)/kappa_minus",PASS,0.1360566357116 vs 0.136056635711603
+"Step15 CSV/('Alpha_C2_D8', -3.0)/K_max",PASS,33608.5947153439 vs 33608.594715344
+"Step15 CSV/('Alpha_C2_D8', -3.0)/transition_WEC_fraction",PASS,0.858373079111722 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -3.0)/scale",PASS,1.1492036872074 vs 1.1492036872074
+"Step15 CSV/('Alpha_C2_D1', -2.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -2.6989700043)/width",PASS,0.00826150829790817 vs 0.00826150829790784
+"Step15 CSV/('Alpha_C2_D1', -2.6989700043)/kappa_minus",PASS,0.343198164307854 vs 0.343198164307866
+"Step15 CSV/('Alpha_C2_D1', -2.6989700043)/K_max",PASS,32454.6877435689 vs 32454.687743569
+"Step15 CSV/('Alpha_C2_D1', -2.6989700043)/transition_WEC_fraction",PASS,0.74686796072354 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -2.6989700043)/scale",PASS,1.02596473336313 vs 1.02596473336313
+"Step15 CSV/('Alpha_C2_D2', -2.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -2.6989700043)/width",PASS,0.0105269246851512 vs 0.0105269246851515
+"Step15 CSV/('Alpha_C2_D2', -2.6989700043)/kappa_minus",PASS,0.267918020167307 vs 0.267918020167321
+"Step15 CSV/('Alpha_C2_D2', -2.6989700043)/K_max",PASS,26356.3421593142 vs 26356.3421593142
+"Step15 CSV/('Alpha_C2_D2', -2.6989700043)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -2.6989700043)/scale",PASS,1.04911770287451 vs 1.04911770287451
+"Step15 CSV/('Alpha_C2_D4', -2.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -2.6989700043)/width",PASS,0.0126829979358868 vs 0.0126829979358853
+"Step15 CSV/('Alpha_C2_D4', -2.6989700043)/kappa_minus",PASS,0.221950906710417 vs 0.221950906710408
+"Step15 CSV/('Alpha_C2_D4', -2.6989700043)/K_max",PASS,27804.4082208608 vs 27804.4082208608
+"Step15 CSV/('Alpha_C2_D4', -2.6989700043)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -2.6989700043)/scale",PASS,1.08823278290134 vs 1.08823278290134
+"Step15 CSV/('Alpha_C3_D4', -2.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -2.6989700043)/width",PASS,0.0116176513359397 vs 0.0116176513359397
+"Step15 CSV/('Alpha_C3_D4', -2.6989700043)/kappa_minus",PASS,0.243722794212147 vs 0.243722794212152
+"Step15 CSV/('Alpha_C3_D4', -2.6989700043)/K_max",PASS,26583.6925669331 vs 26583.6925669331
+"Step15 CSV/('Alpha_C3_D4', -2.6989700043)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -2.6989700043)/scale",PASS,1.09853924947739 vs 1.09853924947739
+"Step15 CSV/('Alpha_C2_D8', -2.6989700043)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -2.6989700043)/width",PASS,0.0144006531742015 vs 0.0144006531742028
+"Step15 CSV/('Alpha_C2_D8', -2.6989700043)/kappa_minus",PASS,0.195438979860589 vs 0.195438979860615
+"Step15 CSV/('Alpha_C2_D8', -2.6989700043)/K_max",PASS,33675.7782962135 vs 33675.7782962135
+"Step15 CSV/('Alpha_C2_D8', -2.6989700043)/transition_WEC_fraction",PASS,0.858373079111722 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -2.6989700043)/scale",PASS,1.14882125666761 vs 1.14882125666761
+"Step15 CSV/('Alpha_C2_D1', -2.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -2.3010299957)/width",PASS,0.0130888778538504 vs 0.013088877853849
+"Step15 CSV/('Alpha_C2_D1', -2.3010299957)/kappa_minus",PASS,0.559619395374552 vs 0.559619395374388
+"Step15 CSV/('Alpha_C2_D1', -2.3010299957)/K_max",PASS,32649.3181184519 vs 32649.3181184519
+"Step15 CSV/('Alpha_C2_D1', -2.3010299957)/transition_WEC_fraction",PASS,0.74686796072354 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -2.3010299957)/scale",PASS,1.0249428554625 vs 1.0249428554625
+"Step15 CSV/('Alpha_C2_D2', -2.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -2.3010299957)/width",PASS,0.016655088101176 vs 0.016655088101182
+"Step15 CSV/('Alpha_C2_D2', -2.3010299957)/kappa_minus",PASS,0.436485500882418 vs 0.436485500882425
+"Step15 CSV/('Alpha_C2_D2', -2.3010299957)/K_max",PASS,26514.4008285438 vs 26514.4008285438
+"Step15 CSV/('Alpha_C2_D2', -2.3010299957)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -2.3010299957)/scale",PASS,1.04807276423201 vs 1.04807276423201
+"Step15 CSV/('Alpha_C2_D4', -2.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -2.3010299957)/width",PASS,0.0200535275795846 vs 0.020053527579584
+"Step15 CSV/('Alpha_C2_D4', -2.3010299957)/kappa_minus",PASS,0.361596154606927 vs 0.361596154606911
+"Step15 CSV/('Alpha_C2_D4', -2.3010299957)/K_max",PASS,27971.1509249713 vs 27971.1509249713
+"Step15 CSV/('Alpha_C2_D4', -2.3010299957)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -2.3010299957)/scale",PASS,1.08714888499001 vs 1.08714888499001
+"Step15 CSV/('Alpha_C3_D4', -2.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -2.3010299957)/width",PASS,0.0183768757360201 vs 0.018376875736017
+"Step15 CSV/('Alpha_C3_D4', -2.3010299957)/kappa_minus",PASS,0.398178807506849 vs 0.398178807506703
+"Step15 CSV/('Alpha_C3_D4', -2.3010299957)/K_max",PASS,26743.1146538426 vs 26743.1146538426
+"Step15 CSV/('Alpha_C3_D4', -2.3010299957)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -2.3010299957)/scale",PASS,1.09744508615431 vs 1.09744508615431
+"Step15 CSV/('Alpha_C2_D8', -2.3010299957)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -2.3010299957)/width",PASS,0.0227628877710949 vs 0.022762887771101
+"Step15 CSV/('Alpha_C2_D8', -2.3010299957)/kappa_minus",PASS,0.318537673551529 vs 0.318537673551733
+"Step15 CSV/('Alpha_C2_D8', -2.3010299957)/K_max",PASS,33877.7315365606 vs 33877.7315365606
+"Step15 CSV/('Alpha_C2_D8', -2.3010299957)/transition_WEC_fraction",PASS,0.858373079111722 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -2.3010299957)/scale",PASS,1.14767701163092 vs 1.14767701163092
+"Step15 CSV/('Alpha_C2_D1', -2.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D1', -2.0)/width",PASS,0.0185746349511736 vs 0.0185746349511769
+"Step15 CSV/('Alpha_C2_D1', -2.0)/kappa_minus",PASS,0.816768238096464 vs 0.816768238096812
+"Step15 CSV/('Alpha_C2_D1', -2.0)/K_max",PASS,32974.9950868868 vs 32974.9950868868
+"Step15 CSV/('Alpha_C2_D1', -2.0)/transition_WEC_fraction",PASS,0.74686796072354 vs 0.746867960723539
+"Step15 CSV/('Alpha_C2_D1', -2.0)/scale",PASS,1.02324873195206 vs 1.02324873195206
+"Step15 CSV/('Alpha_C2_D2', -2.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D2', -2.0)/width",PASS,0.0235795581384989 vs 0.0235795581384991
+"Step15 CSV/('Alpha_C2_D2', -2.0)/kappa_minus",PASS,0.637215642854274 vs 0.63721564285426
+"Step15 CSV/('Alpha_C2_D2', -2.0)/K_max",PASS,26778.8819932156 vs 26778.8819932155
+"Step15 CSV/('Alpha_C2_D2', -2.0)/transition_WEC_fraction",PASS,0.784649403341375 vs 0.784649403341375
+"Step15 CSV/('Alpha_C2_D2', -2.0)/scale",PASS,1.04634040939772 vs 1.04634040939772
+"Step15 CSV/('Alpha_C2_D4', -2.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D4', -2.0)/width",PASS,0.0283602270217914 vs 0.0283602270217915
+"Step15 CSV/('Alpha_C2_D4', -2.0)/kappa_minus",PASS,0.528228961055189 vs 0.528228961055172
+"Step15 CSV/('Alpha_C2_D4', -2.0)/K_max",PASS,28250.1631727564 vs 28250.1631727564
+"Step15 CSV/('Alpha_C2_D4', -2.0)/transition_WEC_fraction",PASS,0.823556281071635 vs 0.823556281071634
+"Step15 CSV/('Alpha_C2_D4', -2.0)/scale",PASS,1.08535194140863 vs 1.08535194140863
+"Step15 CSV/('Alpha_C3_D4', -2.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C3_D4', -2.0)/width",PASS,0.0260074721700972 vs 0.0260074721700971
+"Step15 CSV/('Alpha_C3_D4', -2.0)/kappa_minus",PASS,0.583297475354672 vs 0.583297475354678
+"Step15 CSV/('Alpha_C3_D4', -2.0)/K_max",PASS,27009.8772390632 vs 27009.8772390633
+"Step15 CSV/('Alpha_C3_D4', -2.0)/transition_WEC_fraction",PASS,0.797551787469748 vs 0.797551787469748
+"Step15 CSV/('Alpha_C3_D4', -2.0)/scale",PASS,1.09563112402759 vs 1.09563112402759
+"Step15 CSV/('Alpha_C2_D8', -2.0)/coverage",PASS,
+"Step15 CSV/('Alpha_C2_D8', -2.0)/width",PASS,0.0321764028258875 vs 0.0321764028258873
+"Step15 CSV/('Alpha_C2_D8', -2.0)/kappa_minus",PASS,0.465702495833649 vs 0.465702495833635
+"Step15 CSV/('Alpha_C2_D8', -2.0)/K_max",PASS,34215.6619296013 vs 34215.6619296013
+"Step15 CSV/('Alpha_C2_D8', -2.0)/transition_WEC_fraction",PASS,0.858373079111722 vs 0.858373079111722
+"Step15 CSV/('Alpha_C2_D8', -2.0)/scale",PASS,1.14578002137685 vs 1.14578002137685
+equal_parameter/Alpha_C2_D1/fit/width,PASS,p=0.500070730 R2=0.999999987
+equal_parameter/Alpha_C2_D1/fit/kappa_minus,PASS,p=0.505495330 R2=0.999976541
+equal_parameter/Alpha_C2_D1/fit/kappa_plus,PASS,p=0.493947585 R2=0.999965834
+equal_parameter/Alpha_C2_D1/fit/f_min,PASS,p=0.999963924 R2=0.999999999
+equal_parameter/Alpha_C2_D2/fit/width,PASS,p=0.500022317 R2=0.999999999
+equal_parameter/Alpha_C2_D2/fit/kappa_minus,PASS,p=0.505035630 R2=0.999979743
+equal_parameter/Alpha_C2_D2/fit/kappa_plus,PASS,p=0.494654307 R2=0.999974104
+equal_parameter/Alpha_C2_D2/fit/f_min,PASS,p=0.999963924 R2=0.999999999
+equal_parameter/Alpha_C2_D4/fit/width,PASS,p=0.499999677 R2=1.000000000
+equal_parameter/Alpha_C2_D4/fit/kappa_minus,PASS,p=0.504869632 R2=0.999980756
+equal_parameter/Alpha_C2_D4/fit/kappa_plus,PASS,p=0.494940508 R2=0.999977183
+equal_parameter/Alpha_C2_D4/fit/f_min,PASS,p=0.999963924 R2=0.999999999
+equal_parameter/Alpha_C3_D4/fit/width,PASS,p=0.500015002 R2=0.999999999
+equal_parameter/Alpha_C3_D4/fit/kappa_minus,PASS,p=0.505379888 R2=0.999976662
+equal_parameter/Alpha_C3_D4/fit/kappa_plus,PASS,p=0.494376856 R2=0.999971636
+equal_parameter/Alpha_C3_D4/fit/f_min,PASS,p=0.999963924 R2=0.999999999
+equal_parameter/Alpha_C2_D8/fit/width,PASS,p=0.499989501 R2=1.000000000
+equal_parameter/Alpha_C2_D8/fit/kappa_minus,PASS,p=0.504851892 R2=0.999980742
+equal_parameter/Alpha_C2_D8/fit/kappa_plus,PASS,p=0.495016169 R2=0.999978047
+equal_parameter/Alpha_C2_D8/fit/f_min,PASS,p=0.999963924 R2=0.999999999
+equal_parameter/Hayward/fit/width,PASS,p=0.499992982 R2=1.000000000
+equal_parameter/Hayward/fit/kappa_minus,PASS,p=0.504376232 R2=0.999983734
+equal_parameter/Hayward/fit/kappa_plus,PASS,p=0.495722046 R2=0.999984417
+equal_parameter/Hayward/fit/f_min,PASS,p=1.000090252 R2=0.999999995
+equal_parameter/Bardeen/fit/width,PASS,p=0.499977942 R2=0.999999999
+equal_parameter/Bardeen/fit/kappa_minus,PASS,p=0.506029037 R2=0.999969245
+equal_parameter/Bardeen/fit/kappa_plus,PASS,p=0.494129410 R2=0.999970550
+equal_parameter/Bardeen/fit/f_min,PASS,p=1.000108305 R2=0.999999992
+equal_depth/Alpha_C2_D1/fit/width,PASS,p=0.500070730 R2=0.999999987
+equal_depth/Alpha_C2_D1/fit/kappa_minus,PASS,p=0.505495330 R2=0.999976541
+equal_depth/Alpha_C2_D1/fit/kappa_plus,PASS,p=0.493947585 R2=0.999965834
+equal_depth/Alpha_C2_D1/fit/f_min,PASS,p=0.999963924 R2=0.999999999
+equal_depth/Alpha_C2_D2/fit/width,PASS,p=0.500022317 R2=0.999999999
+equal_depth/Alpha_C2_D2/fit/kappa_minus,PASS,p=0.505035630 R2=0.999979743
+equal_depth/Alpha_C2_D2/fit/kappa_plus,PASS,p=0.494654307 R2=0.999974104
+equal_depth/Alpha_C2_D2/fit/f_min,PASS,p=0.999963924 R2=0.999999999
+equal_depth/Alpha_C2_D4/fit/width,PASS,p=0.499999677 R2=1.000000000
+equal_depth/Alpha_C2_D4/fit/kappa_minus,PASS,p=0.504869632 R2=0.999980756
+equal_depth/Alpha_C2_D4/fit/kappa_plus,PASS,p=0.494940508 R2=0.999977183
+equal_depth/Alpha_C2_D4/fit/f_min,PASS,p=0.999963924 R2=0.999999999
+equal_depth/Alpha_C3_D4/fit/width,PASS,p=0.500015002 R2=0.999999999
+equal_depth/Alpha_C3_D4/fit/kappa_minus,PASS,p=0.505379888 R2=0.999976662
+equal_depth/Alpha_C3_D4/fit/kappa_plus,PASS,p=0.494376856 R2=0.999971636
+equal_depth/Alpha_C3_D4/fit/f_min,PASS,p=0.999963924 R2=0.999999999
+equal_depth/Alpha_C2_D8/fit/width,PASS,p=0.499989501 R2=1.000000000
+equal_depth/Alpha_C2_D8/fit/kappa_minus,PASS,p=0.504851892 R2=0.999980742
+equal_depth/Alpha_C2_D8/fit/kappa_plus,PASS,p=0.495016169 R2=0.999978047
+equal_depth/Alpha_C2_D8/fit/f_min,PASS,p=0.999963924 R2=0.999999999
+equal_depth/Hayward/fit/width,PASS,p=0.499955910 R2=0.999999995
+equal_depth/Hayward/fit/kappa_minus,PASS,p=0.503042439 R2=0.999992285
+equal_depth/Hayward/fit/kappa_plus,PASS,p=0.496925494 R2=0.999991806
+equal_depth/Hayward/fit/f_min,PASS,p=0.999963924 R2=0.999999999
+equal_depth/Bardeen/fit/width,PASS,p=0.499956578 R2=0.999999995
+equal_depth/Bardeen/fit/kappa_minus,PASS,p=0.503423984 R2=0.999990210
+equal_depth/Bardeen/fit/kappa_plus,PASS,p=0.496556640 R2=0.999989742
+equal_depth/Bardeen/fit/f_min,PASS,p=0.999963924 R2=0.999999999
+coverage,PASS,

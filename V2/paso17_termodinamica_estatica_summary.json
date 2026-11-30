@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "checks": 7038,
+  "failed": 0,
+  "rows": 732,
+  "fits": 56,
+  "benchmark_rows": 15,
+  "masses_solar": [
+    1.0,
+    10.0,
+    1000000.0,
+    1000000000.0
+  ],
+  "epsilon_grid": [
+    1e-06,
+    2e-06,
+    5e-06,
+    1e-05,
+    2e-05,
+    5e-05,
+    0.0001,
+    0.0002,
+    0.0005,
+    0.001,
+    0.002,
+    0.005,
+    0.01
+  ],
+  "source_sha256": {
+    "resultados": "d1d934ee4b86d6987da91788361ac0aabf8e5fca78759d114ca1493d901fa69e",
+    "checks": "5f616c44e2f7e4dd8a13445ead9b0311cd4bcac49e645fcf8e9f76b692e554de",
+    "summary": "ea22bcfdedcd4802f79c312b92f7f833ce5c3fec24359b6c91fe8cdb2ddb6b6e",
+    "ajustes": "3010d772e2fb8163db8ae5cb5dce1d0a171f5017f296eafdc28f8edf58f78c6a",
+    "script": "f35d59f82e7097beb8dbc64ef11ed9bf2fcaf542811c7b0e52dd4491d3691778"
+  },
+  "script_sha256": "4517daa826959c6d651790c8551e15648b8d8b2da2ec7f3d69f8e077d0a4c19e",
+  "constants": {
+    "G": 6.6743e-11,
+    "c": 299792458.0,
+    "h": 6.62607015e-34,
+    "k_B": 1.380649e-23,
+    "M_sun": 1.98847e+30
+  },
+  "versions": {
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.9"
+  },
+  "assumptions": [
+    "Static spherical metric with time normalized at infinity; standard semiclassical Killing-horizon temperature.",
+    "S_BH is an assumed area-law diagnostic, not a derivation of entropy for an unknown action.",
+    "Heat capacity varies M with dimensionless parameters fixed, not with fixed physical regularization scale.",
+    "No first-law closure, luminosity, evaporation trajectory, or remnant claim."
+  ]
+}
