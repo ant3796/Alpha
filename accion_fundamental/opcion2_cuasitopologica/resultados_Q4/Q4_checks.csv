@@ -1,0 +1,67 @@
+check,status,detail
+regresión Paso 12: L,PASS,(1.026614035 vs 1.026614035)
+regresión Paso 12: y_in,PASS,(0.9146091278 vs 0.9146091278)
+regresión Paso 12: y_menos,PASS,(0.9897766417 vs 0.9897766417)
+regresión Paso 12: y_mas,PASS,(0.9916216672 vs 0.9916216672)
+regresión Paso 12: anchura,PASS,(0.001845025448 vs 0.001845025448)
+regresión Paso 12: kappa_menos,PASS,(0.0733083726 vs 0.07330837265)
+regresión Paso 12: kappa_mas,PASS,(0.07121190789 vs 0.07121190781)
+regresión Paso 12: Khat_max,PASS,(32331.72274 vs 32331.72278)
+regresión Paso 12: Khat_centro,PASS,(20.50067017 vs 20.50067015)
+regresión Paso 12: Khat_umbral,PASS,(10.25033507 vs 10.25033507)
+regresión Paso 12: fracción NEC (protocolo de muestreo propio),PASS,(0.7473 vs 0.7482)
+regresión Paso 12: fracción WEC (protocolo de muestreo propio),PASS,(0.7473 vs 0.7482)
+regresión Paso 12: fracción SEC (protocolo de muestreo propio),PASS,(0.7375 vs 0.7383)
+"regresión Paso 16 V2 C2 Δ=1: anchura, κ-, K_max",PASS,
+"regresión Paso 17 V2 C2 Δ=1: T, T/T_S, S/S_S, C/C_S",PASS,
+"regresión Paso 19 V2 C2 Δ=1: M_c, M_T/M_c, T_max, x_ext, K_max/K0",PASS,"(M_c=10.924060, M_T/M_c=1.033376, T_max=5.453668e-09)"
+QT C2 Δ=1: dos horizontes y exterior exacto (L_α < 1.5 r_s -> esfera de fotones de Schwarzschild),PASS,
+"QT C2 Δ=1: único anillo de luz fuera del horizonte, en y = 1.5",PASS,(1.500000)
+QT C2 Δ=1: K(0) = 2ξ²K_α,PASS,
+"regresión Paso 16 V2 C2 Δ=2: anchura, κ-, K_max",PASS,
+"regresión Paso 17 V2 C2 Δ=2: T, T/T_S, S/S_S, C/C_S",PASS,
+"regresión Paso 19 V2 C2 Δ=2: M_c, M_T/M_c, T_max, x_ext, K_max/K0",PASS,"(M_c=10.564438, M_T/M_c=1.056426, T_max=5.495971e-09)"
+QT C2 Δ=2: dos horizontes y exterior exacto (L_α < 1.5 r_s -> esfera de fotones de Schwarzschild),PASS,
+"QT C2 Δ=2: único anillo de luz fuera del horizonte, en y = 1.5",PASS,(1.500000)
+QT C2 Δ=2: K(0) = 2ξ²K_α,PASS,
+"regresión Paso 16 V2 C2 Δ=4: anchura, κ-, K_max",PASS,
+"regresión Paso 17 V2 C2 Δ=4: T, T/T_S, S/S_S, C/C_S",PASS,
+"regresión Paso 19 V2 C2 Δ=4: M_c, M_T/M_c, T_max, x_ext, K_max/K0",PASS,"(M_c=10.000000, M_T/M_c=1.085505, T_max=5.604264e-09)"
+QT C2 Δ=4: dos horizontes y exterior exacto (L_α < 1.5 r_s -> esfera de fotones de Schwarzschild),PASS,
+"QT C2 Δ=4: único anillo de luz fuera del horizonte, en y = 1.5",PASS,(1.500000)
+QT C2 Δ=4: K(0) = 2ξ²K_α,PASS,
+"regresión Paso 16 V2 C3 Δ=4: anchura, κ-, K_max",PASS,
+"regresión Paso 17 V2 C3 Δ=4: T, T/T_S, S/S_S, C/C_S",PASS,
+"regresión Paso 19 V2 C3 Δ=4: M_c, M_T/M_c, T_max, x_ext, K_max/K0",PASS,"(M_c=9.859601, M_T/M_c=1.077671, T_max=5.718857e-09)"
+QT C3 Δ=4: dos horizontes y exterior exacto (L_α < 1.5 r_s -> esfera de fotones de Schwarzschild),PASS,
+"QT C3 Δ=4: único anillo de luz fuera del horizonte, en y = 1.5",PASS,(1.500000)
+QT C3 Δ=4: K(0) = 2ξ²K_α,PASS,
+"regresión Paso 16 V2 C2 Δ=8: anchura, κ-, K_max",PASS,
+"regresión Paso 17 V2 C2 Δ=8: T, T/T_S, S/S_S, C/C_S",PASS,
+"regresión Paso 19 V2 C2 Δ=8: M_c, M_T/M_c, T_max, x_ext, K_max/K0",PASS,"(M_c=9.219429, M_T/M_c=1.112986, T_max=5.847391e-09)"
+QT C2 Δ=8: dos horizontes y exterior exacto (L_α < 1.5 r_s -> esfera de fotones de Schwarzschild),PASS,
+"QT C2 Δ=8: único anillo de luz fuera del horizonte, en y = 1.5",PASS,(1.500000)
+QT C2 Δ=8: K(0) = 2ξ²K_α,PASS,
+QT C3 Δ=1: dos horizontes y exterior exacto (L_α < 1.5 r_s -> esfera de fotones de Schwarzschild),PASS,
+"QT C3 Δ=1: único anillo de luz fuera del horizonte, en y = 1.5",PASS,(1.500000)
+QT C3 Δ=1: K(0) = 2ξ²K_α,PASS,
+QT C3 Δ=2: dos horizontes y exterior exacto (L_α < 1.5 r_s -> esfera de fotones de Schwarzschild),PASS,
+"QT C3 Δ=2: único anillo de luz fuera del horizonte, en y = 1.5",PASS,(1.500000)
+QT C3 Δ=2: K(0) = 2ξ²K_α,PASS,
+QT C3 Δ=8: dos horizontes y exterior exacto (L_α < 1.5 r_s -> esfera de fotones de Schwarzschild),PASS,
+"QT C3 Δ=8: único anillo de luz fuera del horizonte, en y = 1.5",PASS,(1.500000)
+QT C3 Δ=8: K(0) = 2ξ²K_α,PASS,
+QT C4 Δ=1: dos horizontes y exterior exacto (L_α < 1.5 r_s -> esfera de fotones de Schwarzschild),PASS,
+"QT C4 Δ=1: único anillo de luz fuera del horizonte, en y = 1.5",PASS,(1.500000)
+QT C4 Δ=1: K(0) = 2ξ²K_α,PASS,
+QT C4 Δ=2: dos horizontes y exterior exacto (L_α < 1.5 r_s -> esfera de fotones de Schwarzschild),PASS,
+"QT C4 Δ=2: único anillo de luz fuera del horizonte, en y = 1.5",PASS,(1.500000)
+QT C4 Δ=2: K(0) = 2ξ²K_α,PASS,
+QT C4 Δ=4: dos horizontes y exterior exacto (L_α < 1.5 r_s -> esfera de fotones de Schwarzschild),PASS,
+"QT C4 Δ=4: único anillo de luz fuera del horizonte, en y = 1.5",PASS,(1.500000)
+QT C4 Δ=4: K(0) = 2ξ²K_α,PASS,
+QT C4 Δ=8: dos horizontes y exterior exacto (L_α < 1.5 r_s -> esfera de fotones de Schwarzschild),PASS,
+"QT C4 Δ=8: único anillo de luz fuera del horizonte, en y = 1.5",PASS,(1.500000)
+QT C4 Δ=8: K(0) = 2ξ²K_α,PASS,
+"V2 C2 Δ=1: exponentes críticos ≈ 1/2 (anchura, κ-, κ+)",PASS,"(0.5001, 0.5055, 0.4939)"
+"QT C2 Δ=1: exponentes críticos ≈ 1/2 (anchura, κ-, κ+)",PASS,"(0.5001, 0.5040, 0.4954)"

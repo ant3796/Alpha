@@ -1,0 +1,132 @@
+{
+  "checks_pass": 25,
+  "checks_total": 25,
+  "checks": [
+    {
+      "check": "δN: (r³h(ψ))' = 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "δf: N'·h'(ψ) = 0  ->  N = cte (g_tt g_rr = -1)",
+      "status": "PASS",
+      "detail": "(δf ∝ r N' h')"
+    },
+    {
+      "check": "R^{θφ}_{θφ} = (1-f)/r² = ψ",
+      "status": "PASS",
+      "detail": "-> (1 - f(r))/r**2"
+    },
+    {
+      "check": "R^{tr}_{tr} = -f''/2 y R^{tθ}_{tθ} = -f'/(2r)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "R^{rθ}_{rθ} = R^{tθ}_{tθ} (consecuencia de g_tt g_rr = -1)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Kretschmann = f''² + 4f'²/r² + 4(1-f)²/r⁴ (autovalores de Riemann)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "h = ψ -> Schwarzschild",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "h = ψ/(1-αψ) -> Hayward f = 1 - 2Mr²/(r³+2Mα)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "h = ψ/√(1-α²ψ²) -> BCH-Murcia f = 1 - 2Mr²/√(r⁶+(2Mα)²)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Schwarzschild: K = 48M²/r⁶ = 12ψ²",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "ψ' = -3 h(ψ) / (r h'(ψ))",
+      "status": "PASS",
+      "detail": "-> -3*h(psi(r))/(r*Derivative(h(psi(r)), psi(r)))"
+    },
+    {
+      "check": "T-Q1: ningún h regular da ψ' = 0 en un intervalo (núcleo dS exacto imposible)",
+      "status": "PASS",
+      "detail": "(consecuencia directa de la línea anterior)"
+    },
+    {
+      "check": "Ejemplo analítico regular: h = ψ(1-(ψ/ξ)^8)^(-1/8) = ψ + ψ⁹/(8ξ⁸) + ...  (≠ ψ en todo intervalo)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "T-Q3: ξ > 1 estrictamente (resultado lógico de T-Q1)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "ρ = 3(ψ - h/h')",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "ρ' = 3 ψ' h h''/h'²  ->  ρ' <= 0  <=>  h'' >= 0 (Bueno et al. 2026: NEC <=> h convexa)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "ρ̄ - ρ = 3ψ - ρ = 3h/h' > 0: en vacío QT la densidad local es menor que la media",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "ρ̄ - ρ = (3/r³)∫₀^r s²[ρ(s) - ρ(r)] ds  ->  (ρ' <= 0) implica (ρ̄ >= ρ)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "K_Schw(r) = 48M²/r⁶ = 12 h(ψ)² sobre toda solución (r³h = 2M), con ψ = R^{θφ}_{θφ}",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "L_F = L_S (Maxwell: L = F <-> L_RT = S)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "L_F + 2F L_FF = L_S + 2S L_SS (S = -F/4): T4 es la causalidad de campo fuerte de Russo-Townsend",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "L_FF = -L_SS/4: la convexidad L_SS >= 0 (causalidad débil) es L_FF <= 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "T4 (opción 1) confirmado: ∫ c/√F dF = 2c√F diverge, incompatible con L -> 2Λ (núcleo dS)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "V2: ψ constante en el núcleo",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "V2: fracción de la transición con ψ(p) no monótona = 0.514 (Paso A3)",
+      "status": "PASS",
+      "detail": "(0.5140)"
+    }
+  ],
+  "frac_V2_psi_no_monotona": 0.5140243376197463
+}

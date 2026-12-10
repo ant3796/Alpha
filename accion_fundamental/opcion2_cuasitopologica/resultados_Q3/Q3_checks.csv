@@ -1,0 +1,34 @@
+check,status,detail
+C2 Δ=1: V2 y opción 1 A NO son soluciones QT (ψ no estrictamente monótona),PASS,"(fracción no estricta: V2 0.499, A 0.348)"
+C2 Δ=1: QT-Alpha: dψ/dr < 0 en todo r (analítico) y exterior idéntico a V2,PASS,
+C2 Δ=2: V2 y opción 1 A NO son soluciones QT (ψ no estrictamente monótona),PASS,"(fracción no estricta: V2 0.508, A 0.362)"
+C2 Δ=2: QT-Alpha: dψ/dr < 0 en todo r (analítico) y exterior idéntico a V2,PASS,
+C2 Δ=4: V2 y opción 1 A NO son soluciones QT (ψ no estrictamente monótona),PASS,"(fracción no estricta: V2 0.479, A 0.357)"
+C2 Δ=4: QT-Alpha: dψ/dr < 0 en todo r (analítico) y exterior idéntico a V2,PASS,
+C2 Δ=8: V2 y opción 1 A NO son soluciones QT (ψ no estrictamente monótona),PASS,"(fracción no estricta: V2 0.470, A 0.288)"
+C2 Δ=8: QT-Alpha: dψ/dr < 0 en todo r (analítico) y exterior idéntico a V2,PASS,
+C3 Δ=1: V2 y opción 1 A NO son soluciones QT (ψ no estrictamente monótona),PASS,"(fracción no estricta: V2 0.527, A 0.331)"
+C3 Δ=1: QT-Alpha: dψ/dr < 0 en todo r (analítico) y exterior idéntico a V2,PASS,
+C3 Δ=2: V2 y opción 1 A NO son soluciones QT (ψ no estrictamente monótona),PASS,"(fracción no estricta: V2 0.551, A 0.330)"
+C3 Δ=2: QT-Alpha: dψ/dr < 0 en todo r (analítico) y exterior idéntico a V2,PASS,
+C3 Δ=4: V2 y opción 1 A NO son soluciones QT (ψ no estrictamente monótona),PASS,"(fracción no estricta: V2 0.533, A 0.302)"
+C3 Δ=4: QT-Alpha: dψ/dr < 0 en todo r (analítico) y exterior idéntico a V2,PASS,
+C3 Δ=8: V2 y opción 1 A NO son soluciones QT (ψ no estrictamente monótona),PASS,"(fracción no estricta: V2 0.471, A 0.324)"
+C3 Δ=8: QT-Alpha: dψ/dr < 0 en todo r (analítico) y exterior idéntico a V2,PASS,
+C4 Δ=1: V2 y opción 1 A NO son soluciones QT (ψ no estrictamente monótona),PASS,"(fracción no estricta: V2 0.576, A 0.423)"
+C4 Δ=1: QT-Alpha: dψ/dr < 0 en todo r (analítico) y exterior idéntico a V2,PASS,
+C4 Δ=2: V2 y opción 1 A NO son soluciones QT (ψ no estrictamente monótona),PASS,"(fracción no estricta: V2 0.530, A 0.335)"
+C4 Δ=2: QT-Alpha: dψ/dr < 0 en todo r (analítico) y exterior idéntico a V2,PASS,
+C4 Δ=4: V2 y opción 1 A NO son soluciones QT (ψ no estrictamente monótona),PASS,"(fracción no estricta: V2 0.486, A 0.307)"
+C4 Δ=4: QT-Alpha: dψ/dr < 0 en todo r (analítico) y exterior idéntico a V2,PASS,
+C4 Δ=8: V2 y opción 1 A NO son soluciones QT (ψ no estrictamente monótona),PASS,"(fracción no estricta: V2 0.497, A 0.323)"
+C4 Δ=8: QT-Alpha: dψ/dr < 0 en todo r (analítico) y exterior idéntico a V2,PASS,
+B Δ=1: ψ estrictamente decreciente -> solución exacta de una teoría QT con h' > 0,PASS,"(min h'=1.000, ξ=1.3207)"
+"B Δ=1: su h es convexa (h'' >= 0 <=> ρ' <= 0, la condición sana de la opción 1)",PASS,(fracción 1.0000)
+B Δ=2: ψ estrictamente decreciente -> solución exacta de una teoría QT con h' > 0,PASS,"(min h'=1.000, ξ=1.5145)"
+"B Δ=2: su h es convexa (h'' >= 0 <=> ρ' <= 0, la condición sana de la opción 1)",PASS,(fracción 1.0000)
+B Δ=4: ψ estrictamente decreciente -> solución exacta de una teoría QT con h' > 0,PASS,"(min h'=1.000, ξ=1.8148)"
+"B Δ=4: su h es convexa (h'' >= 0 <=> ρ' <= 0, la condición sana de la opción 1)",PASS,(fracción 1.0000)
+B Δ=8: ψ estrictamente decreciente -> solución exacta de una teoría QT con h' > 0,PASS,"(min h'=1.000, ξ=2.2742)"
+"B Δ=8: su h es convexa (h'' >= 0 <=> ρ' <= 0, la condición sana de la opción 1)",PASS,(fracción 1.0000)
+2b: exterior no exacto pero δf(2 r_s) < 1e-6 para q >= 8,PASS,

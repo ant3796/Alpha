@@ -1,0 +1,143 @@
+check,resultado
+V2 C2 Δ=1: L = 1.026614035046 (Paso 12),PASS
+A_C2_D1: 1 < ξ = 1.2172947825 < √(1+Δ) = 1.414214,PASS
+A_C2_D1: continuidad de μ en el borde del núcleo,PASS
+A_C2_D1: masa total μ(r→∞) = 1,PASS
+A_C2_D1: μ (cerrada) = μ por cuadratura adaptativa,PASS
+A_C2_D1: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+A_C2_D1: L_F >= 0 en toda la transición y > 0 en su interior,PASS
+A_C2_D1: L_F >= 0 también fuera (exterior y núcleo: L_F = 0),PASS
+A_C2_D1: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"A_C2_D1: dos horizontes y± = [0.98340914, 0.98584469]",PASS
+A_C2_D2: 1 < ξ = 1.3942846212 < √(1+Δ) = 1.732051,PASS
+A_C2_D2: continuidad de μ en el borde del núcleo,PASS
+A_C2_D2: masa total μ(r→∞) = 1,PASS
+A_C2_D2: μ (cerrada) = μ por cuadratura adaptativa,PASS
+A_C2_D2: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+A_C2_D2: L_F >= 0 en toda la transición y > 0 en su interior,PASS
+A_C2_D2: L_F >= 0 también fuera (exterior y núcleo: L_F = 0),PASS
+A_C2_D2: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"A_C2_D2: dos horizontes y± = [0.97342267, 0.97645127]",PASS
+A_C2_D4: 1 < ξ = 1.6866318745 < √(1+Δ) = 2.236068,PASS
+A_C2_D4: continuidad de μ en el borde del núcleo,PASS
+A_C2_D4: masa total μ(r→∞) = 1,PASS
+A_C2_D4: μ (cerrada) = μ por cuadratura adaptativa,PASS
+A_C2_D4: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+A_C2_D4: L_F >= 0 en toda la transición y > 0 en su interior,PASS
+A_C2_D4: L_F >= 0 también fuera (exterior y núcleo: L_F = 0),PASS
+A_C2_D4: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"A_C2_D4: dos horizontes y± = [0.96122732, 0.96478208]",PASS
+A_C2_D8: 1 < ξ = 2.1469648562 < √(1+Δ) = 3.000000,PASS
+A_C2_D8: continuidad de μ en el borde del núcleo,PASS
+A_C2_D8: masa total μ(r→∞) = 1,PASS
+A_C2_D8: μ (cerrada) = μ por cuadratura adaptativa,PASS
+A_C2_D8: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+A_C2_D8: L_F >= 0 en toda la transición y > 0 en su interior,PASS
+A_C2_D8: L_F >= 0 también fuera (exterior y núcleo: L_F = 0),PASS
+A_C2_D8: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"A_C2_D8: dos horizontes y± = [0.94891453, 0.95286054]",PASS
+A_C3_D1: 1 < ξ = 1.2189721796 < √(1+Δ) = 1.414214,PASS
+A_C3_D1: continuidad de μ en el borde del núcleo,PASS
+A_C3_D1: masa total μ(r→∞) = 1,PASS
+A_C3_D1: μ (cerrada) = μ por cuadratura adaptativa,PASS
+A_C3_D1: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+A_C3_D1: L_F >= 0 en toda la transición y > 0 en su interior,PASS
+A_C3_D1: L_F >= 0 también fuera (exterior y núcleo: L_F = 0),PASS
+A_C3_D1: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"A_C3_D1: dos horizontes y± = [0.98538011, 0.98763374]",PASS
+A_C3_D2: 1 < ξ = 1.3988536366 < √(1+Δ) = 1.732051,PASS
+A_C3_D2: continuidad de μ en el borde del núcleo,PASS
+A_C3_D2: masa total μ(r→∞) = 1,PASS
+A_C3_D2: μ (cerrada) = μ por cuadratura adaptativa,PASS
+A_C3_D2: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+A_C3_D2: L_F >= 0 en toda la transición y > 0 en su interior,PASS
+A_C3_D2: L_F >= 0 también fuera (exterior y núcleo: L_F = 0),PASS
+A_C3_D2: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"A_C3_D2: dos horizontes y± = [0.97685138, 0.97964628]",PASS
+A_C3_D4: 1 < ξ = 1.6973579085 < √(1+Δ) = 2.236068,PASS
+A_C3_D4: continuidad de μ en el borde del núcleo,PASS
+A_C3_D4: masa total μ(r→∞) = 1,PASS
+A_C3_D4: μ (cerrada) = μ por cuadratura adaptativa,PASS
+A_C3_D4: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+A_C3_D4: L_F >= 0 en toda la transición y > 0 en su interior,PASS
+A_C3_D4: L_F >= 0 también fuera (exterior y núcleo: L_F = 0),PASS
+A_C3_D4: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"A_C3_D4: dos horizontes y± = [0.96676504, 0.97003568]",PASS
+A_C3_D8: 1 < ξ = 2.1688060350 < √(1+Δ) = 3.000000,PASS
+A_C3_D8: continuidad de μ en el borde del núcleo,PASS
+A_C3_D8: masa total μ(r→∞) = 1,PASS
+A_C3_D8: μ (cerrada) = μ por cuadratura adaptativa,PASS
+A_C3_D8: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+A_C3_D8: L_F >= 0 en toda la transición y > 0 en su interior,PASS
+A_C3_D8: L_F >= 0 también fuera (exterior y núcleo: L_F = 0),PASS
+A_C3_D8: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"A_C3_D8: dos horizontes y± = [0.95701164, 0.9606337]",PASS
+A_C4_D1: 1 < ξ = 1.2200343753 < √(1+Δ) = 1.414214,PASS
+A_C4_D1: continuidad de μ en el borde del núcleo,PASS
+A_C4_D1: masa total μ(r→∞) = 1,PASS
+A_C4_D1: μ (cerrada) = μ por cuadratura adaptativa,PASS
+A_C4_D1: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+A_C4_D1: L_F >= 0 en toda la transición y > 0 en su interior,PASS
+A_C4_D1: L_F >= 0 también fuera (exterior y núcleo: L_F = 0),PASS
+A_C4_D1: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"A_C4_D1: dos horizontes y± = [0.98680019, 0.9889236]",PASS
+A_C4_D2: 1 < ξ = 1.4017264501 < √(1+Δ) = 1.732051,PASS
+A_C4_D2: continuidad de μ en el borde del núcleo,PASS
+A_C4_D2: masa total μ(r→∞) = 1,PASS
+A_C4_D2: μ (cerrada) = μ por cuadratura adaptativa,PASS
+A_C4_D2: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+A_C4_D2: L_F >= 0 en toda la transición y > 0 en su interior,PASS
+A_C4_D2: L_F >= 0 también fuera (exterior y núcleo: L_F = 0),PASS
+A_C4_D2: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"A_C4_D2: dos horizontes y± = [0.97927613, 0.9819051]",PASS
+A_C4_D4: 1 < ξ = 1.7040187939 < √(1+Δ) = 2.236068,PASS
+A_C4_D4: continuidad de μ en el borde del núcleo,PASS
+A_C4_D4: masa total μ(r→∞) = 1,PASS
+A_C4_D4: μ (cerrada) = μ por cuadratura adaptativa,PASS
+A_C4_D4: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+A_C4_D4: L_F >= 0 en toda la transición y > 0 en su interior,PASS
+A_C4_D4: L_F >= 0 también fuera (exterior y núcleo: L_F = 0),PASS
+A_C4_D4: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"A_C4_D4: dos horizontes y± = [0.97057333, 0.97364413]",PASS
+A_C4_D8: 1 < ξ = 2.1821382175 < √(1+Δ) = 3.000000,PASS
+A_C4_D8: continuidad de μ en el borde del núcleo,PASS
+A_C4_D8: masa total μ(r→∞) = 1,PASS
+A_C4_D8: μ (cerrada) = μ por cuadratura adaptativa,PASS
+A_C4_D8: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+A_C4_D8: L_F >= 0 en toda la transición y > 0 en su interior,PASS
+A_C4_D8: L_F >= 0 también fuera (exterior y núcleo: L_F = 0),PASS
+A_C4_D8: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"A_C4_D8: dos horizontes y± = [0.96239467, 0.96579044]",PASS
+C2: L(F) es exactamente C^2 en F = F_α y en el borde del núcleo (salta la derivada 3: 60 y 60 en s),PASS
+C3: L(F) es exactamente C^3 en F = F_α y en el borde del núcleo (salta la derivada 4: 840 y -840 en s),PASS
+C4: L(F) es exactamente C^4 en F = F_α y en el borde del núcleo (salta la derivada 5: 15120 y 15120 en s),PASS
+B_a0.3466: ξ = 1.3207281788 > 1,PASS
+B_a0.3466: masa total μ(r→∞) = 1,PASS
+B_a0.3466: μ (tabla Gauss-Legendre) = μ por cuadratura adaptativa,PASS
+B_a0.3466: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+"B_a0.3466: L_F > 0 para todo F > F_α (malla x-1 ∈ [0.02a, 1e4])",PASS
+B_a0.3466: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"B_a0.3466: dos horizontes y± = [0.98486766, 0.9876487]",PASS
+B_a0.6931: ξ = 1.5145061296 > 1,PASS
+B_a0.6931: masa total μ(r→∞) = 1,PASS
+B_a0.6931: μ (tabla Gauss-Legendre) = μ por cuadratura adaptativa,PASS
+B_a0.6931: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+"B_a0.6931: L_F > 0 para todo F > F_α (malla x-1 ∈ [0.02a, 1e4])",PASS
+B_a0.6931: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"B_a0.6931: dos horizontes y± = [0.97582668, 0.97929546]",PASS
+B_a1.386: ξ = 1.8148362564 > 1,PASS
+B_a1.386: masa total μ(r→∞) = 1,PASS
+B_a1.386: μ (tabla Gauss-Legendre) = μ por cuadratura adaptativa,PASS
+B_a1.386: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+"B_a1.386: L_F > 0 para todo F > F_α (malla x-1 ∈ [0.02a, 1e4])",PASS
+B_a1.386: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"B_a1.386: dos horizontes y± = [0.96402604, 0.96816167]",PASS
+B_a2.773: ξ = 2.2741908239 > 1,PASS
+B_a2.773: masa total μ(r→∞) = 1,PASS
+B_a2.773: μ (tabla Gauss-Legendre) = μ por cuadratura adaptativa,PASS
+B_a2.773: integrar m' = r²L(F)/4 desde r=0 reproduce μ(y),PASS
+"B_a2.773: L_F > 0 para todo F > F_α (malla x-1 ∈ [0.02a, 1e4])",PASS
+B_a2.773: ecuación de Einstein θθ (-m''/r = F L_F - L/2),PASS
+"B_a2.773: dos horizontes y± = [0.9508673, 0.95556249]",PASS
+Familia B: L(F) es C^∞ en F = F_α (derivadas 0..5 -> 0),PASS
+Familia B: ℓ = 1 - a/x + O(1/x²)  ->  ρ = ρ0[1 - a(r/R)^6 + ...] (dS asintótico),PASS

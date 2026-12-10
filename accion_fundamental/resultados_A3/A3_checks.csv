@@ -1,0 +1,14 @@
+check,status,detail
+K_real es constante en el núcleo (= 2 K_α),PASS,
+K_real(y) no es monótona -> x no es función univaluada de K_real,PASS,
+Un mismo K_real corresponde a >=2 radios distintos,PASS,
+"K_Schw es monótona (12/y^6), pero NO es un escalar de la métrica Alpha",PASS,
+K_Schw/K_α == (F/F_α)^{3/2} exactamente,PASS,
+L_núcleo = 12M/R³ = sqrt(3 K_α): M desaparece si K_α es universal,PASS,
+Para todo q: 48M²/R^6 = K_α (la curvatura de disparo es universal),PASS,
+M ∝ q^{3/2} (ley de escala de cualquier NED regular),PASS,
+M_c = (3/(4K_α))^{1/4} L_c^{-3/2}: depende solo de K_α y de la forma del perfil,PASS,(0.8946080592 vs 0.8946080592)
+Masas pequeñas: sin horizonte; masas grandes: 2 horizontes (transición en M_c),PASS,
+ψ constante en el núcleo -> h(ψ)=p no es una función (núcleo dS exacto a distancia finita),PASS,
+ψ(p) no es monótona en parte de la transición -> h multivaluada,PASS,
+dψ/dy > 0  <=>  densidad local > densidad media dentro de r (identidad),PASS,(acuerdo 1.000000)

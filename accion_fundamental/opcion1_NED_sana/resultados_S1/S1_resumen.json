@@ -1,0 +1,26 @@
+{
+  "checks_pass": 17,
+  "checks_total": 17,
+  "condicion": "L_F >= 0 <=> rho'(r) <= 0 <=> mu(w) concava, w=(r/R)^3; L = (12M/R^3) mu'(w)",
+  "rango_xi": "1 < xi < sqrt(1+Delta)",
+  "V2_ventana": [
+    {
+      "perfil": "C2",
+      "Delta": 1,
+      "s_borde_mu_ww": 0.6652535166312978,
+      "s_borde_A2": 0.6652535166312978
+    },
+    {
+      "perfil": "C3",
+      "Delta": 2,
+      "s_borde_mu_ww": 0.6223898825518726,
+      "s_borde_A2": 0.6223898825518716
+    },
+    {
+      "perfil": "C4",
+      "Delta": 8,
+      "s_borde_mu_ww": 0.593090016776505,
+      "s_borde_A2": 0.5930900167765019
+    }
+  ]
+}
