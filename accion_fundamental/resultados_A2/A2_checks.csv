@@ -1,0 +1,72 @@
+check,status,detail
+C2 Δ=1: fórmula cerrada == 4m'(r)/r² con r=R x^(-1/6),PASS,
+C2 Δ=2: fórmula cerrada == 4m'(r)/r² con r=R x^(-1/6),PASS,
+C2 Δ=4: fórmula cerrada == 4m'(r)/r² con r=R x^(-1/6),PASS,
+C2 Δ=8: fórmula cerrada == 4m'(r)/r² con r=R x^(-1/6),PASS,
+C3 Δ=1: fórmula cerrada == 4m'(r)/r² con r=R x^(-1/6),PASS,
+C3 Δ=2: fórmula cerrada == 4m'(r)/r² con r=R x^(-1/6),PASS,
+C3 Δ=4: fórmula cerrada == 4m'(r)/r² con r=R x^(-1/6),PASS,
+C3 Δ=8: fórmula cerrada == 4m'(r)/r² con r=R x^(-1/6),PASS,
+C4 Δ=1: fórmula cerrada == 4m'(r)/r² con r=R x^(-1/6),PASS,
+C4 Δ=2: fórmula cerrada == 4m'(r)/r² con r=R x^(-1/6),PASS,
+C4 Δ=4: fórmula cerrada == 4m'(r)/r² con r=R x^(-1/6),PASS,
+C4 Δ=8: fórmula cerrada == 4m'(r)/r² con r=R x^(-1/6),PASS,
+x = (R/r)^6 coincide con (F/F_α)^{3/2} usando F = 2q²/r^4,PASS,
+C2 Δ=1: L(F) >= 0 en la malla de la transición (=> ρ >= 0),PASS,
+C2 Δ=1: fracción L_F>=0 reproduce WEC del Paso 15 (tol 1e-7),PASS,(dif=+7.24e-10)
+C2 Δ=1: existe región con L_F < 0 (fantasma / NEC violada),PASS,
+"C2 Δ=1: L supera el valor del núcleo (sobre-impulso, ligado al teorema del Paso 15)",PASS,
+C2 Δ=2: L(F) >= 0 en la malla de la transición (=> ρ >= 0),PASS,
+C2 Δ=2: fracción L_F>=0 reproduce WEC del Paso 15 (tol 1e-7),PASS,(dif=+3.34e-09)
+C2 Δ=2: existe región con L_F < 0 (fantasma / NEC violada),PASS,
+"C2 Δ=2: L supera el valor del núcleo (sobre-impulso, ligado al teorema del Paso 15)",PASS,
+C2 Δ=4: L(F) >= 0 en la malla de la transición (=> ρ >= 0),PASS,
+C2 Δ=4: fracción L_F>=0 reproduce WEC del Paso 15 (tol 1e-7),PASS,(dif=+1.07e-09)
+C2 Δ=4: existe región con L_F < 0 (fantasma / NEC violada),PASS,
+"C2 Δ=4: L supera el valor del núcleo (sobre-impulso, ligado al teorema del Paso 15)",PASS,
+C2 Δ=8: L(F) >= 0 en la malla de la transición (=> ρ >= 0),PASS,
+C2 Δ=8: fracción L_F>=0 reproduce WEC del Paso 15 (tol 1e-7),PASS,(dif=-8.88e-10)
+C2 Δ=8: existe región con L_F < 0 (fantasma / NEC violada),PASS,
+"C2 Δ=8: L supera el valor del núcleo (sobre-impulso, ligado al teorema del Paso 15)",PASS,
+C3 Δ=1: L(F) >= 0 en la malla de la transición (=> ρ >= 0),PASS,
+C3 Δ=1: fracción L_F>=0 reproduce WEC del Paso 15 (tol 1e-7),PASS,(dif=-9.56e-10)
+C3 Δ=1: existe región con L_F < 0 (fantasma / NEC violada),PASS,
+"C3 Δ=1: L supera el valor del núcleo (sobre-impulso, ligado al teorema del Paso 15)",PASS,
+C3 Δ=2: L(F) >= 0 en la malla de la transición (=> ρ >= 0),PASS,
+C3 Δ=2: fracción L_F>=0 reproduce WEC del Paso 15 (tol 1e-7),PASS,(dif=+4.49e-09)
+C3 Δ=2: existe región con L_F < 0 (fantasma / NEC violada),PASS,
+"C3 Δ=2: L supera el valor del núcleo (sobre-impulso, ligado al teorema del Paso 15)",PASS,
+C3 Δ=4: L(F) >= 0 en la malla de la transición (=> ρ >= 0),PASS,
+C3 Δ=4: fracción L_F>=0 reproduce WEC del Paso 15 (tol 1e-7),PASS,(dif=-2.53e-09)
+C3 Δ=4: existe región con L_F < 0 (fantasma / NEC violada),PASS,
+"C3 Δ=4: L supera el valor del núcleo (sobre-impulso, ligado al teorema del Paso 15)",PASS,
+C3 Δ=8: L(F) >= 0 en la malla de la transición (=> ρ >= 0),PASS,
+C3 Δ=8: fracción L_F>=0 reproduce WEC del Paso 15 (tol 1e-7),PASS,(dif=-2.97e-09)
+C3 Δ=8: existe región con L_F < 0 (fantasma / NEC violada),PASS,
+"C3 Δ=8: L supera el valor del núcleo (sobre-impulso, ligado al teorema del Paso 15)",PASS,
+C4 Δ=1: L(F) >= 0 en la malla de la transición (=> ρ >= 0),PASS,
+C4 Δ=1: fracción L_F>=0 reproduce WEC del Paso 15 (tol 1e-7),PASS,(dif=-3.61e-10)
+C4 Δ=1: existe región con L_F < 0 (fantasma / NEC violada),PASS,
+"C4 Δ=1: L supera el valor del núcleo (sobre-impulso, ligado al teorema del Paso 15)",PASS,
+C4 Δ=2: L(F) >= 0 en la malla de la transición (=> ρ >= 0),PASS,
+C4 Δ=2: fracción L_F>=0 reproduce WEC del Paso 15 (tol 1e-7),PASS,(dif=-4.20e-09)
+C4 Δ=2: existe región con L_F < 0 (fantasma / NEC violada),PASS,
+"C4 Δ=2: L supera el valor del núcleo (sobre-impulso, ligado al teorema del Paso 15)",PASS,
+C4 Δ=4: L(F) >= 0 en la malla de la transición (=> ρ >= 0),PASS,
+C4 Δ=4: fracción L_F>=0 reproduce WEC del Paso 15 (tol 1e-7),PASS,(dif=-4.71e-09)
+C4 Δ=4: existe región con L_F < 0 (fantasma / NEC violada),PASS,
+"C4 Δ=4: L supera el valor del núcleo (sobre-impulso, ligado al teorema del Paso 15)",PASS,
+C4 Δ=8: L(F) >= 0 en la malla de la transición (=> ρ >= 0),PASS,
+C4 Δ=8: fracción L_F>=0 reproduce WEC del Paso 15 (tol 1e-7),PASS,(dif=-4.36e-09)
+C4 Δ=8: existe región con L_F < 0 (fantasma / NEC violada),PASS,
+"C4 Δ=8: L supera el valor del núcleo (sobre-impulso, ligado al teorema del Paso 15)",PASS,
+C2 Δ=1: L(F) reconstruye m(r) (error < 1e-10),PASS,
+C2 Δ=1: masa total ∫ρ dV = M (constante de integración nula),PASS,
+C2 Δ=2: L(F) reconstruye m(r) (error < 1e-10),PASS,
+C2 Δ=2: masa total ∫ρ dV = M (constante de integración nula),PASS,
+C2 Δ=4: L(F) reconstruye m(r) (error < 1e-10),PASS,
+C2 Δ=4: masa total ∫ρ dV = M (constante de integración nula),PASS,
+C3 Δ=4: L(F) reconstruye m(r) (error < 1e-10),PASS,
+C3 Δ=4: masa total ∫ρ dV = M (constante de integración nula),PASS,
+"Para F < F_α, L(F) = 0 idénticamente (no hay límite de Maxwell L ≈ F)",PASS,
+Muestras: ρ̂ de la métrica == L/2 en las 452 muestras (tol 1e-10),PASS,(max err 4.9e-14)

@@ -1,0 +1,94 @@
+{
+  "checks_pass": 7,
+  "checks_total": 7,
+  "paso8": [
+    {
+      "modelo": "V2",
+      "ventana": "cercana",
+      "eps_min": 1e-06,
+      "eps_max": 0.001,
+      "p_anchura": 0.5000707296302803,
+      "p_gamma": 0.5054953295576032,
+      "p_fmin": 0.9999639237087035
+    },
+    {
+      "modelo": "V2",
+      "ventana": "media",
+      "eps_min": 1e-05,
+      "eps_max": 0.01,
+      "p_anchura": 0.5007284494862624,
+      "p_gamma": 0.5157316642543922,
+      "p_fmin": 0.9996402402808848
+    },
+    {
+      "modelo": "V2",
+      "ventana": "lejana",
+      "eps_min": 0.0001,
+      "eps_max": 0.1,
+      "p_anchura": 0.5092813565454498,
+      "p_gamma": 0.536751264143181,
+      "p_fmin": 0.9964978003801486
+    },
+    {
+      "modelo": "QT",
+      "ventana": "cercana",
+      "eps_min": 1e-06,
+      "eps_max": 0.001,
+      "p_anchura": 0.5000634879768666,
+      "p_gamma": 0.5039899143791139,
+      "p_fmin": 0.9999639235251064
+    },
+    {
+      "modelo": "QT",
+      "ventana": "media",
+      "eps_min": 1e-05,
+      "eps_max": 0.01,
+      "p_anchura": 0.5006451581791426,
+      "p_gamma": 0.5105034358065015,
+      "p_fmin": 0.9996402402586961
+    },
+    {
+      "modelo": "QT",
+      "ventana": "lejana",
+      "eps_min": 0.0001,
+      "eps_max": 0.1,
+      "p_anchura": 0.5074459024921408,
+      "p_gamma": 0.5078607085981134,
+      "p_fmin": 0.9964978003778332
+    }
+  ],
+  "paso7_eps_1e_4": {
+    "V2": {
+      "modelo": "V2",
+      "eps": 0.0001,
+      "L": 1.0266140350464754,
+      "y_min": 0.9906924635287174,
+      "f_min": -3.333222228429911e-05,
+      "num_horizontes": 2,
+      "estado": "double_horizon",
+      "y_menos": 0.9897766417198727,
+      "y_mas": 0.9916216671681295,
+      "anchura": 0.0018450254482568207,
+      "kappa_menos_sobre_S": 0.07330837260362082,
+      "kappa_menos_geom": 1.2411098610738794e-06,
+      "gamma_menos": 372.07537589937687,
+      "tiempo_efold_s": 0.00268762746683467
+    },
+    "QT": {
+      "modelo": "QT",
+      "eps": 0.0001,
+      "L": 1.0433048117351988,
+      "y_min": 0.9863477340635549,
+      "f_min": -3.333222228496524e-05,
+      "num_horizontes": 2,
+      "estado": "double_horizon",
+      "y_menos": 0.9852390111547922,
+      "y_mas": 0.9874685112215598,
+      "anchura": 0.002229500066767587,
+      "kappa_menos_sobre_S": 0.06044070634403686,
+      "kappa_menos_geom": 1.0232604270108936e-06,
+      "gamma_menos": 306.7657585877254,
+      "tiempo_efold_s": 0.0032598162343925076
+    }
+  }
+}

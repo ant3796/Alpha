@@ -1,0 +1,19 @@
+{
+  "checks_pass": 142,
+  "checks_total": 142,
+  "formula_A": "L(F) = (12 M xi / R^3) chi_n(s), s = ((F/F_a)^{3/2}-1)/Delta, xi = 1/(w_in + I), w_in=(1+Delta)^-1/2",
+  "formula_B": "L(F) = (12 M xi / R^3) exp(-a/(x-1)), x=(F/F_a)^{3/2}",
+  "benchmark_A_C2_D1": {
+    "perfil": "A_C2_D1",
+    "familia": "A",
+    "Delta": 1.0,
+    "xi": 1.2172947824807832,
+    "L": 1.0415375660546458,
+    "L_c": 1.0415722828163145,
+    "xi_exacto": "1533/2528 + 273*sqrt(2)/632",
+    "err_inversa": 2.7755575615628914e-15,
+    "y_menos": 0.9834091402069649,
+    "y_mas": 0.9858446878076988,
+    "y_in": 0.927904482493093
+  }
+}

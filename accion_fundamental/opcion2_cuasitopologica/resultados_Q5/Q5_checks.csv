@@ -1,0 +1,8 @@
+check,status,detail
+"regresión Paso 7 (V2): estados, r±, γ-/γ_S frente al CSV publicado",PASS,(error máx 4.2e-10)
+QT: sin horizontes para ε < 0 y dos horizontes para ε > 0 (misma fase causal que V2),PASS,
+QT: γ- menor que en V2 en ε = 1e-4 (blueshift interno más lento),PASS,"(γ-: V2 372.1 s⁻¹, QT 306.8 s⁻¹)"
+"regresión Paso 8 (V2, ventana cercana): exponentes anchura, γ-, |f_min|",PASS,"(0.5001/0.5001, 0.5055/0.5062, 1.0000/1.0000)"
+"QT: raíz doble genérica (anchura y γ- ~ ε^½, |f_min| ~ ε)",PASS,
+"QT: exponentes universales en los 12 perfiles (|p-½| < 0.01 anchura y γ-, |p-1| < 0.005 |f_min|)",PASS,(γ-: 0.5040-0.5042)
+regresión Paso 9 (V2 C2/C3/C4 Δ=1): exponentes anchura y γ-,PASS,

@@ -1,0 +1,10 @@
+{
+  "checks_pass": 13,
+  "checks_total": 13,
+  "q_crit": 2.3859094216036945,
+  "M_crit": 0.8946080592309583,
+  "M_over_q32": 0.24274588585366175,
+  "unidades": "K_alpha=1, F_alpha=1, G=c=1",
+  "K_real_max_over_Kalpha": 3154.2112985575136,
+  "frac_transicion_psi_no_monotona": 0.5140243376197463
+}

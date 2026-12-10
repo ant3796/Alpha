@@ -1,0 +1,25 @@
+{
+  "checks_pass": 71,
+  "checks_total": 71,
+  "formula": "L(F) = (24M/R^3) [ (x^{3/2} - xi x) chi'(s)/Delta + (xi/2) chi(s) ], x=(F/F_a)^{3/2}, s=(x-1)/Delta, F_a = 2 q^2 / R^4",
+  "benchmark": {
+    "perfil": "C2",
+    "Delta": 1,
+    "L_over_rs": 1.0266140350464759,
+    "y_in": 0.9146091278477867,
+    "u_in": 1.5874010519681994,
+    "clase_union_exterior": "C2",
+    "clase_union_nucleo": "C1",
+    "L_min_transicion": 4.999967187460158e-15,
+    "L_max_sobre_L_nucleo": 2.2271717624506815,
+    "u_del_maximo": 1.4049272328882594,
+    "y_del_maximo": 0.9429610184214274,
+    "frac_LF_pos_eq_WEC": 0.7468679607235392,
+    "WEC_paso15": 0.74686796,
+    "dif_vs_paso15": 7.235392285309672e-10,
+    "frac_DEC": 0.020025971780589194,
+    "frac_SEC": 0.7370006979263131,
+    "n_intervalos_LF_negativo": 1,
+    "LFF_cambia_signo": true
+  }
+}
